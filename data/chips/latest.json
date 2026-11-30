@@ -1,7 +1,7 @@
 {
   "data_date": "20261127",
   "prev_date": "20261120",
-  "generated_at": "2026-11-28T20:34:17+08:00",
+  "generated_at": "2026-11-30T18:51:51+08:00",
   "definition": "持股 1,000 張以上（TDCC 持股分級 15：1,000,001 股以上）",
   "notable_pp": 0.5,
   "sources": {
@@ -9,16 +9,16 @@
     "history_query": "https://www.tdcc.com.tw/portal/zh/smWeb/qryStock"
   },
   "summary": {
-    "stocks": 263,
-    "with_data": 263,
+    "stocks": 262,
+    "with_data": 262,
     "missing": 0,
     "up": 129,
     "down": 119,
-    "flat": 15,
+    "flat": 14,
     "notable_up": 42,
     "notable_down": 29,
     "tilt": "混雜（略偏增）",
-    "avg_d_pct_etf_weighted": 0.057
+    "avg_d_pct_etf_weighted": 0.053
   },
   "increase": [
     "8021",
@@ -176,10 +176,9 @@
       "etfs": [
         "00985A",
         "00982A",
-        "00401A",
         "00996A"
       ],
-      "etf_count": 4,
+      "etf_count": 3,
       "cur": {
         "big_holders": 33,
         "big_shares": 93825820,
@@ -776,8 +775,9 @@
     },
     {
       "code": "3105",
-      "name": "穩懋半導",
+      "name": "穩懋",
       "etfs": [
+        "00981A",
         "00991A",
         "00418A",
         "00406A",
@@ -788,7 +788,7 @@
         "00994A",
         "00995A"
       ],
-      "etf_count": 9,
+      "etf_count": 10,
       "cur": {
         "big_holders": 58,
         "big_shares": 234257755,
@@ -1110,6 +1110,7 @@
       "etfs": [
         "00981A",
         "00991A",
+        "00418A",
         "00403A",
         "00992A",
         "00405A",
@@ -1117,7 +1118,6 @@
         "00980A",
         "00985A",
         "00999A",
-        "00982A",
         "00984A",
         "00400A",
         "00401A",
@@ -2451,6 +2451,7 @@
       "etfs": [
         "00984A",
         "00993A",
+        "00400A",
         "00408A",
         "00994A",
         "0050",
@@ -2459,7 +2460,7 @@
         "00929",
         "009816"
       ],
-      "etf_count": 9,
+      "etf_count": 10,
       "cur": {
         "big_holders": 261,
         "big_shares": 1683003357,
@@ -3147,7 +3148,6 @@
       "code": "2412",
       "name": "中華電信",
       "etfs": [
-        "00991A",
         "00985A",
         "00984A",
         "00401A",
@@ -3158,7 +3158,7 @@
         "00939",
         "009816"
       ],
-      "etf_count": 10,
+      "etf_count": 9,
       "cur": {
         "big_holders": 295,
         "big_shares": 6119173346,
@@ -3733,13 +3733,14 @@
       "etfs": [
         "00981A",
         "00403A",
+        "00406A",
         "00980A",
         "00999A",
         "00400A",
         "00401A",
         "00987A"
       ],
-      "etf_count": 7,
+      "etf_count": 8,
       "cur": {
         "big_holders": 7,
         "big_shares": 11248027,
@@ -4404,32 +4405,6 @@
       "d_total_holders": 66
     },
     {
-      "code": "7856",
-      "name": "漢測",
-      "etfs": [
-        "00401A"
-      ],
-      "etf_count": 1,
-      "cur": {
-        "big_holders": 9,
-        "big_shares": 16602105,
-        "big_pct": 50.3,
-        "total_holders": 20702,
-        "total_shares": 33000000
-      },
-      "prev": {
-        "big_holders": 9,
-        "big_shares": 16602105,
-        "big_pct": 50.3,
-        "total_holders": 20327,
-        "total_shares": 33000000
-      },
-      "d_pct": 0.0,
-      "d_holders": 0,
-      "d_lots": 0,
-      "d_total_holders": 375
-    },
-    {
       "code": "8464",
       "name": "億  豐",
       "etfs": [
@@ -4652,7 +4627,6 @@
         "00991A",
         "00999A",
         "00984A",
-        "00408A",
         "0050",
         "0056",
         "00713",
@@ -4660,7 +4634,7 @@
         "00939",
         "009816"
       ],
-      "etf_count": 10,
+      "etf_count": 9,
       "cur": {
         "big_holders": 557,
         "big_shares": 11280149137,
@@ -5487,7 +5461,6 @@
         "00999A",
         "00401A",
         "00408A",
-        "00994A",
         "0050",
         "0056",
         "00713",
@@ -5497,7 +5470,7 @@
         "00939",
         "00940"
       ],
-      "etf_count": 13,
+      "etf_count": 12,
       "cur": {
         "big_holders": 229,
         "big_shares": 3281223471,
@@ -6230,12 +6203,13 @@
       "code": "6278",
       "name": "台表科",
       "etfs": [
+        "00981A",
         "00400A",
         "00996A",
         "00929",
         "00940"
       ],
-      "etf_count": 4,
+      "etf_count": 5,
       "cur": {
         "big_holders": 53,
         "big_shares": 181671935,
@@ -7695,9 +7669,11 @@
         "00406A",
         "00984A",
         "00993A",
+        "00408A",
+        "00994A",
         "00995A"
       ],
-      "etf_count": 8,
+      "etf_count": 10,
       "cur": {
         "big_holders": 26,
         "big_shares": 74044367,
@@ -7781,10 +7757,12 @@
         "00982A",
         "00984A",
         "00993A",
+        "00408A",
+        "00994A",
         "00995A",
         "00996A"
       ],
-      "etf_count": 8,
+      "etf_count": 10,
       "cur": {
         "big_holders": 31,
         "big_shares": 195225587,

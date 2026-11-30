@@ -1,0 +1,116 @@
+{
+  "etf_ticker": "00408A",
+  "as_of_date": "2026-11-30",
+  "prev_as_of_date": "2026-11-27",
+  "compared_at": "2026-11-30T18:50:56+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 2,
+    "increase": 5,
+    "decrease": 1,
+    "full_exit": 1
+  },
+  "first_buy": [
+    {
+      "stock_code": "6213",
+      "stock_name": "聯茂",
+      "prev_shares": 0,
+      "curr_shares": 11000,
+      "shares_delta": 11000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.38,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "1560",
+      "stock_name": "中砂",
+      "prev_shares": 0,
+      "curr_shares": 10000,
+      "shares_delta": 10000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.56,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "3711",
+      "stock_name": "日月光投資控股",
+      "prev_shares": 26000,
+      "curr_shares": 46000,
+      "shares_delta": 20000,
+      "prev_weight_pct": 1.1,
+      "curr_weight_pct": 2.02,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3665",
+      "stock_name": "貿聯-KY",
+      "prev_shares": 4000,
+      "curr_shares": 8000,
+      "shares_delta": 4000,
+      "prev_weight_pct": 0.55,
+      "curr_weight_pct": 1.14,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2345",
+      "stock_name": "智邦科技",
+      "prev_shares": 15000,
+      "curr_shares": 18000,
+      "shares_delta": 3000,
+      "prev_weight_pct": 1.91,
+      "curr_weight_pct": 2.27,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6669",
+      "stock_name": "緯穎科技服務",
+      "prev_shares": 8000,
+      "curr_shares": 11000,
+      "shares_delta": 3000,
+      "prev_weight_pct": 1.1,
+      "curr_weight_pct": 1.49,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6223",
+      "stock_name": "旺矽科技",
+      "prev_shares": 4000,
+      "curr_shares": 6000,
+      "shares_delta": 2000,
+      "prev_weight_pct": 1.29,
+      "curr_weight_pct": 2.02,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "4904",
+      "stock_name": "遠傳電信",
+      "prev_shares": 270000,
+      "curr_shares": 150000,
+      "shares_delta": -120000,
+      "prev_weight_pct": 2.3,
+      "curr_weight_pct": 1.23,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": [
+    {
+      "stock_code": "2880",
+      "stock_name": "華南金控",
+      "prev_shares": 100000,
+      "curr_shares": 0,
+      "shares_delta": -100000,
+      "prev_weight_pct": 0.35,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}

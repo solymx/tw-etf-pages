@@ -1,0 +1,74 @@
+{
+  "etf_ticker": "00985A",
+  "as_of_date": "2026-11-30",
+  "prev_as_of_date": "2026-11-27",
+  "compared_at": "2026-11-30T18:50:50+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 3,
+    "decrease": 2,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "1101",
+      "stock_name": "臺灣水泥",
+      "prev_shares": 176000,
+      "curr_shares": 5197000,
+      "shares_delta": 5021000,
+      "prev_weight_pct": 0.02,
+      "curr_weight_pct": 0.5,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3711",
+      "stock_name": "日月光投資控股",
+      "prev_shares": 1210000,
+      "curr_shares": 1659000,
+      "shares_delta": 449000,
+      "prev_weight_pct": 2.47,
+      "curr_weight_pct": 3.49,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "6442",
+      "stock_name": "光紅建聖",
+      "prev_shares": 478000,
+      "curr_shares": 781000,
+      "shares_delta": 303000,
+      "prev_weight_pct": 1.79,
+      "curr_weight_pct": 3.04,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "2344",
+      "stock_name": "華邦電子",
+      "prev_shares": 6701000,
+      "curr_shares": 4270000,
+      "shares_delta": -2431000,
+      "prev_weight_pct": 2.77,
+      "curr_weight_pct": 1.82,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2408",
+      "stock_name": "南亞科技",
+      "prev_shares": 3530000,
+      "curr_shares": 1953000,
+      "shares_delta": -1577000,
+      "prev_weight_pct": 4.32,
+      "curr_weight_pct": 2.47,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}
