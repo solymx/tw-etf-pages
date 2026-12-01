@@ -1,0 +1,75 @@
+{
+  "etf_ticker": "00991A",
+  "as_of_date": "2026-12-01",
+  "prev_as_of_date": "2026-11-30",
+  "compared_at": "2026-12-01T18:50:17+08:00",
+  "source": "fh_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 1,
+    "increase": 2,
+    "decrease": 0,
+    "full_exit": 2
+  },
+  "first_buy": [
+    {
+      "stock_code": "1476",
+      "stock_name": "儒鴻企業",
+      "prev_shares": 0,
+      "curr_shares": 210000,
+      "shares_delta": 210000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.121,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "4958",
+      "stock_name": "臻鼎-KY",
+      "prev_shares": 1900000,
+      "curr_shares": 2100000,
+      "shares_delta": 200000,
+      "prev_weight_pct": 1.106,
+      "curr_weight_pct": 1.275,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3653",
+      "stock_name": "健策精密",
+      "prev_shares": 400000,
+      "curr_shares": 415000,
+      "shares_delta": 15000,
+      "prev_weight_pct": 3.185,
+      "curr_weight_pct": 3.281,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [],
+  "full_exit": [
+    {
+      "stock_code": "2890",
+      "stock_name": "永豐金融",
+      "prev_shares": 8311,
+      "curr_shares": 0,
+      "shares_delta": -8311,
+      "prev_weight_pct": 0.0,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2892",
+      "stock_name": "第一金融",
+      "prev_shares": 8000,
+      "curr_shares": 0,
+      "shares_delta": -8000,
+      "prev_weight_pct": 0.0,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}

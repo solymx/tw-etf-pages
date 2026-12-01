@@ -1,0 +1,64 @@
+{
+  "etf_ticker": "00988A",
+  "as_of_date": "2026-11-30",
+  "prev_as_of_date": "2026-11-27",
+  "compared_at": "2026-12-01T18:50:16+08:00",
+  "source": "uni_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 2,
+    "increase": 2,
+    "decrease": 0,
+    "full_exit": 0
+  },
+  "first_buy": [
+    {
+      "stock_code": "COHR US",
+      "stock_name": "COHERENT INC",
+      "prev_shares": 0,
+      "curr_shares": 40000,
+      "shares_delta": 40000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.87,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2383",
+      "stock_name": "台光電",
+      "prev_shares": 0,
+      "curr_shares": 18000,
+      "shares_delta": 18000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.19,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "ANT US",
+      "stock_name": "ANTHROPIC PBC-CL A",
+      "prev_shares": 60000,
+      "curr_shares": 83157,
+      "shares_delta": 23157,
+      "prev_weight_pct": 0.52,
+      "curr_weight_pct": 0.79,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "TSLA US",
+      "stock_name": "TESLA INC(特斯拉公司)",
+      "prev_shares": 38000,
+      "curr_shares": 60000,
+      "shares_delta": 22000,
+      "prev_weight_pct": 1.42,
+      "curr_weight_pct": 2.23,
+      "streak_days": 2
+    }
+  ],
+  "decrease": [],
+  "full_exit": []
+}
