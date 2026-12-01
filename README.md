@@ -27,7 +27,7 @@
 | `site/` | 靜態頁面（含 `site/data/{TICKER}-changes.json` 供日期選單） |
 
 - 原始 Excel 位於 `data/raw/`，預設 **gitignore**（避免二元檔膨脹）。若需原始檔可從發行人重新下載；**以 JSON 快照為準**。
-- Workflow（週一至週五台灣 18:00）執行 `python -m tw_etf_pages run` 後 `git add data/snapshots data/changes data/last_run.json site` 並 push。
+- Workflow（週一至週五台灣 17:00）執行 `python -m tw_etf_pages run` 後 `git add data/snapshots data/changes data/last_run.json site` 並 push。
 - 瀏覽歷史：GitHub 上直接開啟上述路徑，或在 Pages 明細頁用「異動資料日」下拉選單切換。
 
 ### 日期選單（買賣清單）
@@ -129,7 +129,7 @@ python -m tw_etf_pages render
 4. Workflow 會：安裝依賴 → `python -m tw_etf_pages run` → commit `data/` 與 `site/` → 以 `actions/upload-pages-artifact` + `actions/deploy-pages` 部署。
 5. 權限已在 `.github/workflows/update.yml` 宣告：`contents: write`、`pages: write`、`id-token: write`。若 org 限制 Actions 權限，請在 repo Settings → Actions → General 允許 read/write。
 
-排程：週一至週五 **台灣時間 18:00**（cron `0 10 * * 1-5` UTC），另支援 `workflow_dispatch`。
+排程：週一至週五 **台灣時間 17:00**（cron `0 9 * * 1-5` UTC），另支援 `workflow_dispatch`。
 
 ---
 

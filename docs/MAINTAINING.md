@@ -171,8 +171,6 @@ gh workflow run "Update ETF holdings" --repo solymx/tw-etf-pages
 gh workflow run "Update ETF holdings" --repo solymx/tw-etf-pages -f mode=chips
 ```
 
-注意：`update.yml` 檔頭註解仍寫「weekdays 18:00 Taiwan」，與實際 cron（17:00）不符，以 cron 為準。
-
 ### 3.2 `Update Taiwan finance news`（`.github/workflows/news.yml`）
 
 | 觸發 | cron（UTC） | 台灣時間 | 行為 |
@@ -182,6 +180,10 @@ gh workflow run "Update ETF holdings" --repo solymx/tw-etf-pages -f mode=chips
 | 手動 | — | — | `workflow_dispatch` |
 
 **平日 17:00 的新聞不走這個 workflow**，而是包含在 holdings 的 `run_live` 裡。新聞 workflow 沒有裝 Node.js（不需要）。
+
+步驟與 holdings 類似：checkout → setup-python → 安裝依賴 → `python -m tw_etf_pages news`（抓新聞再 `render_site`）→ 有變更才 commit（`chore: update Taiwan finance news …`）→ `git pull --rebase --autostash` → `git push`（失敗最多再試 3 次）→ 部署 Pages。
+
+`git add` 必須包含 `data/news`、`data/strategy`、`data/changes`、`site`。因為 `render_site` 會改寫已追蹤的策略 JSON（尤其是 `data/strategy/52week/trend.json` 與 `lottery/trend.json`，每次都會寫入新的 `updated_at`），也可能補寫 `data/changes`。2026-11-27 至 11-30 的排程失敗，就是只 `git add data/news site`，接著 `git pull --rebase` 被未暫存變更擋住。
 
 ### 3.3 重要：push 程式碼不會自動部署
 
@@ -361,13 +363,11 @@ cat data/last_run.json     # errors 應為 []
 
 ## 9. 未解問題與過時文件
 
-1. **新聞 workflow 排程持續失敗（尚未完整調查）。** 最近一次成功是 2026-11-26 21:07 台灣時間的手動 `workflow_dispatch`（run `45826171353`）。之後每次排程都失敗，不只 11/27、11/28，還包括：
-   - 11/27 12:47（run `45941946581`）
-   - 11/28 12:29（`46107793141`）、11/29 01:27（`46170571674`）
-   - 11/29 11:29（`46220565120`）、11/30 01:37（`46290609175`）
-   - 11/30 11:56（`46350118920`）
+1. **新聞 workflow 排程失敗（已於 2026-12-01 修復）。** 2026-11-27 07:00 至 11-30 的每次排程都失敗（實際開跑常延遲到中午，例如 11/27 12:47 的 run `45941946581`，最後一次是 11/30 11:56 的 `46350118920`）。先前最後一次成功是 2026-11-26 21:07 台灣時間的手動 `workflow_dispatch`（run `45826171353`）。
    
-   11/30 那次 log：新聞抓取與整站 render 已成功，也已 `git commit`（`chore: update Taiwan finance news 2026-11-30`，55 files），但接著 `git pull --rebase` 失敗：`error: cannot pull with rebase: You have unstaged changes.` 新聞 workflow 只 `git add data/news site`，可能還改到其他已追蹤檔卻沒被 add；根因尚未查完。注意：平日 17:00 新聞仍走 holdings workflow，而 holdings 在這段期間有成功 run，所以正式站新聞不一定整段空白。若要修，先請使用者同意再改 workflow。
+   根因：`python -m tw_etf_pages news` 在抓新聞後會呼叫 `render_site`，而策略頁的 `build_*_view` 會改寫已追蹤檔，尤其是 `data/strategy/52week/trend.json` 與 `lottery/trend.json`（每次寫入新的 `updated_at`），也可能補寫 `data/changes`。workflow 卻只 `git add data/news site`，commit 後留下未暫存變更，`git pull --rebase` 因而失敗：`error: cannot pull with rebase: You have unstaged changes.` 六次失敗 log 都是同一句。這些策略檔是 11/26 晚到 11/27 上午陸續加入的，正好接在最後一次成功新聞 run 之後。
+   
+   修復：`news.yml` 改為 `git add data/news data/strategy data/changes site`，`git pull --rebase --autostash`，push 失敗最多再試 3 次。詳見 §3.2。注意：平日 17:00 新聞仍走 holdings workflow，那段期間 holdings 有成功 run，所以正式站新聞並未整段空白。
 
 2. **`futures-hedge` 的 60／250 日 beta 仍在累積。** 序列從本站上線日起算。`data/strategy/futhedge/series.json` 目前列有 2026-11-26、2026-11-27（11/28 為週六非交易日）。2026-12-01 06:36 的 holdings run（`last_run.json`）時，`status.date` 仍為 2026-11-27，報酬序列只有 1 天，頁面上 60／250 日 beta 顯示「累積中」，試算器可自填 beta。
 
@@ -376,7 +376,6 @@ cat data/last_run.json     # errors 應為 []
 4. **庫藏股、內部人等策略資料也是從上線日累積**（約 2026-11-27 起）；滿規定窗期後才做比較判讀。頁面上會寫「資料累積中」。
 
 5. **文件小過時（不必立刻改，改的話順便修正即可）：**
-   - `update.yml` 檔頭、README「GitHub 歸檔」段仍寫平日 18:00；實際 cron 是 17:00。README 新聞段已是正確的 07:00／17:00 說明。
    - `config.yaml` 的 `fetch.user_agent` 仍寫 `https://github.com/qsweb3/tw-etf-pages`（repo 為 `solymx/tw-etf-pages`）。
 
 ---
@@ -393,7 +392,7 @@ cat data/last_run.json     # errors 應為 []
 - [ ] 已與使用者確認「台股投資策略研究」bot 的銜接方式（新帳號自建／授權，或由使用者轉交已 OK 的規格）
 - [ ] 跑一次健康檢查：正式站 HTTP 200；多數主動 ETF「資料日」合理（交易日應為當日或上一交易日）；`data/last_run.json` 的 `errors` 為 `[]`
 - [ ] 知道 push 之後還要手動 dispatch，以及 artifact 錯誤最多重試 3 次
-- [ ] 知道未解：新聞 workflow 排程失敗、futures-hedge beta 累積中、投信首次買超 ≥100 張門檻待決
+- [ ] 知道未解：futures-hedge beta 累積中、投信首次買超 ≥100 張門檻待決（新聞 workflow 排程失敗已於 2026-12-01 修復，見 §9.1）
 - [ ] 所有對外判斷都附「不構成投資建議」
 
 ---
