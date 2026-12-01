@@ -1,7 +1,7 @@
 {
   "data_date": "20261127",
   "prev_date": "20261120",
-  "generated_at": "2026-12-01T18:51:07+08:00",
+  "generated_at": "2026-12-01T21:33:08+08:00",
   "definition": "持股 1,000 張以上（TDCC 持股分級 15：1,000,001 股以上）",
   "notable_pp": 0.5,
   "sources": {
@@ -9,16 +9,16 @@
     "history_query": "https://www.tdcc.com.tw/portal/zh/smWeb/qryStock"
   },
   "summary": {
-    "stocks": 262,
-    "with_data": 262,
+    "stocks": 261,
+    "with_data": 261,
     "missing": 0,
-    "up": 129,
+    "up": 127,
     "down": 119,
-    "flat": 14,
-    "notable_up": 42,
-    "notable_down": 29,
+    "flat": 15,
+    "notable_up": 40,
+    "notable_down": 26,
     "tilt": "混雜（略偏增）",
-    "avg_d_pct_etf_weighted": 0.053
+    "avg_d_pct_etf_weighted": 0.057
   },
   "increase": [
     "8021",
@@ -57,16 +57,13 @@
     "2458",
     "6669",
     "6271",
-    "3265",
     "3030",
     "1590",
-    "4967",
     "3042",
     "2481"
   ],
   "decrease": [
     "8996",
-    "3006",
     "1802",
     "3563",
     "3693",
@@ -84,14 +81,12 @@
     "3028",
     "4991",
     "2449",
-    "5351",
     "9958",
     "2316",
     "9910",
     "3702",
     "1319",
     "5434",
-    "2634",
     "2303",
     "8069"
   ],
@@ -176,9 +171,10 @@
       "etfs": [
         "00985A",
         "00982A",
+        "00984A",
         "00996A"
       ],
-      "etf_count": 3,
+      "etf_count": 4,
       "cur": {
         "big_holders": 33,
         "big_shares": 93825820,
@@ -229,10 +225,9 @@
       "code": "3450",
       "name": "聯鈞",
       "etfs": [
-        "00403A",
-        "00984A"
+        "00403A"
       ],
-      "etf_count": 2,
+      "etf_count": 1,
       "cur": {
         "big_holders": 12,
         "big_shares": 30665138,
@@ -490,7 +485,6 @@
         "00985A",
         "00999A",
         "00982A",
-        "00984A",
         "00993A",
         "00400A",
         "00401A",
@@ -499,7 +493,7 @@
         "00881",
         "009816"
       ],
-      "etf_count": 18,
+      "etf_count": 17,
       "cur": {
         "big_holders": 16,
         "big_shares": 52932458,
@@ -529,13 +523,12 @@
         "00406A",
         "00985A",
         "00982A",
-        "00993A",
         "00400A",
         "00408A",
         "00994A",
         "00995A"
       ],
-      "etf_count": 11,
+      "etf_count": 10,
       "cur": {
         "big_holders": 6,
         "big_shares": 7802975,
@@ -562,13 +555,14 @@
         "00991A",
         "00980A",
         "00999A",
+        "00984A",
         "00400A",
         "00918",
         "00919",
         "00939",
         "00940"
       ],
-      "etf_count": 8,
+      "etf_count": 9,
       "cur": {
         "big_holders": 46,
         "big_shares": 143316885,
@@ -725,9 +719,10 @@
       "code": "4576",
       "name": "大銀微系統",
       "etfs": [
-        "00405A"
+        "00405A",
+        "00984A"
       ],
-      "etf_count": 1,
+      "etf_count": 2,
       "cur": {
         "big_holders": 19,
         "big_shares": 71126315,
@@ -893,11 +888,9 @@
       "name": "矽力杰",
       "etfs": [
         "00405A",
-        "00984A",
-        "00993A",
         "00996A"
       ],
-      "etf_count": 4,
+      "etf_count": 2,
       "cur": {
         "big_holders": 70,
         "big_shares": 260724347,
@@ -1118,7 +1111,7 @@
         "00980A",
         "00985A",
         "00999A",
-        "00984A",
+        "00993A",
         "00400A",
         "00401A",
         "00408A",
@@ -1147,32 +1140,6 @@
       "d_holders": 2,
       "d_lots": 3513,
       "d_total_holders": -2843
-    },
-    {
-      "code": "3265",
-      "name": "台星科股份有限公司",
-      "etfs": [
-        "00984A"
-      ],
-      "etf_count": 1,
-      "cur": {
-        "big_holders": 11,
-        "big_shares": 86371549,
-        "big_pct": 63.38,
-        "total_holders": 15514,
-        "total_shares": 136261659
-      },
-      "prev": {
-        "big_holders": 9,
-        "big_shares": 85570476,
-        "big_pct": 62.79,
-        "total_holders": 15422,
-        "total_shares": 136261659
-      },
-      "d_pct": 0.59,
-      "d_holders": 2,
-      "d_lots": 801,
-      "d_total_holders": 92
     },
     {
       "code": "6271",
@@ -1254,32 +1221,6 @@
       "d_holders": 0,
       "d_lots": 1079,
       "d_total_holders": -70
-    },
-    {
-      "code": "4967",
-      "name": "十銓",
-      "etfs": [
-        "00984A"
-      ],
-      "etf_count": 1,
-      "cur": {
-        "big_holders": 6,
-        "big_shares": 13638465,
-        "big_pct": 13.66,
-        "total_holders": 66049,
-        "total_shares": 99826863
-      },
-      "prev": {
-        "big_holders": 6,
-        "big_shares": 12938465,
-        "big_pct": 13.12,
-        "total_holders": 66364,
-        "total_shares": 98566394
-      },
-      "d_pct": 0.54,
-      "d_holders": 0,
-      "d_lots": 700,
-      "d_total_holders": -315
     },
     {
       "code": "3042",
@@ -1501,7 +1442,7 @@
       "etfs": [
         "00991A",
         "00992A",
-        "00993A",
+        "00984A",
         "00918",
         "00929",
         "00939",
@@ -1569,6 +1510,7 @@
         "00985A",
         "00999A",
         "00982A",
+        "00984A",
         "00993A",
         "00400A",
         "00987A",
@@ -1580,7 +1522,7 @@
         "00881",
         "009816"
       ],
-      "etf_count": 21,
+      "etf_count": 22,
       "cur": {
         "big_holders": 55,
         "big_shares": 363917736,
@@ -1636,13 +1578,12 @@
       "code": "5871",
       "name": "中租-KY",
       "etfs": [
-        "00984A",
         "00401A",
         "00878",
         "00919",
         "00939"
       ],
-      "etf_count": 5,
+      "etf_count": 4,
       "cur": {
         "big_holders": 213,
         "big_shares": 1130024114,
@@ -1866,9 +1807,10 @@
       "code": "6782",
       "name": "視陽",
       "etfs": [
-        "00999A"
+        "00999A",
+        "00984A"
       ],
-      "etf_count": 1,
+      "etf_count": 2,
       "cur": {
         "big_holders": 9,
         "big_shares": 25080551,
@@ -2234,10 +2176,9 @@
       "code": "6196",
       "name": "帆宣",
       "etfs": [
-        "00984A",
         "00940"
       ],
-      "etf_count": 2,
+      "etf_count": 1,
       "cur": {
         "big_holders": 25,
         "big_shares": 146171918,
@@ -2449,8 +2390,6 @@
       "code": "2301",
       "name": "光寶科技",
       "etfs": [
-        "00984A",
-        "00993A",
         "00400A",
         "00408A",
         "00994A",
@@ -2460,7 +2399,7 @@
         "00929",
         "009816"
       ],
-      "etf_count": 10,
+      "etf_count": 8,
       "cur": {
         "big_holders": 261,
         "big_shares": 1683003357,
@@ -2566,6 +2505,8 @@
         "00980A",
         "00985A",
         "00982A",
+        "00984A",
+        "00993A",
         "00400A",
         "00401A",
         "00408A",
@@ -2580,7 +2521,7 @@
         "00939",
         "009816"
       ],
-      "etf_count": 21,
+      "etf_count": 23,
       "cur": {
         "big_holders": 332,
         "big_shares": 2236694715,
@@ -2700,14 +2641,13 @@
       "code": "2347",
       "name": "聯強",
       "etfs": [
-        "00984A",
         "0056",
         "00713",
         "00919",
         "00929",
         "00939"
       ],
-      "etf_count": 6,
+      "etf_count": 5,
       "cur": {
         "big_holders": 158,
         "big_shares": 1411197228,
@@ -2815,12 +2755,13 @@
       "name": "達發",
       "etfs": [
         "00985A",
+        "00984A",
         "00408A",
         "00994A",
         "00995A",
         "00996A"
       ],
-      "etf_count": 5,
+      "etf_count": 6,
       "cur": {
         "big_holders": 10,
         "big_shares": 128008836,
@@ -2893,14 +2834,13 @@
         "00405A",
         "00406A",
         "00982A",
-        "00984A",
         "00993A",
         "00400A",
         "00408A",
         "0050",
         "009816"
       ],
-      "etf_count": 11,
+      "etf_count": 10,
       "cur": {
         "big_holders": 100,
         "big_shares": 668687963,
@@ -2988,7 +2928,6 @@
       "etfs": [
         "00991A",
         "00403A",
-        "00984A",
         "00993A",
         "00401A",
         "0050",
@@ -2998,7 +2937,7 @@
         "00940",
         "009816"
       ],
-      "etf_count": 11,
+      "etf_count": 10,
       "cur": {
         "big_holders": 862,
         "big_shares": 11154479800,
@@ -3053,7 +2992,6 @@
         "00991A",
         "00406A",
         "00999A",
-        "00984A",
         "00401A",
         "0050",
         "0056",
@@ -3065,7 +3003,7 @@
         "00940",
         "009816"
       ],
-      "etf_count": 14,
+      "etf_count": 13,
       "cur": {
         "big_holders": 1295,
         "big_shares": 18081399638,
@@ -3225,13 +3163,14 @@
       "etfs": [
         "00980A",
         "00985A",
+        "00993A",
         "00400A",
         "00995A",
         "0056",
         "00713",
         "00940"
       ],
-      "etf_count": 7,
+      "etf_count": 8,
       "cur": {
         "big_holders": 130,
         "big_shares": 1061850985,
@@ -3286,10 +3225,9 @@
       "etfs": [
         "00980A",
         "00999A",
-        "00984A",
         "00401A"
       ],
-      "etf_count": 4,
+      "etf_count": 3,
       "cur": {
         "big_holders": 113,
         "big_shares": 827330542,
@@ -3428,11 +3366,12 @@
         "00985A",
         "00982A",
         "00984A",
+        "00993A",
         "00995A",
         "0050",
         "009816"
       ],
-      "etf_count": 8,
+      "etf_count": 9,
       "cur": {
         "big_holders": 59,
         "big_shares": 180180614,
@@ -3674,7 +3613,7 @@
       "etfs": [
         "00985A",
         "00999A",
-        "00984A",
+        "00993A",
         "0056",
         "00918",
         "00939",
@@ -3793,11 +3732,12 @@
     },
     {
       "code": "2207",
-      "name": "和泰車",
+      "name": "和泰",
       "etfs": [
+        "00984A",
         "00713"
       ],
-      "etf_count": 1,
+      "etf_count": 2,
       "cur": {
         "big_holders": 53,
         "big_shares": 464016403,
@@ -3821,10 +3761,9 @@
       "code": "2615",
       "name": "萬海",
       "etfs": [
-        "00984A",
         "00940"
       ],
-      "etf_count": 2,
+      "etf_count": 1,
       "cur": {
         "big_holders": 188,
         "big_shares": 2425570303,
@@ -3986,11 +3925,12 @@
     },
     {
       "code": "2597",
-      "name": "潤弘",
+      "name": "潤弘精密",
       "etfs": [
+        "00984A",
         "00919"
       ],
-      "etf_count": 1,
+      "etf_count": 2,
       "cur": {
         "big_holders": 25,
         "big_shares": 242888406,
@@ -4197,6 +4137,32 @@
       "d_total_holders": -84
     },
     {
+      "code": "5903",
+      "name": "全家商店",
+      "etfs": [
+        "00984A"
+      ],
+      "etf_count": 1,
+      "cur": {
+        "big_holders": 16,
+        "big_shares": 196876911,
+        "big_pct": 88.19,
+        "total_holders": 16686,
+        "total_shares": 223220000
+      },
+      "prev": {
+        "big_holders": 16,
+        "big_shares": 196876911,
+        "big_pct": 88.19,
+        "total_holders": 16876,
+        "total_shares": 223220000
+      },
+      "d_pct": 0.0,
+      "d_holders": 0,
+      "d_lots": 0,
+      "d_total_holders": -190
+    },
+    {
       "code": "6138",
       "name": "茂達電子",
       "etfs": [
@@ -4221,32 +4187,6 @@
       "d_holders": 0,
       "d_lots": 0,
       "d_total_holders": -142
-    },
-    {
-      "code": "6197",
-      "name": "佳必琪",
-      "etfs": [
-        "00984A"
-      ],
-      "etf_count": 1,
-      "cur": {
-        "big_holders": 9,
-        "big_shares": 46201980,
-        "big_pct": 36.53,
-        "total_holders": 51433,
-        "total_shares": 126464598
-      },
-      "prev": {
-        "big_holders": 9,
-        "big_shares": 46201980,
-        "big_pct": 36.53,
-        "total_holders": 51634,
-        "total_shares": 126459894
-      },
-      "d_pct": 0.0,
-      "d_holders": 0,
-      "d_lots": 0,
-      "d_total_holders": -201
     },
     {
       "code": "6683",
@@ -4299,6 +4239,32 @@
       "d_holders": 0,
       "d_lots": 0,
       "d_total_holders": -62
+    },
+    {
+      "code": "7711",
+      "name": "永擎",
+      "etfs": [
+        "00984A"
+      ],
+      "etf_count": 1,
+      "cur": {
+        "big_holders": 3,
+        "big_shares": 36662249,
+        "big_pct": 51.13,
+        "total_holders": 9993,
+        "total_shares": 71700445
+      },
+      "prev": {
+        "big_holders": 3,
+        "big_shares": 36662249,
+        "big_pct": 51.13,
+        "total_holders": 9936,
+        "total_shares": 71700445
+      },
+      "d_pct": 0.0,
+      "d_holders": 0,
+      "d_lots": 0,
+      "d_total_holders": 57
     },
     {
       "code": "7722",
@@ -4411,11 +4377,12 @@
       "code": "8464",
       "name": "億  豐",
       "etfs": [
+        "00984A",
         "00401A",
         "00713",
         "00918"
       ],
-      "etf_count": 3,
+      "etf_count": 4,
       "cur": {
         "big_holders": 44,
         "big_shares": 225292601,
@@ -4434,6 +4401,32 @@
       "d_holders": 0,
       "d_lots": 4,
       "d_total_holders": 44
+    },
+    {
+      "code": "3149",
+      "name": "正達國際",
+      "etfs": [
+        "00984A"
+      ],
+      "etf_count": 1,
+      "cur": {
+        "big_holders": 26,
+        "big_shares": 54703593,
+        "big_pct": 19.11,
+        "total_holders": 67691,
+        "total_shares": 286233604
+      },
+      "prev": {
+        "big_holders": 26,
+        "big_shares": 54729593,
+        "big_pct": 19.12,
+        "total_holders": 67742,
+        "total_shares": 286233604
+      },
+      "d_pct": -0.01,
+      "d_holders": 0,
+      "d_lots": -26,
+      "d_total_holders": -51
     },
     {
       "code": "6548",
@@ -4937,6 +4930,7 @@
         "00991A",
         "00403A",
         "00980A",
+        "00984A",
         "00400A",
         "00401A",
         "00408A",
@@ -4950,7 +4944,7 @@
         "00940",
         "009816"
       ],
-      "etf_count": 16,
+      "etf_count": 17,
       "cur": {
         "big_holders": 976,
         "big_shares": 15675070232,
@@ -5030,9 +5024,10 @@
       "name": "陽明",
       "etfs": [
         "00985A",
+        "00984A",
         "00939"
       ],
-      "etf_count": 2,
+      "etf_count": 3,
       "cur": {
         "big_holders": 186,
         "big_shares": 2246691836,
@@ -5056,7 +5051,6 @@
       "code": "3034",
       "name": "聯詠",
       "etfs": [
-        "00984A",
         "00401A",
         "0056",
         "00713",
@@ -5067,7 +5061,7 @@
         "00939",
         "00940"
       ],
-      "etf_count": 10,
+      "etf_count": 9,
       "cur": {
         "big_holders": 105,
         "big_shares": 364564632,
@@ -5101,6 +5095,7 @@
         "00980A",
         "00985A",
         "00999A",
+        "00984A",
         "00993A",
         "00400A",
         "00987A",
@@ -5111,7 +5106,7 @@
         "0050",
         "00881"
       ],
-      "etf_count": 19,
+      "etf_count": 20,
       "cur": {
         "big_holders": 33,
         "big_shares": 86925976,
@@ -5185,6 +5180,32 @@
       "d_holders": -3,
       "d_lots": -2615,
       "d_total_holders": -1392
+    },
+    {
+      "code": "8415",
+      "name": "大國鋼",
+      "etfs": [
+        "00984A"
+      ],
+      "etf_count": 1,
+      "cur": {
+        "big_holders": 79,
+        "big_shares": 929950877,
+        "big_pct": 90.15,
+        "total_holders": 8133,
+        "total_shares": 1031500000
+      },
+      "prev": {
+        "big_holders": 81,
+        "big_shares": 930555358,
+        "big_pct": 90.21,
+        "total_holders": 8504,
+        "total_shares": 1031500000
+      },
+      "d_pct": -0.06,
+      "d_holders": -2,
+      "d_lots": -604,
+      "d_total_holders": -371
     },
     {
       "code": "3005",
@@ -5292,7 +5313,6 @@
       "etfs": [
         "00406A",
         "00999A",
-        "00984A",
         "00401A",
         "0050",
         "0056",
@@ -5302,7 +5322,7 @@
         "00940",
         "009816"
       ],
-      "etf_count": 11,
+      "etf_count": 10,
       "cur": {
         "big_holders": 849,
         "big_shares": 12055289751,
@@ -5460,6 +5480,7 @@
       "etfs": [
         "00985A",
         "00999A",
+        "00984A",
         "00401A",
         "0050",
         "0056",
@@ -5470,7 +5491,7 @@
         "00939",
         "00940"
       ],
-      "etf_count": 11,
+      "etf_count": 12,
       "cur": {
         "big_holders": 229,
         "big_shares": 3281223471,
@@ -5546,12 +5567,11 @@
       "code": "2801",
       "name": "彰銀",
       "etfs": [
-        "00984A",
         "00918",
         "00939",
         "00940"
       ],
-      "etf_count": 4,
+      "etf_count": 3,
       "cur": {
         "big_holders": 570,
         "big_shares": 9014211283,
@@ -5691,7 +5711,6 @@
         "00980A",
         "00999A",
         "00982A",
-        "00984A",
         "00993A",
         "00408A",
         "00994A",
@@ -5699,7 +5718,7 @@
         "00996A",
         "00881"
       ],
-      "etf_count": 14,
+      "etf_count": 13,
       "cur": {
         "big_holders": 41,
         "big_shares": 139618432,
@@ -5776,13 +5795,14 @@
       "name": "儒鴻企業",
       "etfs": [
         "00991A",
+        "00984A",
         "00400A",
         "00401A",
         "00713",
         "00918",
         "00940"
       ],
-      "etf_count": 6,
+      "etf_count": 7,
       "cur": {
         "big_holders": 49,
         "big_shares": 197033462,
@@ -5816,6 +5836,8 @@
         "00980A",
         "00985A",
         "00999A",
+        "00984A",
+        "00993A",
         "00400A",
         "00401A",
         "00408A",
@@ -5825,7 +5847,7 @@
         "00881",
         "009816"
       ],
-      "etf_count": 18,
+      "etf_count": 20,
       "cur": {
         "big_holders": 98,
         "big_shares": 327291648,
@@ -6089,11 +6111,10 @@
       "code": "2637",
       "name": "慧洋-KY",
       "etfs": [
-        "00984A",
         "00400A",
         "00919"
       ],
-      "etf_count": 3,
+      "etf_count": 2,
       "cur": {
         "big_holders": 89,
         "big_shares": 589010847,
@@ -6614,10 +6635,9 @@
       "name": "台塑",
       "etfs": [
         "00985A",
-        "00984A",
         "009816"
       ],
-      "etf_count": 3,
+      "etf_count": 2,
       "cur": {
         "big_holders": 308,
         "big_shares": 4619374134,
@@ -6734,6 +6754,32 @@
       "d_total_holders": 2154
     },
     {
+      "code": "1409",
+      "name": "新纖",
+      "etfs": [
+        "00984A"
+      ],
+      "etf_count": 1,
+      "cur": {
+        "big_holders": 112,
+        "big_shares": 936280204,
+        "big_pct": 57.85,
+        "total_holders": 150621,
+        "total_shares": 1618409286
+      },
+      "prev": {
+        "big_holders": 112,
+        "big_shares": 941583391,
+        "big_pct": 58.17,
+        "total_holders": 150224,
+        "total_shares": 1618409286
+      },
+      "d_pct": -0.32,
+      "d_holders": 0,
+      "d_lots": -5303,
+      "d_total_holders": 397
+    },
+    {
       "code": "2360",
       "name": "致茂電子",
       "etfs": [
@@ -6795,11 +6841,12 @@
     },
     {
       "code": "9917",
-      "name": "中保科",
+      "name": "中保",
       "etfs": [
+        "00984A",
         "00713"
       ],
-      "etf_count": 1,
+      "etf_count": 2,
       "cur": {
         "big_holders": 56,
         "big_shares": 338157701,
@@ -7006,10 +7053,9 @@
       "code": "6147",
       "name": "頎邦",
       "etfs": [
-        "00993A",
         "00401A"
       ],
-      "etf_count": 2,
+      "etf_count": 1,
       "cur": {
         "big_holders": 81,
         "big_shares": 422462109,
@@ -7088,10 +7134,9 @@
       "code": "1605",
       "name": "華新麗華",
       "etfs": [
-        "00985A",
-        "00984A"
+        "00985A"
       ],
-      "etf_count": 2,
+      "etf_count": 1,
       "cur": {
         "big_holders": 201,
         "big_shares": 3160355680,
@@ -7288,6 +7333,7 @@
         "00406A",
         "00980A",
         "00985A",
+        "00993A",
         "00401A",
         "00408A",
         "00994A",
@@ -7302,7 +7348,7 @@
         "00940",
         "009816"
       ],
-      "etf_count": 19,
+      "etf_count": 20,
       "cur": {
         "big_holders": 635,
         "big_shares": 8227630128,
@@ -7323,44 +7369,17 @@
       "d_total_holders": 9970
     },
     {
-      "code": "2634",
-      "name": "漢翔公司",
-      "etfs": [
-        "00984A"
-      ],
-      "etf_count": 1,
-      "cur": {
-        "big_holders": 32,
-        "big_shares": 439449949,
-        "big_pct": 46.65,
-        "total_holders": 110276,
-        "total_shares": 941867101
-      },
-      "prev": {
-        "big_holders": 36,
-        "big_shares": 444376781,
-        "big_pct": 47.18,
-        "total_holders": 110342,
-        "total_shares": 941867101
-      },
-      "d_pct": -0.53,
-      "d_holders": -4,
-      "d_lots": -4927,
-      "d_total_holders": -66
-    },
-    {
       "code": "5434",
       "name": "崇越",
       "etfs": [
         "00999A",
-        "00984A",
         "00400A",
         "00408A",
         "00994A",
         "00713",
         "00929"
       ],
-      "etf_count": 7,
+      "etf_count": 6,
       "cur": {
         "big_holders": 28,
         "big_shares": 79662245,
@@ -7413,7 +7432,6 @@
       "etfs": [
         "00999A",
         "00982A",
-        "00984A",
         "00993A",
         "00400A",
         "00995A",
@@ -7422,7 +7440,7 @@
         "00929",
         "00939"
       ],
-      "etf_count": 10,
+      "etf_count": 9,
       "cur": {
         "big_holders": 189,
         "big_shares": 1321717104,
@@ -7519,32 +7537,6 @@
       "d_holders": 1,
       "d_lots": -1873,
       "d_total_holders": 69
-    },
-    {
-      "code": "5351",
-      "name": "鈺創",
-      "etfs": [
-        "00984A"
-      ],
-      "etf_count": 1,
-      "cur": {
-        "big_holders": 25,
-        "big_shares": 84521473,
-        "big_pct": 25.68,
-        "total_holders": 115196,
-        "total_shares": 329056781
-      },
-      "prev": {
-        "big_holders": 25,
-        "big_shares": 87046059,
-        "big_pct": 26.45,
-        "total_holders": 115852,
-        "total_shares": 329056781
-      },
-      "d_pct": -0.77,
-      "d_holders": 0,
-      "d_lots": -2525,
-      "d_total_holders": -656
     },
     {
       "code": "2449",
@@ -7671,12 +7663,11 @@
         "00992A",
         "00406A",
         "00984A",
-        "00993A",
         "00408A",
         "00994A",
         "00995A"
       ],
-      "etf_count": 10,
+      "etf_count": 9,
       "cur": {
         "big_holders": 26,
         "big_shares": 74044367,
@@ -7759,13 +7750,12 @@
         "00980A",
         "00982A",
         "00984A",
-        "00993A",
         "00408A",
         "00994A",
         "00995A",
         "00996A"
       ],
-      "etf_count": 10,
+      "etf_count": 9,
       "cur": {
         "big_holders": 31,
         "big_shares": 195225587,
@@ -8030,32 +8020,6 @@
       "d_holders": 0,
       "d_lots": -97436,
       "d_total_holders": 24548
-    },
-    {
-      "code": "3006",
-      "name": "晶豪",
-      "etfs": [
-        "00984A"
-      ],
-      "etf_count": 1,
-      "cur": {
-        "big_holders": 34,
-        "big_shares": 96144266,
-        "big_pct": 32.24,
-        "total_holders": 76540,
-        "total_shares": 298127841
-      },
-      "prev": {
-        "big_holders": 38,
-        "big_shares": 109430236,
-        "big_pct": 36.7,
-        "total_holders": 73206,
-        "total_shares": 298127841
-      },
-      "d_pct": -4.46,
-      "d_holders": -4,
-      "d_lots": -13286,
-      "d_total_holders": 3334
     },
     {
       "code": "8996",
