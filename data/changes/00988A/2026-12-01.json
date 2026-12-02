@@ -1,0 +1,106 @@
+{
+  "etf_ticker": "00988A",
+  "as_of_date": "2026-12-01",
+  "prev_as_of_date": "2026-11-30",
+  "compared_at": "2026-12-02T18:57:23+08:00",
+  "source": "uni_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 1,
+    "increase": 4,
+    "decrease": 2,
+    "full_exit": 1
+  },
+  "first_buy": [
+    {
+      "stock_code": "GOOGL US",
+      "stock_name": "ALPHABET INC-CL A(Alphabet公司)",
+      "prev_shares": 0,
+      "curr_shares": 13000,
+      "shares_delta": 13000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.35,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "ANT US",
+      "stock_name": "ANTHROPIC PBC-CL A",
+      "prev_shares": 83157,
+      "curr_shares": 173157,
+      "shares_delta": 90000,
+      "prev_weight_pct": 0.79,
+      "curr_weight_pct": 1.7,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "009150 KS",
+      "stock_name": "Samsung Electro-Mechanics co(009150 ks)",
+      "prev_shares": 10000,
+      "curr_shares": 18000,
+      "shares_delta": 8000,
+      "prev_weight_pct": 0.62,
+      "curr_weight_pct": 1.13,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "COHR US",
+      "stock_name": "COHERENT INC",
+      "prev_shares": 40000,
+      "curr_shares": 46569,
+      "shares_delta": 6569,
+      "prev_weight_pct": 0.87,
+      "curr_weight_pct": 1.1,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3037",
+      "stock_name": "欣興",
+      "prev_shares": 1350000,
+      "curr_shares": 1354000,
+      "shares_delta": 4000,
+      "prev_weight_pct": 2.61,
+      "curr_weight_pct": 2.84,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "AAPL US",
+      "stock_name": "APPLE INC(蘋果公司)",
+      "prev_shares": 180000,
+      "curr_shares": 100000,
+      "shares_delta": -80000,
+      "prev_weight_pct": 5.72,
+      "curr_weight_pct": 3.11,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "MSFT US",
+      "stock_name": "MICROSOFT CORP(微軟公司)",
+      "prev_shares": 160000,
+      "curr_shares": 140000,
+      "shares_delta": -20000,
+      "prev_weight_pct": 7.0,
+      "curr_weight_pct": 5.89,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": [
+    {
+      "stock_code": "V US",
+      "stock_name": "VISA INC-CLASS A SHARES",
+      "prev_shares": 4000,
+      "curr_shares": 0,
+      "shares_delta": -4000,
+      "prev_weight_pct": 0.15,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}
