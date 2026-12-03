@@ -4,7 +4,7 @@
     "https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL",
     "https://www.twse.com.tw/exchangeReport/STOCK_DAY"
   ],
-  "updated_at": "2026-12-02T21:38:10+08:00",
+  "updated_at": "2026-12-03T18:51:58+08:00",
   "rows": [
     {
       "date": "2025-10-30",
@@ -1587,12 +1587,18 @@
     {
       "date": "2026-12-01",
       "close": 97.9,
-      "volume": 158046454.0,
+      "volume": null,
       "src": "twse"
     },
     {
       "date": "2026-12-02",
       "close": 97.3,
+      "volume": 133826602.0,
+      "src": "twse"
+    },
+    {
+      "date": "2026-12-03",
+      "close": 99.2,
       "volume": null,
       "src": "twse"
     }

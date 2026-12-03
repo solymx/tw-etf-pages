@@ -1,0 +1,68 @@
+{
+  "etf_ticker": "00406A",
+  "as_of_date": "2026-12-03",
+  "source": "ctbc_official_holding_weight",
+  "source_page": "https://www.ctbcinvestments.com/etfprod/00406A/pcf",
+  "fetched_at": "2026-12-03T18:50:47+08:00",
+  "nav_total_raw": "193,744,065,443",
+  "option_sum_pct": -21.06,
+  "future_sum_pct": 23.64,
+  "stock_sum_pct": 83.62,
+  "options": [
+    {
+      "code": "TX2",
+      "name": "臺指選擇權第二週週三到期契約",
+      "right": "C",
+      "side": "sell",
+      "contracts": 6600,
+      "month": "202612",
+      "weight_pct": -4.89,
+      "amount_raw": "1.00"
+    },
+    {
+      "code": "TXU",
+      "name": "臺指選擇權第一週週五到期契約",
+      "right": "C",
+      "side": "sell",
+      "contracts": 20200,
+      "month": "202612",
+      "weight_pct": -16.17,
+      "amount_raw": "1.00"
+    }
+  ],
+  "futures": [
+    {
+      "code": "TX",
+      "name": "臺股期貨",
+      "side": "long",
+      "contracts": 5330,
+      "month": "202612",
+      "weight_pct": 23.12
+    },
+    {
+      "code": "TX",
+      "name": "臺股期貨",
+      "side": "long",
+      "contracts": 120,
+      "month": "202701",
+      "weight_pct": 0.52
+    }
+  ],
+  "other_assets": {
+    "MARGIN": {
+      "name": "保證金",
+      "amount": 18876984948.0,
+      "weight_pct": 9.74
+    },
+    "CASH": {
+      "name": "現金",
+      "amount": 18530004665.0,
+      "weight_pct": 9.56
+    },
+    "PAYRCIV": {
+      "name": "應收(付)證券款",
+      "amount": 253147923.0,
+      "weight_pct": 0.0
+    }
+  }
+}
