@@ -1,0 +1,96 @@
+{
+  "etf_ticker": "00988A",
+  "as_of_date": "2026-12-03",
+  "prev_as_of_date": "2026-12-02",
+  "compared_at": "2026-12-04T18:50:44+08:00",
+  "source": "uni_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 1,
+    "increase": 4,
+    "decrease": 1,
+    "full_exit": 1
+  },
+  "first_buy": [
+    {
+      "stock_code": "007660 KS",
+      "stock_name": "ISUPETASYS CO LTD",
+      "prev_shares": 0,
+      "curr_shares": 90000,
+      "shares_delta": 90000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.49,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "ANT US",
+      "stock_name": "ANTHROPIC PBC-CL A",
+      "prev_shares": 173157,
+      "curr_shares": 293157,
+      "shares_delta": 120000,
+      "prev_weight_pct": 1.72,
+      "curr_weight_pct": 3.01,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "COHR US",
+      "stock_name": "COHERENT INC",
+      "prev_shares": 46569,
+      "curr_shares": 91569,
+      "shares_delta": 45000,
+      "prev_weight_pct": 1.08,
+      "curr_weight_pct": 2.1,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2383",
+      "stock_name": "台光電",
+      "prev_shares": 18000,
+      "curr_shares": 52000,
+      "shares_delta": 34000,
+      "prev_weight_pct": 0.2,
+      "curr_weight_pct": 0.61,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "009150 KS",
+      "stock_name": "Samsung Electro-Mechanics co(009150 ks)",
+      "prev_shares": 26000,
+      "curr_shares": 36000,
+      "shares_delta": 10000,
+      "prev_weight_pct": 1.73,
+      "curr_weight_pct": 2.44,
+      "streak_days": 3
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "MSFT US",
+      "stock_name": "MICROSOFT CORP(微軟公司)",
+      "prev_shares": 90000,
+      "curr_shares": 60000,
+      "shares_delta": -30000,
+      "prev_weight_pct": 3.81,
+      "curr_weight_pct": 2.38,
+      "streak_days": 3
+    }
+  ],
+  "full_exit": [
+    {
+      "stock_code": "7532 JP",
+      "stock_name": "DON QUIJOTE CO LTD",
+      "prev_shares": 1000000,
+      "curr_shares": 0,
+      "shares_delta": -1000000,
+      "prev_weight_pct": 0.44,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}

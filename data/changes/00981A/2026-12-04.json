@@ -1,0 +1,75 @@
+{
+  "etf_ticker": "00981A",
+  "as_of_date": "2026-12-04",
+  "prev_as_of_date": "2026-12-03",
+  "compared_at": "2026-12-04T18:50:42+08:00",
+  "source": "uni_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 1,
+    "increase": 3,
+    "decrease": 1,
+    "full_exit": 0
+  },
+  "first_buy": [
+    {
+      "stock_code": "2301",
+      "stock_name": "光寶科",
+      "prev_shares": 0,
+      "curr_shares": 592000,
+      "shares_delta": 592000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.04,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "3711",
+      "stock_name": "日月光投控",
+      "prev_shares": 25561000,
+      "curr_shares": 27417000,
+      "shares_delta": 1856000,
+      "prev_weight_pct": 5.01,
+      "curr_weight_pct": 5.53,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2449",
+      "stock_name": "京元電子",
+      "prev_shares": 7806450,
+      "curr_shares": 7956450,
+      "shares_delta": 150000,
+      "prev_weight_pct": 0.54,
+      "curr_weight_pct": 0.56,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "3443",
+      "stock_name": "創意",
+      "prev_shares": 1095000,
+      "curr_shares": 1177000,
+      "shares_delta": 82000,
+      "prev_weight_pct": 2.42,
+      "curr_weight_pct": 2.76,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "6669",
+      "stock_name": "緯穎",
+      "prev_shares": 2248561,
+      "curr_shares": 1582561,
+      "shares_delta": -666000,
+      "prev_weight_pct": 1.23,
+      "curr_weight_pct": 0.85,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}

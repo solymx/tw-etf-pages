@@ -1,0 +1,64 @@
+{
+  "etf_ticker": "00403A",
+  "as_of_date": "2026-12-04",
+  "prev_as_of_date": "2026-12-03",
+  "compared_at": "2026-12-04T18:50:48+08:00",
+  "source": "uni_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 3,
+    "decrease": 1,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "2454",
+      "stock_name": "聯發科",
+      "prev_shares": 2050000,
+      "curr_shares": 2140000,
+      "shares_delta": 90000,
+      "prev_weight_pct": 6.33,
+      "curr_weight_pct": 6.57,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2383",
+      "stock_name": "台光電",
+      "prev_shares": 1389000,
+      "curr_shares": 1460000,
+      "shares_delta": 71000,
+      "prev_weight_pct": 4.93,
+      "curr_weight_pct": 5.21,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "3661",
+      "stock_name": "世芯-KY",
+      "prev_shares": 210000,
+      "curr_shares": 255000,
+      "shares_delta": 45000,
+      "prev_weight_pct": 0.68,
+      "curr_weight_pct": 0.86,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "3665",
+      "stock_name": "貿聯-KY",
+      "prev_shares": 1300000,
+      "curr_shares": 1130000,
+      "shares_delta": -170000,
+      "prev_weight_pct": 1.8,
+      "curr_weight_pct": 1.5,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}

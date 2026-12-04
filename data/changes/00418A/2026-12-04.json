@@ -1,0 +1,65 @@
+{
+  "etf_ticker": "00418A",
+  "as_of_date": "2026-12-04",
+  "prev_as_of_date": "2026-12-03",
+  "compared_at": "2026-12-04T18:50:46+08:00",
+  "source": "fh_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 1,
+    "increase": 1,
+    "decrease": 2,
+    "full_exit": 0
+  },
+  "first_buy": [
+    {
+      "stock_code": "5274",
+      "stock_name": "信驊科技",
+      "prev_shares": 0,
+      "curr_shares": 7000,
+      "shares_delta": 7000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.961,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "2360",
+      "stock_name": "致茂電子",
+      "prev_shares": 178000,
+      "curr_shares": 190000,
+      "shares_delta": 12000,
+      "prev_weight_pct": 2.604,
+      "curr_weight_pct": 2.763,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "2330",
+      "stock_name": "台灣積體",
+      "prev_shares": 390000,
+      "curr_shares": 370000,
+      "shares_delta": -20000,
+      "prev_weight_pct": 9.784,
+      "curr_weight_pct": 9.462,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2454",
+      "stock_name": "聯發科技",
+      "prev_shares": 69000,
+      "curr_shares": 57000,
+      "shares_delta": -12000,
+      "prev_weight_pct": 2.987,
+      "curr_weight_pct": 2.483,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}

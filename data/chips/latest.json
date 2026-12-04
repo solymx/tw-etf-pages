@@ -1,7 +1,7 @@
 {
   "data_date": "20261127",
   "prev_date": "20261120",
-  "generated_at": "2026-12-03T21:37:50+08:00",
+  "generated_at": "2026-12-04T18:51:39+08:00",
   "definition": "持股 1,000 張以上（TDCC 持股分級 15：1,000,001 股以上）",
   "notable_pp": 0.5,
   "sources": {
@@ -9,14 +9,14 @@
     "history_query": "https://www.tdcc.com.tw/portal/zh/smWeb/qryStock"
   },
   "summary": {
-    "stocks": 260,
-    "with_data": 260,
+    "stocks": 259,
+    "with_data": 259,
     "missing": 0,
     "up": 126,
-    "down": 119,
+    "down": 118,
     "flat": 15,
     "notable_up": 39,
-    "notable_down": 26,
+    "notable_down": 25,
     "tilt": "混雜（略偏增）",
     "avg_d_pct_etf_weighted": 0.054
   },
@@ -78,7 +78,6 @@
     "1560",
     "2351",
     "3028",
-    "4991",
     "2449",
     "9958",
     "2316",
@@ -2363,8 +2362,9 @@
     },
     {
       "code": "2301",
-      "name": "光寶科技",
+      "name": "光寶科",
       "etfs": [
+        "00981A",
         "00400A",
         "00408A",
         "00994A",
@@ -2374,7 +2374,7 @@
         "00929",
         "009816"
       ],
-      "etf_count": 8,
+      "etf_count": 9,
       "cur": {
         "big_holders": 261,
         "big_shares": 1683003357,
@@ -5207,6 +5207,7 @@
       "etfs": [
         "00981A",
         "00991A",
+        "00418A",
         "00403A",
         "00992A",
         "00405A",
@@ -5218,7 +5219,7 @@
         "00401A",
         "00995A"
       ],
-      "etf_count": 12,
+      "etf_count": 13,
       "cur": {
         "big_holders": 4,
         "big_shares": 8863261,
@@ -5674,7 +5675,6 @@
         "00981A",
         "00992A",
         "00405A",
-        "00406A",
         "00980A",
         "00999A",
         "00982A",
@@ -5685,7 +5685,7 @@
         "00996A",
         "00881"
       ],
-      "etf_count": 13,
+      "etf_count": 12,
       "cur": {
         "big_holders": 41,
         "big_shares": 139618432,
@@ -6752,6 +6752,7 @@
       "etfs": [
         "00418A",
         "00403A",
+        "00406A",
         "00980A",
         "00400A",
         "00401A",
@@ -6760,7 +6761,7 @@
         "00881",
         "009816"
       ],
-      "etf_count": 9,
+      "etf_count": 10,
       "cur": {
         "big_holders": 75,
         "big_shares": 232580230,
@@ -7541,32 +7542,6 @@
       "d_holders": 2,
       "d_lots": -11453,
       "d_total_holders": 1167
-    },
-    {
-      "code": "4991",
-      "name": "環宇-KY",
-      "etfs": [
-        "00987A"
-      ],
-      "etf_count": 1,
-      "cur": {
-        "big_holders": 9,
-        "big_shares": 43479320,
-        "big_pct": 35.83,
-        "total_holders": 62608,
-        "total_shares": 121340705
-      },
-      "prev": {
-        "big_holders": 10,
-        "big_shares": 44647619,
-        "big_pct": 36.79,
-        "total_holders": 62888,
-        "total_shares": 121340705
-      },
-      "d_pct": -0.96,
-      "d_holders": -1,
-      "d_lots": -1168,
-      "d_total_holders": -280
     },
     {
       "code": "3028",
