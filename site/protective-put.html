@@ -11,7 +11,7 @@
 <div class="layout single"><div class="main">
 <header class="page-header">
   <h1>☂️ 買臺指賣權當保險</h1>
-  <p class="muted">選擇權快照日 <strong>2026-12-03</strong>；指數 2026-12-03 收盤 42,043.09，一口名目 2,102,154 元（每點 50 元，TXO 歐式）。本頁是<strong>買方避險</strong>，和「賣方風險燈號」不同。每天 13:45 後更新。</p>
+  <p class="muted">選擇權快照日 <strong>2026-12-04</strong>；指數 2026-12-04 收盤 40,963.46，一口名目 2,048,173 元（每點 50 元，TXO 歐式）。本頁是<strong>買方避險</strong>，和「賣方風險燈號」不同。每天 13:45 後更新。</p>
   
 <nav class="nav-inline">
   <a href="index.html#part_overview">← 回首頁「今日多空總覽」</a>
@@ -51,7 +51,7 @@
 </section>
 
 <div class="empty-box">🛡️ <strong>避險工具，不是買賣訊號。</strong>本頁用來估算避險口數或說明風險，不承諾績效。</div>
-<div class="empty-box">⚠️ 期交所 OpenAPI 本次抓取失敗（Expecting value: line 1 column 1 (char 0)）；以下沿用 2026-12-03 的快照。</div>
+
 
 <div class="mg-card st-card">
   <div class="kd-card-head">
@@ -59,14 +59,14 @@
       <div class="muted">中性偏防守＝約 1 倍理論口數；偏空＝明顯超過；無保護＝沒有部位或已到期。價差跌破低履約後不再保護。預設未輸入＝無保護。</div></div>
     <div class="mg-big"><span class="st-badge st-na">無保護</span></div>
   </div>
-  <p>本頁是買方避險（買賣權當保險），和「賣方風險燈號」不同；未輸入部位＝無保護。指數 2026-12-03 收盤 42,043.09，一口名目 2,102,154 元（×50）。最近週選 202612F1 價平賣權權利金 453.0 點（約 22,650 元／口，示例）。臺指 VIX 46.12（2026-12-07）：權利金會隨隱含波動變貴或變便宜，這裡不把 VIX 當買賣訊號。期交所本次抓取失敗，沿用 2026-12-03 快照。</p>
+  <p>本頁是買方避險（買賣權當保險），和「賣方風險燈號」不同；未輸入部位＝無保護。指數 2026-12-04 收盤 40,963.46，一口名目 2,048,173 元（×50）。最近週選 202612W2 價平賣權權利金 940.0 點（約 47,000 元／口，示例）。臺指 VIX 46.12（2026-12-07）：權利金會隨隱含波動變貴或變便宜，這裡不把 VIX 當買賣訊號。</p>
 </div>
 
 <section class="mg-card st-card" id="calc">
   <h3 class="kd-title">理論口數試算（瀏覽器端，不會上傳）</h3>
   <p class="muted">需避險金額 ＝ 組合市值 × beta；理論口數 ＝ 需避險金額 ÷（指數 × 50）。沒輸入 beta 時以 1 計算並標示假設。</p>
   <div class="st-calc" data-put-calc
-       data-spot="42043.09"
+       data-spot="40963.46"
        data-mult="50">
     <label>持股市值（元）<input type="number" name="value" min="0" step="10000" placeholder="請輸入"></label>
     <label>beta（空白＝假設 1）<input type="number" name="beta" step="0.01" placeholder="1（假設）"></label>
@@ -83,105 +83,105 @@
 
 
 <section>
-  <h3 class="section-title">最近週選 202612F1（到期 2026-12-04，距快照 1 天）</h3>
+  <h3 class="section-title">最近週選 202612W2（到期 2026-12-09，距快照 5 天）</h3>
   <div class="table-wrap">
-  <table class="report kd-table st-table" data-put-table data-code="202612F1">
+  <table class="report kd-table st-table" data-put-table data-code="202612W2">
   <thead><tr><th>檔位</th><th>履約價</th><th>實際價外</th><th>結算價（點）</th><th>權利金 ×50（元／口）</th><th>收盤</th><th>成交量</th><th>未平倉</th><th>流動性</th></tr></thead>
   <tbody>
   
-  <tr data-prem="453.0" data-twd="22650.0" data-label="價平">
+  <tr data-prem="940.0" data-twd="47000.0" data-label="價平">
     <td>價平</td>
-    <td class="num"><strong>42,050</strong></td>
-    <td class="num">+0.0%</td>
-    <td class="num">453.0</td>
-    <td class="num">22,650</td>
-    <td class="num">430.0</td>
-    <td class="num">182</td>
-    <td class="num">76</td>
-    <td>—</td>
+    <td class="num"><strong>40,950</strong></td>
+    <td class="num">-0.0%</td>
+    <td class="num">940.0</td>
+    <td class="num">47,000</td>
+    <td class="num">975.0</td>
+    <td class="num">24</td>
+    <td class="num">15</td>
+    <td><span class="muted">成交偏低（&lt;100 口，自算）</span></td>
   </tr>
   
-  <tr data-prem="21.0" data-twd="1050.0" data-label="約價外 5%">
+  <tr data-prem="303.0" data-twd="15150.0" data-label="約價外 5%">
     <td>約價外 5%（經驗值／示例）</td>
-    <td class="num"><strong>39,950</strong></td>
+    <td class="num"><strong>38,900</strong></td>
     <td class="num">-5.0%</td>
-    <td class="num">21.0</td>
-    <td class="num">1,050</td>
-    <td class="num">21.0</td>
-    <td class="num">564</td>
-    <td class="num">131</td>
-    <td>—</td>
+    <td class="num">303.0</td>
+    <td class="num">15,150</td>
+    <td class="num">320.0</td>
+    <td class="num">44</td>
+    <td class="num">13</td>
+    <td><span class="muted">成交偏低（&lt;100 口，自算）</span></td>
   </tr>
   
-  <tr data-prem="0.5" data-twd="25.0" data-label="約價外 10%">
+  <tr data-prem="118.0" data-twd="5900.0" data-label="約價外 10%">
     <td>約價外 10%（經驗值／示例）</td>
-    <td class="num"><strong>37,850</strong></td>
-    <td class="num">-10.0%</td>
-    <td class="num">0.5</td>
-    <td class="num">25</td>
-    <td class="num">0.5</td>
-    <td class="num">240</td>
-    <td class="num">230</td>
-    <td>—</td>
+    <td class="num"><strong>36,900</strong></td>
+    <td class="num">-9.9%</td>
+    <td class="num">118.0</td>
+    <td class="num">5,900</td>
+    <td class="num">130.0</td>
+    <td class="num">18</td>
+    <td class="num">68</td>
+    <td><span class="muted">成交偏低（&lt;100 口，自算）</span></td>
   </tr>
   
   </tbody></table></div>
   
-  <p>示例價差（經驗值／示例）：買 42,050 賣權、賣 39,950 賣權。
-     淨權利金 432.0 點（21,600 元／組）；
-     最大保護 ＝ 履約差 2,100 − 淨權利金 ＝ 1668.0 點（83,400 元）。
+  <p>示例價差（經驗值／示例）：買 40,950 賣權、賣 38,900 賣權。
+     淨權利金 637.0 點（31,850 元／組）；
+     最大保護 ＝ 履約差 2,050 − 淨權利金 ＝ 1413.0 點（70,650 元）。
      指數跌破低履約後不再加保護。</p>
   
 </section>
 
 <section>
-  <h3 class="section-title">最近月選 202612（到期 2026-12-16，距快照 13 天）</h3>
+  <h3 class="section-title">最近月選 202612（到期 2026-12-16，距快照 12 天）</h3>
   <div class="table-wrap">
   <table class="report kd-table st-table" data-put-table data-code="202612">
   <thead><tr><th>檔位</th><th>履約價</th><th>實際價外</th><th>結算價（點）</th><th>權利金 ×50（元／口）</th><th>收盤</th><th>成交量</th><th>未平倉</th><th>流動性</th></tr></thead>
   <tbody>
   
-  <tr data-prem="1190.0" data-twd="59500.0" data-label="價平">
+  <tr data-prem="1360.0" data-twd="68000.0" data-label="價平">
     <td>價平</td>
-    <td class="num"><strong>42,000</strong></td>
-    <td class="num">-0.1%</td>
-    <td class="num">1190.0</td>
-    <td class="num">59,500</td>
-    <td class="num">1190.0</td>
-    <td class="num">158</td>
-    <td class="num">420</td>
-    <td>—</td>
-  </tr>
-  
-  <tr data-prem="520.0" data-twd="26000.0" data-label="約價外 5%">
-    <td>約價外 5%（經驗值／示例）</td>
-    <td class="num"><strong>39,900</strong></td>
-    <td class="num">-5.1%</td>
-    <td class="num">520.0</td>
-    <td class="num">26,000</td>
-    <td class="num">488.0</td>
-    <td class="num">1</td>
-    <td class="num">29</td>
+    <td class="num"><strong>40,950</strong></td>
+    <td class="num">-0.0%</td>
+    <td class="num">1360.0</td>
+    <td class="num">68,000</td>
+    <td class="num">1310.0</td>
+    <td class="num">16</td>
+    <td class="num">2</td>
     <td><span class="muted">成交偏低（&lt;100 口，自算）</span></td>
   </tr>
   
-  <tr data-prem="226.0" data-twd="11300.0" data-label="約價外 10%">
+  <tr data-prem="645.0" data-twd="32250.0" data-label="約價外 5%">
+    <td>約價外 5%（經驗值／示例）</td>
+    <td class="num"><strong>38,900</strong></td>
+    <td class="num">-5.0%</td>
+    <td class="num">645.0</td>
+    <td class="num">32,250</td>
+    <td class="num">615.0</td>
+    <td class="num">14</td>
+    <td class="num">114</td>
+    <td><span class="muted">成交偏低（&lt;100 口，自算）</span></td>
+  </tr>
+  
+  <tr data-prem="312.0" data-twd="15600.0" data-label="約價外 10%">
     <td>約價外 10%（經驗值／示例）</td>
-    <td class="num"><strong>37,800</strong></td>
-    <td class="num">-10.1%</td>
-    <td class="num">226.0</td>
-    <td class="num">11,300</td>
-    <td class="num">226.0</td>
-    <td class="num">4</td>
-    <td class="num">73</td>
+    <td class="num"><strong>36,900</strong></td>
+    <td class="num">-9.9%</td>
+    <td class="num">312.0</td>
+    <td class="num">15,600</td>
+    <td class="num">312.0</td>
+    <td class="num">3</td>
+    <td class="num">27</td>
     <td><span class="muted">成交偏低（&lt;100 口，自算）</span></td>
   </tr>
   
   </tbody></table></div>
   
-  <p>示例價差（經驗值／示例）：買 42,000 賣權、賣 39,900 賣權。
-     淨權利金 670.0 點（33,500 元／組）；
-     最大保護 ＝ 履約差 2,100 − 淨權利金 ＝ 1430.0 點（71,500 元）。
+  <p>示例價差（經驗值／示例）：買 40,950 賣權、賣 38,900 賣權。
+     淨權利金 715.0 點（35,750 元／組）；
+     最大保護 ＝ 履約差 2,050 − 淨權利金 ＝ 1335.0 點（66,750 元）。
      指數跌破低履約後不再加保護。</p>
   
 </section>
@@ -190,7 +190,7 @@
 
 <footer class="site-footer">
   <p><strong>不構成投資建議；判讀規則屬經驗法則，非研究保證。</strong></p>
-  <p>時區：Asia/Taipei。最後產生時間：2026-12-07T21:41:34+08:00。</p>
+  <p>時區：Asia/Taipei。最後產生時間：2026-12-08T06:46:21+08:00。</p>
 </footer>
 
 </div></div>
