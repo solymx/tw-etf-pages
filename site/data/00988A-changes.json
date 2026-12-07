@@ -1,6 +1,7 @@
 {
   "etf_ticker": "00988A",
   "dates": [
+    "2026-12-04",
     "2026-12-03",
     "2026-12-02",
     "2026-12-01",
@@ -9,10 +10,708 @@
     "2026-11-26",
     "2026-11-25",
     "2026-11-24",
-    "2026-11-23",
-    "2026-11-20"
+    "2026-11-23"
   ],
   "history": [
+    {
+      "as_of_date": "2026-12-04",
+      "prev_as_of_date": "2026-12-03",
+      "source": "uni_excel",
+      "summary": {
+        "first_buy": 0,
+        "increase": 3,
+        "decrease": 2,
+        "full_exit": 1
+      },
+      "changed_count": 6,
+      "rows": [
+        {
+          "stock_code": "ANT US",
+          "stock_name": "ANTHROPIC PBC-CL A",
+          "curr_shares": 380157,
+          "prev_shares": 293157,
+          "shares_delta": 87000,
+          "curr_weight_pct": 4.18,
+          "prev_weight_pct": 3.01,
+          "weight_delta": 1.17,
+          "changed": true,
+          "change_kind": "increase",
+          "status": {
+            "kind": "increase",
+            "css": "status-inc",
+            "label": "加碼(連2天 / +87張)",
+            "short": "加碼(連2天)",
+            "streak_text": "連2買"
+          }
+        },
+        {
+          "stock_code": "2383",
+          "stock_name": "台光電",
+          "curr_shares": 110000,
+          "prev_shares": 52000,
+          "shares_delta": 58000,
+          "curr_weight_pct": 1.3,
+          "prev_weight_pct": 0.61,
+          "weight_delta": 0.6900000000000001,
+          "changed": true,
+          "change_kind": "increase",
+          "status": {
+            "kind": "increase",
+            "css": "status-inc",
+            "label": "加碼(連2天 / +58張)",
+            "short": "加碼(連2天)",
+            "streak_text": "連2買"
+          }
+        },
+        {
+          "stock_code": "COHR US",
+          "stock_name": "COHERENT INC",
+          "curr_shares": 130569,
+          "prev_shares": 91569,
+          "shares_delta": 39000,
+          "curr_weight_pct": 2.78,
+          "prev_weight_pct": 2.1,
+          "weight_delta": 0.6799999999999997,
+          "changed": true,
+          "change_kind": "increase",
+          "status": {
+            "kind": "increase",
+            "css": "status-inc",
+            "label": "加碼(連2天 / +39張)",
+            "short": "加碼(連2天)",
+            "streak_text": "連2買"
+          }
+        },
+        {
+          "stock_code": "2330",
+          "stock_name": "台積電",
+          "curr_shares": 320000,
+          "prev_shares": 480000,
+          "shares_delta": -160000,
+          "curr_weight_pct": 1.91,
+          "prev_weight_pct": 2.86,
+          "weight_delta": -0.95,
+          "changed": true,
+          "change_kind": "decrease",
+          "status": {
+            "kind": "decrease",
+            "css": "status-dec",
+            "label": "減碼(連1天 / -160張)",
+            "short": "減碼(連1天)",
+            "streak_text": "連1賣"
+          }
+        },
+        {
+          "stock_code": "META US",
+          "stock_name": "META PLATFORMS INC(Meta平台公司)",
+          "curr_shares": 10000,
+          "prev_shares": 25000,
+          "shares_delta": -15000,
+          "curr_weight_pct": 0.55,
+          "prev_weight_pct": 1.33,
+          "weight_delta": -0.78,
+          "changed": true,
+          "change_kind": "decrease",
+          "status": {
+            "kind": "decrease",
+            "css": "status-dec",
+            "label": "減碼(連1天 / -15張)",
+            "short": "減碼(連1天)",
+            "streak_text": "連1賣"
+          }
+        },
+        {
+          "stock_code": "3665",
+          "stock_name": "貿聯-KY",
+          "curr_shares": 0,
+          "prev_shares": 400000,
+          "shares_delta": -400000,
+          "curr_weight_pct": null,
+          "prev_weight_pct": 1.84,
+          "weight_delta": null,
+          "changed": true,
+          "change_kind": "full_exit",
+          "status": {
+            "kind": "full_exit",
+            "css": "status-exit",
+            "label": "全部出清 (-400張)",
+            "short": "全部出清",
+            "streak_text": "全部出清"
+          }
+        },
+        {
+          "stock_code": "SPCX US",
+          "stock_name": "SPACE EXPLORATION TECHN-CL A",
+          "curr_shares": 630000,
+          "prev_shares": 630000,
+          "shares_delta": 0,
+          "curr_weight_pct": 7.26,
+          "prev_weight_pct": 7.26,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "PLTR US",
+          "stock_name": "PALANTIR TECHNOLOGIES INC-A",
+          "curr_shares": 410000,
+          "prev_shares": 410000,
+          "shares_delta": 0,
+          "curr_weight_pct": 6.37,
+          "prev_weight_pct": 6.37,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "PANW US",
+          "stock_name": "PALO ALTO NETWORKS INC",
+          "curr_shares": 125000,
+          "prev_shares": 125000,
+          "shares_delta": 0,
+          "curr_weight_pct": 5.09,
+          "prev_weight_pct": 5.09,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "NTSK US",
+          "stock_name": "NETSKOPE INC-CL A",
+          "curr_shares": 1400000,
+          "prev_shares": 1400000,
+          "shares_delta": 0,
+          "curr_weight_pct": 4.51,
+          "prev_weight_pct": 4.51,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "3443",
+          "stock_name": "創意",
+          "curr_shares": 240000,
+          "prev_shares": 240000,
+          "shares_delta": 0,
+          "curr_weight_pct": 4.26,
+          "prev_weight_pct": 4.26,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "AMZN US",
+          "stock_name": "AMAZON.COM INC(亞馬遜公司)",
+          "curr_shares": 190000,
+          "prev_shares": 190000,
+          "shares_delta": 0,
+          "curr_weight_pct": 4.22,
+          "prev_weight_pct": 4.22,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "3017",
+          "stock_name": "奇鋐",
+          "curr_shares": 550000,
+          "prev_shares": 550000,
+          "shares_delta": 0,
+          "curr_weight_pct": 4.15,
+          "prev_weight_pct": 4.15,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "NET US",
+          "stock_name": "CLOUDFLARE INC - CLASS A",
+          "curr_shares": 120000,
+          "prev_shares": 120000,
+          "shares_delta": 0,
+          "curr_weight_pct": 4.02,
+          "prev_weight_pct": 4.02,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "BE US",
+          "stock_name": "BLOOM ENERGY CORP- A",
+          "curr_shares": 210000,
+          "prev_shares": 210000,
+          "shares_delta": 0,
+          "curr_weight_pct": 3.95,
+          "prev_weight_pct": 3.95,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "OKTA US",
+          "stock_name": "OKTA INC",
+          "curr_shares": 190000,
+          "prev_shares": 190000,
+          "shares_delta": 0,
+          "curr_weight_pct": 3.79,
+          "prev_weight_pct": 3.79,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "1303",
+          "stock_name": "南亞",
+          "curr_shares": 4800000,
+          "prev_shares": 4800000,
+          "shares_delta": 0,
+          "curr_weight_pct": 3.33,
+          "prev_weight_pct": 3.33,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "3037",
+          "stock_name": "欣興",
+          "curr_shares": 1564000,
+          "prev_shares": 1564000,
+          "shares_delta": 0,
+          "curr_weight_pct": 3.25,
+          "prev_weight_pct": 3.25,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "AMD US",
+          "stock_name": "ADVANCED MICRO DEVICES.amd us(超微半導體公司)",
+          "curr_shares": 80000,
+          "prev_shares": 80000,
+          "shares_delta": 0,
+          "curr_weight_pct": 3.15,
+          "prev_weight_pct": 3.15,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "CRWD US",
+          "stock_name": "CROWDSTRIKE HOLDINGS INC - A",
+          "curr_shares": 130000,
+          "prev_shares": 130000,
+          "shares_delta": 0,
+          "curr_weight_pct": 3.03,
+          "prev_weight_pct": 3.03,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "ZS US",
+          "stock_name": "ZSCALER INC",
+          "curr_shares": 100145,
+          "prev_shares": 100145,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.59,
+          "prev_weight_pct": 2.59,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "MSFT US",
+          "stock_name": "MICROSOFT CORP(微軟公司)",
+          "curr_shares": 60000,
+          "prev_shares": 60000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.36,
+          "prev_weight_pct": 2.36,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "009150 KS",
+          "stock_name": "Samsung Electro-Mechanics co(009150 ks)",
+          "curr_shares": 36000,
+          "prev_shares": 36000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.29,
+          "prev_weight_pct": 2.29,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "3711",
+          "stock_name": "日月光投控",
+          "curr_shares": 1500000,
+          "prev_shares": 1500000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.29,
+          "prev_weight_pct": 2.29,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "MRNA US",
+          "stock_name": "MODERNA INC",
+          "curr_shares": 100000,
+          "prev_shares": 100000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.21,
+          "prev_weight_pct": 2.21,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "TSLA US",
+          "stock_name": "TESLA INC(特斯拉公司)",
+          "curr_shares": 60000,
+          "prev_shares": 60000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.15,
+          "prev_weight_pct": 2.15,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "2454",
+          "stock_name": "聯發科",
+          "curr_shares": 207000,
+          "prev_shares": 207000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.1,
+          "prev_weight_pct": 2.1,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "SNOW US",
+          "stock_name": "SNOWFLAKE INC-CLASS A(Snowflake公司)",
+          "curr_shares": 80000,
+          "prev_shares": 80000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.05,
+          "prev_weight_pct": 2.05,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "6223",
+          "stock_name": "旺矽",
+          "curr_shares": 110000,
+          "prev_shares": 110000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.44,
+          "prev_weight_pct": 1.44,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "APP US",
+          "stock_name": "APPLOVIN CORP-CLASS A",
+          "curr_shares": 40000,
+          "prev_shares": 40000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.35,
+          "prev_weight_pct": 1.35,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "GOOGL US",
+          "stock_name": "ALPHABET INC-CL A(Alphabet公司)",
+          "curr_shares": 44000,
+          "prev_shares": 44000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.1,
+          "prev_weight_pct": 1.1,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "6857 JP",
+          "stock_name": "ADVANTEST CORP",
+          "curr_shares": 60000,
+          "prev_shares": 60000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.91,
+          "prev_weight_pct": 0.91,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "3697 JP",
+          "stock_name": "SHIFT INC",
+          "curr_shares": 800000,
+          "prev_shares": 800000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.55,
+          "prev_weight_pct": 0.55,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "007660 KS",
+          "stock_name": "ISUPETASYS CO LTD",
+          "curr_shares": 90000,
+          "prev_shares": 90000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.46,
+          "prev_weight_pct": 0.46,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        }
+      ],
+      "first_buy": [],
+      "increase": [
+        {
+          "stock_code": "ANT US",
+          "stock_name": "ANTHROPIC PBC-CL A",
+          "prev_shares": 293157,
+          "curr_shares": 380157,
+          "shares_delta": 87000,
+          "prev_weight_pct": 3.01,
+          "curr_weight_pct": 4.18,
+          "streak_days": 2
+        },
+        {
+          "stock_code": "2383",
+          "stock_name": "台光電",
+          "prev_shares": 52000,
+          "curr_shares": 110000,
+          "shares_delta": 58000,
+          "prev_weight_pct": 0.61,
+          "curr_weight_pct": 1.3,
+          "streak_days": 2
+        },
+        {
+          "stock_code": "COHR US",
+          "stock_name": "COHERENT INC",
+          "prev_shares": 91569,
+          "curr_shares": 130569,
+          "shares_delta": 39000,
+          "prev_weight_pct": 2.1,
+          "curr_weight_pct": 2.78,
+          "streak_days": 2
+        }
+      ],
+      "decrease": [
+        {
+          "stock_code": "2330",
+          "stock_name": "台積電",
+          "prev_shares": 480000,
+          "curr_shares": 320000,
+          "shares_delta": -160000,
+          "prev_weight_pct": 2.86,
+          "curr_weight_pct": 1.91,
+          "streak_days": 1
+        },
+        {
+          "stock_code": "META US",
+          "stock_name": "META PLATFORMS INC(Meta平台公司)",
+          "prev_shares": 25000,
+          "curr_shares": 10000,
+          "shares_delta": -15000,
+          "prev_weight_pct": 1.33,
+          "curr_weight_pct": 0.55,
+          "streak_days": 1
+        }
+      ],
+      "full_exit": [
+        {
+          "stock_code": "3665",
+          "stock_name": "貿聯-KY",
+          "prev_shares": 400000,
+          "curr_shares": 0,
+          "shares_delta": -400000,
+          "prev_weight_pct": 1.84,
+          "curr_weight_pct": null,
+          "streak_days": 1
+        }
+      ]
+    },
     {
       "as_of_date": "2026-12-03",
       "prev_as_of_date": "2026-12-02",
@@ -6294,678 +6993,6 @@
         }
       ],
       "full_exit": []
-    },
-    {
-      "as_of_date": "2026-11-20",
-      "prev_as_of_date": "2026-11-19",
-      "source": "uni_excel",
-      "summary": {
-        "first_buy": 2,
-        "increase": 0,
-        "decrease": 4,
-        "full_exit": 1
-      },
-      "changed_count": 7,
-      "rows": [
-        {
-          "stock_code": "7532 JP",
-          "stock_name": "DON QUIJOTE CO LTD",
-          "curr_shares": 500000,
-          "prev_shares": 0,
-          "shares_delta": 500000,
-          "curr_weight_pct": 0.26,
-          "prev_weight_pct": null,
-          "weight_delta": null,
-          "changed": true,
-          "change_kind": "first_buy",
-          "status": {
-            "kind": "first_buy",
-            "css": "status-buy",
-            "label": "新建倉 (+500張)",
-            "short": "新建倉"
-          }
-        },
-        {
-          "stock_code": "V US",
-          "stock_name": "VISA INC-CLASS A SHARES",
-          "curr_shares": 4000,
-          "prev_shares": 0,
-          "shares_delta": 4000,
-          "curr_weight_pct": 0.16,
-          "prev_weight_pct": null,
-          "weight_delta": null,
-          "changed": true,
-          "change_kind": "first_buy",
-          "status": {
-            "kind": "first_buy",
-            "css": "status-buy",
-            "label": "新建倉 (+4張)",
-            "short": "新建倉"
-          }
-        },
-        {
-          "stock_code": "BE US",
-          "stock_name": "BLOOM ENERGY CORP- A",
-          "curr_shares": 270000,
-          "prev_shares": 360000,
-          "shares_delta": -90000,
-          "curr_weight_pct": 3.77,
-          "prev_weight_pct": 5.48,
-          "weight_delta": -1.7100000000000004,
-          "changed": true,
-          "change_kind": "decrease",
-          "status": {
-            "kind": "decrease",
-            "css": "status-dec",
-            "label": "減碼(連2天 / -90張)",
-            "short": "減碼(連2天)",
-            "streak_text": "連2賣"
-          }
-        },
-        {
-          "stock_code": "AMD US",
-          "stock_name": "ADVANCED MICRO DEVICES.amd us(超微半導體公司)",
-          "curr_shares": 110000,
-          "prev_shares": 160000,
-          "shares_delta": -50000,
-          "curr_weight_pct": 4.58,
-          "prev_weight_pct": 7.08,
-          "weight_delta": -2.5,
-          "changed": true,
-          "change_kind": "decrease",
-          "status": {
-            "kind": "decrease",
-            "css": "status-dec",
-            "label": "減碼(連1天 / -50張)",
-            "short": "減碼(連1天)",
-            "streak_text": "連1賣"
-          }
-        },
-        {
-          "stock_code": "SNOW US",
-          "stock_name": "SNOWFLAKE INC-CLASS A(Snowflake公司)",
-          "curr_shares": 80000,
-          "prev_shares": 100000,
-          "shares_delta": -20000,
-          "curr_weight_pct": 2.0,
-          "prev_weight_pct": 2.43,
-          "weight_delta": -0.43000000000000016,
-          "changed": true,
-          "change_kind": "decrease",
-          "status": {
-            "kind": "decrease",
-            "css": "status-dec",
-            "label": "減碼(連1天 / -20張)",
-            "short": "減碼(連1天)",
-            "streak_text": "連1賣"
-          }
-        },
-        {
-          "stock_code": "009150 KS",
-          "stock_name": "Samsung Electro-Mechanics co(009150 ks)",
-          "curr_shares": 10000,
-          "prev_shares": 20000,
-          "shares_delta": -10000,
-          "curr_weight_pct": 0.57,
-          "prev_weight_pct": 1.2,
-          "weight_delta": -0.63,
-          "changed": true,
-          "change_kind": "decrease",
-          "status": {
-            "kind": "decrease",
-            "css": "status-dec",
-            "label": "減碼(連1天 / -10張)",
-            "short": "減碼(連1天)",
-            "streak_text": "連1賣"
-          }
-        },
-        {
-          "stock_code": "2383",
-          "stock_name": "台光電",
-          "curr_shares": 0,
-          "prev_shares": 139000,
-          "shares_delta": -139000,
-          "curr_weight_pct": null,
-          "prev_weight_pct": 1.19,
-          "weight_delta": null,
-          "changed": true,
-          "change_kind": "full_exit",
-          "status": {
-            "kind": "full_exit",
-            "css": "status-exit",
-            "label": "全部出清 (-139張)",
-            "short": "全部出清",
-            "streak_text": "全部出清"
-          }
-        },
-        {
-          "stock_code": "SPCX US",
-          "stock_name": "SPACE EXPLORATION TECHN-CL A",
-          "curr_shares": 630000,
-          "prev_shares": 630000,
-          "shares_delta": 0,
-          "curr_weight_pct": 7.89,
-          "prev_weight_pct": 7.89,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "MSFT US",
-          "stock_name": "MICROSOFT CORP(微軟公司)",
-          "curr_shares": 160000,
-          "prev_shares": 160000,
-          "shares_delta": 0,
-          "curr_weight_pct": 7.6,
-          "prev_weight_pct": 7.6,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "AAPL US",
-          "stock_name": "APPLE INC(蘋果公司)",
-          "curr_shares": 180000,
-          "prev_shares": 180000,
-          "shares_delta": 0,
-          "curr_weight_pct": 6.05,
-          "prev_weight_pct": 6.05,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "CRWD US",
-          "stock_name": "CROWDSTRIKE HOLDINGS INC - A",
-          "curr_shares": 220754,
-          "prev_shares": 220754,
-          "shares_delta": 0,
-          "curr_weight_pct": 4.97,
-          "prev_weight_pct": 4.97,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "PLTR US",
-          "stock_name": "PALANTIR TECHNOLOGIES INC-A",
-          "curr_shares": 350000,
-          "prev_shares": 350000,
-          "shares_delta": 0,
-          "curr_weight_pct": 4.92,
-          "prev_weight_pct": 4.92,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "AMZN US",
-          "stock_name": "AMAZON.COM INC(亞馬遜公司)",
-          "curr_shares": 190000,
-          "prev_shares": 190000,
-          "shares_delta": 0,
-          "curr_weight_pct": 4.6,
-          "prev_weight_pct": 4.6,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "3017",
-          "stock_name": "奇鋐",
-          "curr_shares": 645000,
-          "prev_shares": 645000,
-          "shares_delta": 0,
-          "curr_weight_pct": 4.23,
-          "prev_weight_pct": 4.23,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "PANW US",
-          "stock_name": "PALO ALTO NETWORKS INC",
-          "curr_shares": 125000,
-          "prev_shares": 125000,
-          "shares_delta": 0,
-          "curr_weight_pct": 4.21,
-          "prev_weight_pct": 4.21,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "3037",
-          "stock_name": "欣興",
-          "curr_shares": 2600000,
-          "prev_shares": 2600000,
-          "shares_delta": 0,
-          "curr_weight_pct": 4.15,
-          "prev_weight_pct": 4.15,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "3443",
-          "stock_name": "創意",
-          "curr_shares": 240000,
-          "prev_shares": 240000,
-          "shares_delta": 0,
-          "curr_weight_pct": 3.85,
-          "prev_weight_pct": 3.85,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "OKTA US",
-          "stock_name": "OKTA INC",
-          "curr_shares": 200000,
-          "prev_shares": 200000,
-          "shares_delta": 0,
-          "curr_weight_pct": 3.75,
-          "prev_weight_pct": 3.75,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "NET US",
-          "stock_name": "CLOUDFLARE INC - CLASS A",
-          "curr_shares": 120000,
-          "prev_shares": 120000,
-          "shares_delta": 0,
-          "curr_weight_pct": 3.23,
-          "prev_weight_pct": 3.23,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "1303",
-          "stock_name": "南亞",
-          "curr_shares": 4800000,
-          "prev_shares": 4800000,
-          "shares_delta": 0,
-          "curr_weight_pct": 2.94,
-          "prev_weight_pct": 2.94,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2330",
-          "stock_name": "台積電",
-          "curr_shares": 480000,
-          "prev_shares": 480000,
-          "shares_delta": 0,
-          "curr_weight_pct": 2.85,
-          "prev_weight_pct": 2.85,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "3711",
-          "stock_name": "日月光投控",
-          "curr_shares": 1500000,
-          "prev_shares": 1500000,
-          "shares_delta": 0,
-          "curr_weight_pct": 2.04,
-          "prev_weight_pct": 2.04,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "ZS US",
-          "stock_name": "ZSCALER INC",
-          "curr_shares": 100145,
-          "prev_shares": 100145,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.91,
-          "prev_weight_pct": 1.91,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "NTSK US",
-          "stock_name": "NETSKOPE INC-CL A",
-          "curr_shares": 800000,
-          "prev_shares": 800000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.88,
-          "prev_weight_pct": 1.88,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "META US",
-          "stock_name": "META PLATFORMS INC(Meta平台公司)",
-          "curr_shares": 25000,
-          "prev_shares": 25000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.37,
-          "prev_weight_pct": 1.37,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2454",
-          "stock_name": "聯發科",
-          "curr_shares": 120000,
-          "prev_shares": 120000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.2,
-          "prev_weight_pct": 1.2,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "6223",
-          "stock_name": "旺矽",
-          "curr_shares": 110000,
-          "prev_shares": 110000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.16,
-          "prev_weight_pct": 1.16,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "MRNA US",
-          "stock_name": "MODERNA INC",
-          "curr_shares": 60000,
-          "prev_shares": 60000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.15,
-          "prev_weight_pct": 1.15,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "3697 JP",
-          "stock_name": "SHIFT INC",
-          "curr_shares": 800000,
-          "prev_shares": 800000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.5,
-          "prev_weight_pct": 0.5,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "APP US",
-          "stock_name": "APPLOVIN CORP-CLASS A",
-          "curr_shares": 13000,
-          "prev_shares": 13000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.44,
-          "prev_weight_pct": 0.44,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "MU US",
-          "stock_name": "MICRON TECHNOLOGY INC",
-          "curr_shares": 7500,
-          "prev_shares": 7500,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.44,
-          "prev_weight_pct": 0.44,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "IFX GY",
-          "stock_name": "INFINEON TECHNOLOGIES AG",
-          "curr_shares": 50000,
-          "prev_shares": 50000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.24,
-          "prev_weight_pct": 0.24,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        }
-      ],
-      "first_buy": [
-        {
-          "stock_code": "7532 JP",
-          "stock_name": "DON QUIJOTE CO LTD",
-          "prev_shares": 0,
-          "curr_shares": 500000,
-          "shares_delta": 500000,
-          "prev_weight_pct": null,
-          "curr_weight_pct": 0.26,
-          "streak_days": 1
-        },
-        {
-          "stock_code": "V US",
-          "stock_name": "VISA INC-CLASS A SHARES",
-          "prev_shares": 0,
-          "curr_shares": 4000,
-          "shares_delta": 4000,
-          "prev_weight_pct": null,
-          "curr_weight_pct": 0.16,
-          "streak_days": 1
-        }
-      ],
-      "increase": [],
-      "decrease": [
-        {
-          "stock_code": "BE US",
-          "stock_name": "BLOOM ENERGY CORP- A",
-          "prev_shares": 360000,
-          "curr_shares": 270000,
-          "shares_delta": -90000,
-          "prev_weight_pct": 5.48,
-          "curr_weight_pct": 3.77,
-          "streak_days": 2
-        },
-        {
-          "stock_code": "AMD US",
-          "stock_name": "ADVANCED MICRO DEVICES.amd us(超微半導體公司)",
-          "prev_shares": 160000,
-          "curr_shares": 110000,
-          "shares_delta": -50000,
-          "prev_weight_pct": 7.08,
-          "curr_weight_pct": 4.58,
-          "streak_days": 1
-        },
-        {
-          "stock_code": "SNOW US",
-          "stock_name": "SNOWFLAKE INC-CLASS A(Snowflake公司)",
-          "prev_shares": 100000,
-          "curr_shares": 80000,
-          "shares_delta": -20000,
-          "prev_weight_pct": 2.43,
-          "curr_weight_pct": 2.0,
-          "streak_days": 1
-        },
-        {
-          "stock_code": "009150 KS",
-          "stock_name": "Samsung Electro-Mechanics co(009150 ks)",
-          "prev_shares": 20000,
-          "curr_shares": 10000,
-          "shares_delta": -10000,
-          "prev_weight_pct": 1.2,
-          "curr_weight_pct": 0.57,
-          "streak_days": 1
-        }
-      ],
-      "full_exit": [
-        {
-          "stock_code": "2383",
-          "stock_name": "台光電",
-          "prev_shares": 139000,
-          "curr_shares": 0,
-          "shares_delta": -139000,
-          "prev_weight_pct": 1.19,
-          "curr_weight_pct": null,
-          "streak_days": 1
-        }
-      ]
     }
   ]
 }

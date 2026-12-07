@@ -1,0 +1,53 @@
+{
+  "etf_ticker": "00406A",
+  "as_of_date": "2026-12-08",
+  "prev_as_of_date": "2026-12-07",
+  "compared_at": "2026-12-07T18:55:49+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 0,
+    "decrease": 3,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [],
+  "decrease": [
+    {
+      "stock_code": "3037",
+      "stock_name": "欣興",
+      "prev_shares": 4715000,
+      "curr_shares": 4235000,
+      "shares_delta": -480000,
+      "prev_weight_pct": 1.98,
+      "curr_weight_pct": 1.71,
+      "streak_days": 7
+    },
+    {
+      "stock_code": "8046",
+      "stock_name": "南電",
+      "prev_shares": 380000,
+      "curr_shares": 293000,
+      "shares_delta": -87000,
+      "prev_weight_pct": 0.15,
+      "curr_weight_pct": 0.11,
+      "streak_days": 7
+    },
+    {
+      "stock_code": "3189",
+      "stock_name": "景碩科技",
+      "prev_shares": 956000,
+      "curr_shares": 878000,
+      "shares_delta": -78000,
+      "prev_weight_pct": 0.29,
+      "curr_weight_pct": 0.26,
+      "streak_days": 7
+    }
+  ],
+  "full_exit": []
+}

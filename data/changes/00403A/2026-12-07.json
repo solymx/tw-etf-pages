@@ -1,0 +1,74 @@
+{
+  "etf_ticker": "00403A",
+  "as_of_date": "2026-12-07",
+  "prev_as_of_date": "2026-12-04",
+  "compared_at": "2026-12-07T18:55:47+08:00",
+  "source": "uni_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 1,
+    "decrease": 4,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "1560",
+      "stock_name": "中砂",
+      "prev_shares": 1050000,
+      "curr_shares": 1100000,
+      "shares_delta": 50000,
+      "prev_weight_pct": 0.62,
+      "curr_weight_pct": 0.68,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "1303",
+      "stock_name": "南亞",
+      "prev_shares": 15100000,
+      "curr_shares": 10700000,
+      "shares_delta": -4400000,
+      "prev_weight_pct": 3.17,
+      "curr_weight_pct": 2.18,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2308",
+      "stock_name": "台達電",
+      "prev_shares": 1750000,
+      "curr_shares": 1550000,
+      "shares_delta": -200000,
+      "prev_weight_pct": 1.68,
+      "curr_weight_pct": 1.44,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6442",
+      "stock_name": "光聖",
+      "prev_shares": 230000,
+      "curr_shares": 160000,
+      "shares_delta": -70000,
+      "prev_weight_pct": 0.2,
+      "curr_weight_pct": 0.14,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3665",
+      "stock_name": "貿聯-KY",
+      "prev_shares": 1130000,
+      "curr_shares": 1115000,
+      "shares_delta": -15000,
+      "prev_weight_pct": 1.5,
+      "curr_weight_pct": 1.44,
+      "streak_days": 2
+    }
+  ],
+  "full_exit": []
+}
