@@ -63,9 +63,9 @@ tw-etf-pages/
 
 新聞 workflow 只 add：`data/news site`。
 
-### 1.3 觀察清單（32 檔）
+### 1.3 觀察清單（33 檔）
 
-主動型 21 檔：`00981A`、`00988A`、`00991A`、`00418A`、`00403A`、`00992A`、`00405A`、`00406A`、`00980A`、`00985A`、`00999A`、`00982A`、`00984A`、`00993A`、`00400A`、`00401A`、`00987A`、`00408A`、`00994A`、`00995A`、`00996A`。
+主動型 22 檔：`00981A`、`00988A`、`00991A`、`00418A`、`00403A`、`00404A`、`00992A`、`00405A`、`00406A`、`00980A`、`00985A`、`00999A`、`00982A`、`00984A`、`00993A`、`00400A`、`00401A`、`00987A`、`00408A`、`00994A`、`00995A`、`00996A`。
 
 被動型 11 檔：`0050`、`0056`、`00713`、`00881`、`00878`、`00918`、`00919`、`00929`、`00939`、`00940`、`009816`。
 
@@ -201,7 +201,7 @@ gh workflow run "Update ETF holdings" --repo solymx/tw-etf-pages -f mode=chips
 6. **GitHub runner 上 TAIFEX openapi 可用，但 `futContractsDateDown` 常回 HTML**（不是 Big5 CSV）。`strat_futures.py` 仍會先試歷史下載，失敗就寫進 `fetch_errors`，再靠 openapi 補最新約一個月。本站自存 `data/strategy/futures/series.json`。
 7. **證交所當天融資資料在 17:00 時常還沒公布**，所以維持率常常停在前一交易日。由 §5.B 21:30 routine 補。`NoData` 是正常情況，融資抓失敗只記原因，不要讓整站掛掉。
 8. **判斷「今天持股有沒有更新」，看網站上多數主動 ETF 的「資料日」是不是今天（台灣日期）。** 不要看「今天有沒有任何成功的 run」，也不要只看 `Last-Modified`。白天手動部署、或只改策略頁的 run，都不算持股已更新。這是 2026-11-27 的實務教訓：當天 17:00 cron 沒跑，18:47 巡檢若只看「今天有成功 run」會把中午的手動／策略頁部署誤當成已更新。
-9. **workflow 綠燈 ≠ 每檔都成功。** 看 `data/last_run.json` 的 `errors`。多檔同時失敗且 issuer 是 fubon／ctbc／nomura／allianz／jpm／taishin／fsitc／mega 時，先懷疑 `zdsetf.com`。
+9. **workflow 綠燈 ≠ 每檔都成功。** 看 `data/last_run.json` 的 `errors`。多檔同時失敗且 issuer 是 fubon／ctbc／nomura／allianz／jpm／taishin／fsitc／mega／ab 時，先懷疑 `zdsetf.com`。
 10. **部分 ETF 權重可能為 0**：zdsetf 對部分主動檔（例如曾出現在 00400A、00401A）`weight_pct` 為 null。已知限制。
 
 健康檢查（「沒更新」或接手時先跑）：
@@ -306,7 +306,7 @@ cat data/last_run.json     # errors 應為 []
 | `kgi` | 009816 | 官方 Fund/Detail「持股比重」HTML；zdsetf 404 |
 | `cathay` | 00400A；被動 00881、00878 | 先試 zdsetf（主動檔有股數）；失敗或沒有則官方 cwapi `GetIndexStockWeights`（被動檔常見） |
 | `capital` | 00992A、00982A；被動 00919 | 先試 zdsetf；失敗則官方 CFWeb `/api/etf/buyback`（被動 00919） |
-| `fubon`、`ctbc`、`nomura`、`allianz`、`jpm`、`taishin`、`fsitc`、`mega` | 00405A、00406A、00980A 等 | **主來源就是 zdsetf.com 鏡像**（無穩定官方 Excel／CSV） |
+| `fubon`、`ctbc`、`nomura`、`allianz`、`jpm`、`taishin`、`fsitc`、`mega`、`ab` | 00405A、00406A、00980A 等 | **主來源就是 zdsetf.com 鏡像**（無穩定官方 Excel／CSV） |
 
 新增市場指標或資料欄位時：不要污染股票異動管線；失敗不能弄壞整站；新資料目錄要寫進 `update.yml` 的 `git add`。
 

@@ -846,8 +846,8 @@ def fetch_etf_holdings(
             fetch_capital_buyback(cfg, etf, path_c)
             return path_c, "capital"
 
-    # Primary path for fubon / ctbc / nomura / allianz / jpm / taishin / fsitc / mega: zdsetf mirror (no Excel API).
-    if etf.issuer in ("fubon", "ctbc", "nomura", "allianz", "jpm", "taishin", "fsitc", "mega"):
+    # Primary path for fubon / ctbc / nomura / allianz / jpm / taishin / fsitc / mega / ab: zdsetf mirror (no Excel API).
+    if etf.issuer in ("fubon", "ctbc", "nomura", "allianz", "jpm", "taishin", "fsitc", "mega", "ab"):
         path = raw_dir / f"{etf.ticker}_{stamp}_zdsetf.json"
         fetch_zdsetf_snapshot(cfg, etf.ticker, path)
         return path, "zdsetf"
