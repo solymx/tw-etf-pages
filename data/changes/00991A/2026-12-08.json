@@ -1,0 +1,64 @@
+{
+  "etf_ticker": "00991A",
+  "as_of_date": "2026-12-08",
+  "prev_as_of_date": "2026-12-07",
+  "compared_at": "2026-12-08T18:53:12+08:00",
+  "source": "fh_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 1,
+    "decrease": 3,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "3529",
+      "stock_name": "力旺電子",
+      "prev_shares": 70000,
+      "curr_shares": 300000,
+      "shares_delta": 230000,
+      "prev_weight_pct": 0.347,
+      "curr_weight_pct": 1.556,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "3665",
+      "stock_name": "貿聯-KY",
+      "prev_shares": 810000,
+      "curr_shares": 580000,
+      "shares_delta": -230000,
+      "prev_weight_pct": 2.116,
+      "curr_weight_pct": 1.468,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2330",
+      "stock_name": "台灣積體",
+      "prev_shares": 4100000,
+      "curr_shares": 4000000,
+      "shares_delta": -100000,
+      "prev_weight_pct": 15.281,
+      "curr_weight_pct": 14.977,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "3026",
+      "stock_name": "禾伸堂企",
+      "prev_shares": 375000,
+      "curr_shares": 280000,
+      "shares_delta": -95000,
+      "prev_weight_pct": 0.274,
+      "curr_weight_pct": 0.194,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}

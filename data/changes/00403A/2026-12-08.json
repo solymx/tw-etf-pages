@@ -1,0 +1,105 @@
+{
+  "etf_ticker": "00403A",
+  "as_of_date": "2026-12-08",
+  "prev_as_of_date": "2026-12-07",
+  "compared_at": "2026-12-08T18:53:14+08:00",
+  "source": "uni_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 2,
+    "increase": 3,
+    "decrease": 3,
+    "full_exit": 0
+  },
+  "first_buy": [
+    {
+      "stock_code": "2395",
+      "stock_name": "研華",
+      "prev_shares": 0,
+      "curr_shares": 80000,
+      "shares_delta": 80000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.05,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6187",
+      "stock_name": "萬潤",
+      "prev_shares": 0,
+      "curr_shares": 50000,
+      "shares_delta": 50000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.03,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "2379",
+      "stock_name": "瑞昱",
+      "prev_shares": 100000,
+      "curr_shares": 170000,
+      "shares_delta": 70000,
+      "prev_weight_pct": 0.06,
+      "curr_weight_pct": 0.11,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3017",
+      "stock_name": "奇鋐",
+      "prev_shares": 2830000,
+      "curr_shares": 2900000,
+      "shares_delta": 70000,
+      "prev_weight_pct": 6.25,
+      "curr_weight_pct": 6.55,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3443",
+      "stock_name": "創意",
+      "prev_shares": 800000,
+      "curr_shares": 820000,
+      "shares_delta": 20000,
+      "prev_weight_pct": 4.44,
+      "curr_weight_pct": 4.53,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "2308",
+      "stock_name": "台達電",
+      "prev_shares": 1550000,
+      "curr_shares": 200000,
+      "shares_delta": -1350000,
+      "prev_weight_pct": 1.44,
+      "curr_weight_pct": 0.19,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "3665",
+      "stock_name": "貿聯-KY",
+      "prev_shares": 1115000,
+      "curr_shares": 420000,
+      "shares_delta": -695000,
+      "prev_weight_pct": 1.44,
+      "curr_weight_pct": 0.52,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "6442",
+      "stock_name": "光聖",
+      "prev_shares": 160000,
+      "curr_shares": 130000,
+      "shares_delta": -30000,
+      "prev_weight_pct": 0.14,
+      "curr_weight_pct": 0.11,
+      "streak_days": 2
+    }
+  ],
+  "full_exit": []
+}

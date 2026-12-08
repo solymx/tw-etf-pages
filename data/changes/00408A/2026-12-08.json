@@ -1,0 +1,105 @@
+{
+  "etf_ticker": "00408A",
+  "as_of_date": "2026-12-08",
+  "prev_as_of_date": "2026-12-07",
+  "compared_at": "2026-12-08T18:53:20+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 3,
+    "increase": 1,
+    "decrease": 4,
+    "full_exit": 0
+  },
+  "first_buy": [
+    {
+      "stock_code": "1476",
+      "stock_name": "儒鴻",
+      "prev_shares": 0,
+      "curr_shares": 12000,
+      "shares_delta": 12000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.4,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2455",
+      "stock_name": "全新",
+      "prev_shares": 0,
+      "curr_shares": 12000,
+      "shares_delta": 12000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.33,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3491",
+      "stock_name": "昇達科",
+      "prev_shares": 0,
+      "curr_shares": 4000,
+      "shares_delta": 4000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.54,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "5434",
+      "stock_name": "崇越",
+      "prev_shares": 90000,
+      "curr_shares": 91000,
+      "shares_delta": 1000,
+      "prev_weight_pct": 3.07,
+      "curr_weight_pct": 3.33,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "6805",
+      "stock_name": "富世達",
+      "prev_shares": 18000,
+      "curr_shares": 10000,
+      "shares_delta": -8000,
+      "prev_weight_pct": 2.58,
+      "curr_weight_pct": 1.35,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6274",
+      "stock_name": "台燿",
+      "prev_shares": 36000,
+      "curr_shares": 31000,
+      "shares_delta": -5000,
+      "prev_weight_pct": 2.25,
+      "curr_weight_pct": 1.8,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6510",
+      "stock_name": "精測",
+      "prev_shares": 7000,
+      "curr_shares": 4000,
+      "shares_delta": -3000,
+      "prev_weight_pct": 1.39,
+      "curr_weight_pct": 0.78,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "2330",
+      "stock_name": "台積電",
+      "prev_shares": 33500,
+      "curr_shares": 31500,
+      "shares_delta": -2000,
+      "prev_weight_pct": 6.01,
+      "curr_weight_pct": 5.63,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}

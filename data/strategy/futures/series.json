@@ -3,9 +3,9 @@
     "https://www.taifex.com.tw/cht/3/futContractsDate",
     "https://www.taifex.com.tw/cht/3/pcRatio"
   ],
-  "updated_at": "2026-12-08T06:44:25+08:00",
+  "updated_at": "2026-12-08T18:55:00+08:00",
   "fetch_errors": [
-    "futContractsDateDown: TAIFEX 期貨三大法人欄位格式變動: ['<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">']"
+    "openapi PutCallRatio: Expecting value: line 1 column 1 (char 0)"
   ],
   "rows": [
     {
@@ -1710,6 +1710,12 @@
       "foreign_net": -96978,
       "pc_vol": 79.43,
       "pc_oi": 54.86
+    },
+    {
+      "date": "2026-12-08",
+      "foreign_net": -97085,
+      "pc_vol": 95.05,
+      "pc_oi": 50.57
     }
   ]
 }

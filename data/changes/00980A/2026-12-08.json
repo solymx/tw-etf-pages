@@ -1,0 +1,54 @@
+{
+  "etf_ticker": "00980A",
+  "as_of_date": "2026-12-08",
+  "prev_as_of_date": "2026-12-07",
+  "compared_at": "2026-12-08T18:53:16+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 1,
+    "decrease": 2,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "3026",
+      "stock_name": "禾伸堂",
+      "prev_shares": 286000,
+      "curr_shares": 381000,
+      "shares_delta": 95000,
+      "prev_weight_pct": 0.77,
+      "curr_weight_pct": 0.97,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "5904",
+      "stock_name": "寶雅國際",
+      "prev_shares": 598500,
+      "curr_shares": 209500,
+      "shares_delta": -389000,
+      "prev_weight_pct": 0.27,
+      "curr_weight_pct": 0.09,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6669",
+      "stock_name": "緯穎科技服務",
+      "prev_shares": 134105,
+      "curr_shares": 80105,
+      "shares_delta": -54000,
+      "prev_weight_pct": 1.24,
+      "curr_weight_pct": 0.78,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}

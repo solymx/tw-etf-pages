@@ -1,0 +1,44 @@
+{
+  "etf_ticker": "00982A",
+  "as_of_date": "2026-12-08",
+  "prev_as_of_date": "2026-12-07",
+  "compared_at": "2026-12-08T18:53:17+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 1,
+    "decrease": 1,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "6691",
+      "stock_name": "洋基工程股份有限公司",
+      "prev_shares": 591000,
+      "curr_shares": 680000,
+      "shares_delta": 89000,
+      "prev_weight_pct": 0.8046,
+      "curr_weight_pct": 0.9934,
+      "streak_days": 2
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "4958",
+      "stock_name": "臻鼎-KY",
+      "prev_shares": 1067000,
+      "curr_shares": 534000,
+      "shares_delta": -533000,
+      "prev_weight_pct": 0.9937,
+      "curr_weight_pct": 0.4856,
+      "streak_days": 2
+    }
+  ],
+  "full_exit": []
+}
