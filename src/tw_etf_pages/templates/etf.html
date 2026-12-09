@@ -374,7 +374,7 @@
   {% elif issuer == "mega" %}
   <p class="muted">資料說明：兆豐投信（Mega Funds）無穩定公開 Excel／CSV 下載；本站以 <a href="https://zdsetf.com" rel="noopener">zdsetf.com</a> 鏡像兆豐官網投組頁歸檔（source_url 指向 megafunds.com.tw）。歷史稀疏至 Actions 累積為止；異動資料日選單最多 10 日。目前趨勢可用 {{ trend.day_count }} 日。</p>
   {% elif issuer == "kgi" %}
-  <p class="muted">資料說明：凱基投信（KGI）無公開 Excel／CSV 下載；本站以官網基金頁 <code>Fund/Detail?fundID=J023</code>「持股比重」股票表歸檔（真實股數＋權重；source_url 指向 kgifund.com.tw；期貨／現金不列入）。歷史稀疏至 Actions 累積為止；異動資料日選單最多 10 日。目前趨勢可用 {{ trend.day_count }} 日。</p>
+  <p class="muted">資料說明：凱基投信（KGI）無公開 Excel／CSV 下載；本站以官網基金頁 <a href="{{ source_page }}" rel="noopener"><code>Fund/Detail</code></a>「持股比重」股票表歸檔（真實股數＋權重；source_url 指向 kgifund.com.tw；期貨／現金不列入）。歷史稀疏至 Actions 累積為止；異動資料日選單最多 10 日。目前趨勢可用 {{ trend.day_count }} 日。</p>
   {% endif %}
   {% else %}
   <div class="empty-box">尚無快照。</div>
