@@ -1,0 +1,43 @@
+{
+  "etf_ticker": "00400A",
+  "as_of_date": "2026-12-09",
+  "prev_as_of_date": "2026-12-08",
+  "compared_at": "2026-12-09T18:53:08+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 2,
+    "decrease": 0,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "6805",
+      "stock_name": "富世達",
+      "prev_shares": 106539,
+      "curr_shares": 121759,
+      "shares_delta": 15220,
+      "prev_weight_pct": 0.0,
+      "curr_weight_pct": 0.0,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3008",
+      "stock_name": "大立光",
+      "prev_shares": 60879,
+      "curr_shares": 65953,
+      "shares_delta": 5074,
+      "prev_weight_pct": 0.0,
+      "curr_weight_pct": 0.0,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [],
+  "full_exit": []
+}

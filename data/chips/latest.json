@@ -1,7 +1,7 @@
 {
   "data_date": "20261204",
   "prev_date": "20261127",
-  "generated_at": "2026-12-09T05:17:50+08:00",
+  "generated_at": "2026-12-09T18:53:55+08:00",
   "definition": "持股 1,000 張以上（TDCC 持股分級 15：1,000,001 股以上）",
   "notable_pp": 0.5,
   "sources": {
@@ -9,16 +9,16 @@
     "history_query": "https://www.tdcc.com.tw/portal/zh/smWeb/qryStock"
   },
   "summary": {
-    "stocks": 265,
-    "with_data": 265,
+    "stocks": 264,
+    "with_data": 264,
     "missing": 0,
     "up": 134,
     "down": 115,
-    "flat": 16,
+    "flat": 15,
     "notable_up": 35,
     "notable_down": 35,
     "tilt": "混雜（略偏增）",
-    "avg_d_pct_etf_weighted": -0.072
+    "avg_d_pct_etf_weighted": -0.07
   },
   "increase": [
     "2355",
@@ -615,11 +615,12 @@
       "name": "同欣電",
       "etfs": [
         "00981A",
+        "00403A",
         "00984A",
         "00400A",
         "00995A"
       ],
-      "etf_count": 4,
+      "etf_count": 5,
       "cur": {
         "big_holders": 36,
         "big_shares": 89801786,
@@ -1015,10 +1016,9 @@
       "code": "6715",
       "name": "嘉  基",
       "etfs": [
-        "00406A",
-        "00995A"
+        "00406A"
       ],
-      "etf_count": 2,
+      "etf_count": 1,
       "cur": {
         "big_holders": 11,
         "big_shares": 51797881,
@@ -1686,7 +1686,6 @@
         "00981A",
         "00991A",
         "00418A",
-        "00403A",
         "00992A",
         "00405A",
         "00406A",
@@ -1704,7 +1703,7 @@
         "00881",
         "009816"
       ],
-      "etf_count": 20,
+      "etf_count": 19,
       "cur": {
         "big_holders": 257,
         "big_shares": 1891125585,
@@ -1951,9 +1950,8 @@
     },
     {
       "code": "2408",
-      "name": "南亞科技",
+      "name": "南亞科",
       "etfs": [
-        "00991A",
         "00403A",
         "00992A",
         "00980A",
@@ -1965,7 +1963,7 @@
         "0056",
         "009816"
       ],
-      "etf_count": 11,
+      "etf_count": 10,
       "cur": {
         "big_holders": 155,
         "big_shares": 2686910047,
@@ -4396,32 +4394,6 @@
       "d_total_holders": -228
     },
     {
-      "code": "6138",
-      "name": "茂達電子",
-      "etfs": [
-        "00999A"
-      ],
-      "etf_count": 1,
-      "cur": {
-        "big_holders": 5,
-        "big_shares": 22155237,
-        "big_pct": 29.29,
-        "total_holders": 30380,
-        "total_shares": 75633500
-      },
-      "prev": {
-        "big_holders": 5,
-        "big_shares": 22155237,
-        "big_pct": 29.29,
-        "total_holders": 30423,
-        "total_shares": 75633500
-      },
-      "d_pct": 0.0,
-      "d_holders": 0,
-      "d_lots": 0,
-      "d_total_holders": -43
-    },
-    {
       "code": "6206",
       "name": "飛捷科技股份有限公司",
       "etfs": [
@@ -5527,10 +5499,9 @@
         "00980A",
         "00999A",
         "00400A",
-        "00401A",
-        "00987A"
+        "00401A"
       ],
-      "etf_count": 8,
+      "etf_count": 7,
       "cur": {
         "big_holders": 7,
         "big_shares": 11217703,
@@ -6056,6 +6027,7 @@
         "00418A",
         "00404A",
         "00992A",
+        "00406A",
         "00980A",
         "00985A",
         "00999A",
@@ -6065,7 +6037,7 @@
         "0050",
         "009816"
       ],
-      "etf_count": 11,
+      "etf_count": 12,
       "cur": {
         "big_holders": 15,
         "big_shares": 100959006,
@@ -6382,7 +6354,6 @@
         "00404A",
         "00992A",
         "00405A",
-        "00406A",
         "00980A",
         "00985A",
         "00999A",
@@ -6399,7 +6370,7 @@
         "00881",
         "009816"
       ],
-      "etf_count": 24,
+      "etf_count": 23,
       "cur": {
         "big_holders": 196,
         "big_shares": 1111191241,
@@ -6769,10 +6740,11 @@
         "00993A",
         "00400A",
         "00408A",
+        "00994A",
         "0050",
         "009816"
       ],
-      "etf_count": 12,
+      "etf_count": 13,
       "cur": {
         "big_holders": 99,
         "big_shares": 666107351,
@@ -7388,14 +7360,13 @@
       "code": "8299",
       "name": "群聯電子",
       "etfs": [
-        "00991A",
         "00404A",
         "00992A",
         "00980A",
         "00993A",
         "00878"
       ],
-      "etf_count": 6,
+      "etf_count": 5,
       "cur": {
         "big_holders": 21,
         "big_shares": 65602621,
@@ -7956,13 +7927,12 @@
       "code": "3026",
       "name": "禾伸堂企",
       "etfs": [
-        "00991A",
         "00418A",
         "00992A",
         "00980A",
         "00999A"
       ],
-      "etf_count": 5,
+      "etf_count": 4,
       "cur": {
         "big_holders": 24,
         "big_shares": 59321467,

@@ -1,0 +1,54 @@
+{
+  "etf_ticker": "00981A",
+  "as_of_date": "2026-12-09",
+  "prev_as_of_date": "2026-12-08",
+  "compared_at": "2026-12-09T18:52:56+08:00",
+  "source": "uni_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 2,
+    "decrease": 1,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "2345",
+      "stock_name": "智邦",
+      "prev_shares": 8056000,
+      "curr_shares": 8363000,
+      "shares_delta": 307000,
+      "prev_weight_pct": 4.66,
+      "curr_weight_pct": 5.39,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3443",
+      "stock_name": "創意",
+      "prev_shares": 1177000,
+      "curr_shares": 1224000,
+      "shares_delta": 47000,
+      "prev_weight_pct": 2.88,
+      "curr_weight_pct": 3.18,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "2454",
+      "stock_name": "聯發科",
+      "prev_shares": 6576000,
+      "curr_shares": 6012000,
+      "shares_delta": -564000,
+      "prev_weight_pct": 9.5,
+      "curr_weight_pct": 8.42,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}
