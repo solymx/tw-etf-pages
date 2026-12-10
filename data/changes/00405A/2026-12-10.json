@@ -1,0 +1,85 @@
+{
+  "etf_ticker": "00405A",
+  "as_of_date": "2026-12-10",
+  "prev_as_of_date": "2026-12-09",
+  "compared_at": "2026-12-10T18:52:29+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 2,
+    "decrease": 2,
+    "full_exit": 2
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "6446",
+      "stock_name": "藥華醫藥",
+      "prev_shares": 2000,
+      "curr_shares": 72000,
+      "shares_delta": 70000,
+      "prev_weight_pct": 0.014,
+      "curr_weight_pct": 0.5133,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2379",
+      "stock_name": "瑞昱",
+      "prev_shares": 150000,
+      "curr_shares": 200000,
+      "shares_delta": 50000,
+      "prev_weight_pct": 0.5835,
+      "curr_weight_pct": 0.7468,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "6415",
+      "stock_name": "矽力杰",
+      "prev_shares": 1050000,
+      "curr_shares": 350000,
+      "shares_delta": -700000,
+      "prev_weight_pct": 1.7607,
+      "curr_weight_pct": 0.5941,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "8046",
+      "stock_name": "南電",
+      "prev_shares": 1299000,
+      "curr_shares": 799000,
+      "shares_delta": -500000,
+      "prev_weight_pct": 4.6125,
+      "curr_weight_pct": 2.6397,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": [
+    {
+      "stock_code": "6274",
+      "stock_name": "台燿",
+      "prev_shares": 306000,
+      "curr_shares": 0,
+      "shares_delta": -306000,
+      "prev_weight_pct": 1.0899,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6805",
+      "stock_name": "富世達",
+      "prev_shares": 71000,
+      "curr_shares": 0,
+      "shares_delta": -71000,
+      "prev_weight_pct": 0.6059,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}
