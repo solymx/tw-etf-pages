@@ -2,7 +2,7 @@
   "etf_ticker": "00404A",
   "as_of_date": "2026-12-11",
   "prev_as_of_date": "2026-12-10",
-  "compared_at": "2026-12-11T10:30:04+08:00",
+  "compared_at": "2026-12-11T18:50:20+08:00",
   "source": "zdsetf",
   "placeholder_policy": {
     "max_shares": 1000,
@@ -11,12 +11,95 @@
   },
   "summary": {
     "first_buy": 0,
-    "increase": 0,
-    "decrease": 0,
-    "full_exit": 0
+    "increase": 4,
+    "decrease": 2,
+    "full_exit": 2
   },
   "first_buy": [],
-  "increase": [],
-  "decrease": [],
-  "full_exit": []
+  "increase": [
+    {
+      "stock_code": "2851",
+      "stock_name": "中央再保",
+      "prev_shares": 1222000,
+      "curr_shares": 1382000,
+      "shares_delta": 160000,
+      "prev_weight_pct": 1.5075,
+      "curr_weight_pct": 1.7459,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "4961",
+      "stock_name": "天鈺科技",
+      "prev_shares": 232000,
+      "curr_shares": 341000,
+      "shares_delta": 109000,
+      "prev_weight_pct": 1.1828,
+      "curr_weight_pct": 1.7874,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "6782",
+      "stock_name": "視陽",
+      "prev_shares": 43000,
+      "curr_shares": 84000,
+      "shares_delta": 41000,
+      "prev_weight_pct": 0.4068,
+      "curr_weight_pct": 0.8348,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3044",
+      "stock_name": "健鼎科技",
+      "prev_shares": 34000,
+      "curr_shares": 70000,
+      "shares_delta": 36000,
+      "prev_weight_pct": 0.4893,
+      "curr_weight_pct": 0.9936,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "6206",
+      "stock_name": "飛捷科技股份有限公司",
+      "prev_shares": 143000,
+      "curr_shares": 64000,
+      "shares_delta": -79000,
+      "prev_weight_pct": 0.4251,
+      "curr_weight_pct": 0.196,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "8081",
+      "stock_name": "致新",
+      "prev_shares": 108000,
+      "curr_shares": 95000,
+      "shares_delta": -13000,
+      "prev_weight_pct": 0.6301,
+      "curr_weight_pct": 0.5707,
+      "streak_days": 2
+    }
+  ],
+  "full_exit": [
+    {
+      "stock_code": "2347",
+      "stock_name": "聯強",
+      "prev_shares": 366000,
+      "curr_shares": 0,
+      "shares_delta": -366000,
+      "prev_weight_pct": 0.725,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6691",
+      "stock_name": "洋基工程股份有限公司",
+      "prev_shares": 43000,
+      "curr_shares": 0,
+      "shares_delta": -43000,
+      "prev_weight_pct": 0.6786,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
 }

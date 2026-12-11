@@ -1,0 +1,94 @@
+{
+  "etf_ticker": "00991A",
+  "as_of_date": "2026-12-11",
+  "prev_as_of_date": "2026-12-10",
+  "compared_at": "2026-12-11T18:50:17+08:00",
+  "source": "fh_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 0,
+    "decrease": 6,
+    "full_exit": 1
+  },
+  "first_buy": [],
+  "increase": [],
+  "decrease": [
+    {
+      "stock_code": "4958",
+      "stock_name": "臻鼎-KY",
+      "prev_shares": 2400000,
+      "curr_shares": 450000,
+      "shares_delta": -1950000,
+      "prev_weight_pct": 1.453,
+      "curr_weight_pct": 0.273,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2368",
+      "stock_name": "金像電子",
+      "prev_shares": 1500000,
+      "curr_shares": 359000,
+      "shares_delta": -1141000,
+      "prev_weight_pct": 1.898,
+      "curr_weight_pct": 0.455,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2308",
+      "stock_name": "台達電子",
+      "prev_shares": 800000,
+      "curr_shares": 150000,
+      "shares_delta": -650000,
+      "prev_weight_pct": 1.472,
+      "curr_weight_pct": 0.28,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "3231",
+      "stock_name": "緯創資通",
+      "prev_shares": 750000,
+      "curr_shares": 350000,
+      "shares_delta": -400000,
+      "prev_weight_pct": 0.207,
+      "curr_weight_pct": 0.102,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2317",
+      "stock_name": "鴻海精密",
+      "prev_shares": 550000,
+      "curr_shares": 250000,
+      "shares_delta": -300000,
+      "prev_weight_pct": 0.206,
+      "curr_weight_pct": 0.101,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2382",
+      "stock_name": "廣達電腦",
+      "prev_shares": 450000,
+      "curr_shares": 200000,
+      "shares_delta": -250000,
+      "prev_weight_pct": 0.212,
+      "curr_weight_pct": 0.102,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": [
+    {
+      "stock_code": "2303",
+      "stock_name": "聯華電子",
+      "prev_shares": 8000,
+      "curr_shares": 0,
+      "shares_delta": -8000,
+      "prev_weight_pct": 0.001,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}

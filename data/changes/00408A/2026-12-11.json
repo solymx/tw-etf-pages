@@ -1,0 +1,85 @@
+{
+  "etf_ticker": "00408A",
+  "as_of_date": "2026-12-11",
+  "prev_as_of_date": "2026-12-10",
+  "compared_at": "2026-12-11T18:50:28+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 1,
+    "increase": 0,
+    "decrease": 3,
+    "full_exit": 2
+  },
+  "first_buy": [
+    {
+      "stock_code": "4904",
+      "stock_name": "遠傳電信",
+      "prev_shares": 0,
+      "curr_shares": 100000,
+      "shares_delta": 100000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.94,
+      "streak_days": 1
+    }
+  ],
+  "increase": [],
+  "decrease": [
+    {
+      "stock_code": "1303",
+      "stock_name": "南亞",
+      "prev_shares": 198000,
+      "curr_shares": 98000,
+      "shares_delta": -100000,
+      "prev_weight_pct": 4.07,
+      "curr_weight_pct": 1.95,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3661",
+      "stock_name": "世芯-KY",
+      "prev_shares": 10000,
+      "curr_shares": 6000,
+      "shares_delta": -4000,
+      "prev_weight_pct": 3.46,
+      "curr_weight_pct": 2.02,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2330",
+      "stock_name": "台積電",
+      "prev_shares": 30500,
+      "curr_shares": 27500,
+      "shares_delta": -3000,
+      "prev_weight_pct": 5.36,
+      "curr_weight_pct": 4.94,
+      "streak_days": 2
+    }
+  ],
+  "full_exit": [
+    {
+      "stock_code": "2301",
+      "stock_name": "光寶科技",
+      "prev_shares": 47000,
+      "curr_shares": 0,
+      "shares_delta": -47000,
+      "prev_weight_pct": 0.83,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2308",
+      "stock_name": "台達電",
+      "prev_shares": 17000,
+      "curr_shares": 0,
+      "shares_delta": -17000,
+      "prev_weight_pct": 1.48,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}
