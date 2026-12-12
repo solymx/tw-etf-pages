@@ -1,8 +1,15 @@
 {
   "mode": "live",
-  "generated_at": "2026-12-11T21:36:55+08:00",
+  "generated_at": "2026-12-12T10:23:07+08:00",
   "errors": [
+    "00991A: File is not a zip file",
+    "00418A: File is not a zip file",
+    "0050: Yuanta Node extract failed for 0050: rc=3 stderr='yuanta: weightData.FundWeights not found\\n'",
+    "0056: Yuanta Node extract failed for 0056: rc=3 stderr='yuanta: weightData.FundWeights not found\\n'",
+    "00713: Yuanta Node extract failed for 00713: rc=3 stderr='yuanta: weightData.FundWeights not found\\n'",
     "00881: Cathay weights HTTP 403: https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?fundCode=CR",
-    "00878: Cathay weights HTTP 403: https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?fundCode=CN"
+    "00878: Cathay weights HTTP 403: https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?fundCode=CN",
+    "00929: File is not a zip file",
+    "00940: Yuanta Node extract failed for 00940: rc=3 stderr='yuanta: weightData.FundWeights not found\\n'"
   ]
 }
