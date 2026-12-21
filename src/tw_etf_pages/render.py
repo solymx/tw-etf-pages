@@ -5,6 +5,7 @@ from __future__ import annotations
 import logging
 import shutil
 from datetime import date
+from statistics import median_high
 from pathlib import Path
 from typing import Any
 
@@ -399,6 +400,42 @@ def build_water_levels(
     return increases, decreases
 
 
+STALE_DAYS_THRESHOLD = 5
+
+
+def compute_stale_info(
+    as_of_by_ticker: dict[str, str | None],
+    threshold_days: int = STALE_DAYS_THRESHOLD,
+) -> tuple[str | None, dict[str, dict[str, Any]]]:
+    """Return (reference_date, {ticker: info}) for ETFs whose as_of_date lags.
+
+    Reference date = median (high) of every ETF's latest as_of_date, so one outlier
+    does not skew it. An ETF is stale when it lags the reference by >= threshold_days
+    calendar days (weekend / 1-trading-day gaps stay below the default of 5).
+    """
+    parsed: dict[str, date] = {}
+    for tk, raw in as_of_by_ticker.items():
+        if not raw:
+            continue
+        try:
+            parsed[tk] = date.fromisoformat(str(raw)[:10])
+        except ValueError:
+            continue
+    if not parsed:
+        return None, {}
+    ref = median_high(sorted(parsed.values()))
+    stale: dict[str, dict[str, Any]] = {}
+    for tk, d in parsed.items():
+        lag = (ref - d).days
+        if lag >= threshold_days:
+            stale[tk] = {
+                "as_of_date": d.isoformat(),
+                "reference_date": ref.isoformat(),
+                "lag_days": lag,
+            }
+    return ref.isoformat(), stale
+
+
 def _copy_static(site: Path) -> None:
     dest = site / "assets"
     dest.mkdir(parents=True, exist_ok=True)
@@ -406,6 +443,22 @@ def _copy_static(site: Path) -> None:
         src = STATIC / name
         if src.is_file():
             shutil.copy2(src, dest / name)
+
+
+def _precompute_stale(cfg: AppConfig) -> tuple[str | None, dict[str, dict[str, Any]]]:
+    """Latest as_of_date per ETF (same source as the page header) -> stale map."""
+    dates: dict[str, str | None] = {}
+    for etf in cfg.etfs:
+        hist = list_change_dates(cfg.changes_dir, etf.ticker)
+        snap = latest_snapshot(cfg, etf.ticker)
+        # Mirror the page header: latest change report date, else latest snapshot.
+        if hist:
+            dates[etf.ticker] = hist[-1].isoformat()
+        elif snap and snap.get("as_of_date"):
+            dates[etf.ticker] = str(snap["as_of_date"])[:10]
+        else:
+            dates[etf.ticker] = None
+    return compute_stale_info(dates)
 
 
 def render_site(cfg: AppConfig) -> Path:
@@ -422,6 +475,8 @@ def render_site(cfg: AppConfig) -> Path:
     # Ensure consecutive snapshot pairs have change JSON (fills gaps e.g. FH backfill)
     data_out = site / "data"
     data_out.mkdir(parents=True, exist_ok=True)
+
+    stale_ref, stale_map = _precompute_stale(cfg)
 
     for etf in cfg.etfs:
         n_backfill = ensure_change_reports(cfg, etf.ticker)
@@ -468,6 +523,7 @@ def render_site(cfg: AppConfig) -> Path:
             "trend": trend,
             "change_history": change_history,
             "available_dates": available_dates,
+            "stale": stale_map.get(etf.ticker),
         }
         etf_blocks.append(block)
         index_rows.append(
@@ -479,6 +535,7 @@ def render_site(cfg: AppConfig) -> Path:
                 "source": block["source"],
                 "summary": summary,
                 "available_dates": available_dates,
+                "stale": stale_map.get(etf.ticker),
             }
         )
 
@@ -532,6 +589,7 @@ def render_site(cfg: AppConfig) -> Path:
             ph_max_weight=cfg.placeholder.max_weight_pct,
             assets_prefix="assets",
             issuer=etf.issuer,
+            stale=stale_map.get(etf.ticker),
         )
         (site / f"{etf.ticker}.html").write_text(html, encoding="utf-8")
         logger.info("Wrote %s", site / f"{etf.ticker}.html")
@@ -661,6 +719,12 @@ def render_site(cfg: AppConfig) -> Path:
         water_inc=water_inc,
         water_dec=water_dec,
         report_date_label=report_date_label,
+        stale_ref=stale_ref,
+        stale_list=[
+            {"ticker": b["ticker"], "name": b["name"], **b["stale"]}
+            for b in etf_blocks
+            if b.get("stale")
+        ],
         totals=totals,
         generated_at=generated_at,
         assets_prefix="assets",

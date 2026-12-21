@@ -328,6 +328,12 @@ def fetch_cathay_weights(cfg: AppConfig, etf: EtfConfig, dest: Path) -> Path:
     resp = _retry_get(
         session, url, retries=retries, backoff=backoff, timeout=timeout, params=params
     )
+    if resp.status_code == 403:
+        # cwapi sits behind Akamai; a 403 "Access Denied" is a WAF block of non-browser
+        # clients, not a transient error. Fail at once (no retry, no header guessing).
+        raise FetchError(
+            f"Cathay cwapi Akamai WAF HTTP 403 block (not retried): {url}?fundCode={fund_code}"
+        )
     if resp.status_code != 200:
         raise FetchError(f"Cathay weights HTTP {resp.status_code}: {url}?fundCode={fund_code}")
     try:

@@ -93,6 +93,13 @@
 {% endblock %}
 {% block content %}
 
+{% if stale_list %}
+<div class="stale-notice" data-stale-summary role="status">
+  ⚠️ <strong>部分 ETF 資料日落後</strong>（參考資料日 {{ stale_ref }}；落後 5 天以上視為落後，來源可能暫時封鎖或未更新）：
+  {% for x in stale_list %}<a href="{{ x.ticker }}.html">{{ x.ticker }} {{ x.name }}</a>（停在 {{ x.as_of_date }}）{% if not loop.last %}、{% endif %}{% endfor %}。
+</div>
+{% endif %}
+
 {% if st %}
 <section>
   <h2 class="banner" id="part_overview">🚦 今日多空總覽</h2>
@@ -206,7 +213,12 @@
   {% for b in etf_blocks %}
   <article class="etf-block">
     <div class="etf-head" id="{{ b.anchor }}">
-      <h3>📊 {{ b.ticker }} {{ b.name }}</h3>
+      <h3>📊 {{ b.ticker }} {{ b.name }}{% if b.stale %}<span class="stale-badge" data-stale-badge>資料日落後</span>{% endif %}</h3>
+      {% if b.stale %}
+      <div class="stale-notice" data-stale-notice role="status">
+        ⚠️ <strong>資料日落後</strong>（停在 <strong>{{ b.stale.as_of_date }}</strong>，來源可能暫時封鎖或未更新）；參考資料日 {{ b.stale.reference_date }}，落後 {{ b.stale.lag_days }} 天。
+      </div>
+      {% endif %}
       <div class="etf-meta">
         資料日 <strong>{{ b.as_of_date or "—" }}</strong>
         {% if b.prev_as_of_date %}／對比 <strong>{{ b.prev_as_of_date }}</strong>{% endif %}

@@ -634,3 +634,8 @@ table[data-sortable] th.sorted-desc::after{content:" ▼";font-size:.7em}
 .st-calc-out{grid-column:1/-1;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:.7rem 1rem}
 .st-calc-out p{margin:.2rem 0}
 
+
+/* 資料日落後提示 */
+.stale-notice { margin: 0.6rem 0 1rem; padding: 0.7rem 1rem; background: #fff7ed; border: 1px solid #f97316; border-left: 5px solid #f97316; border-radius: 8px; color: #9a3412; font-size: 0.95rem; line-height: 1.55; }
+.stale-notice strong { color: #7c2d12; }
+.stale-badge { display: inline-block; padding: 0.1rem 0.55rem; margin-left: 0.4rem; border-radius: 999px; background: #ffedd5; border: 1px solid #f97316; color: #9a3412; font-size: 0.8rem; font-weight: 700; white-space: nowrap; }

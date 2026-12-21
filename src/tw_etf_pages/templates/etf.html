@@ -39,7 +39,13 @@
 {% block content %}
 <section class="etf-block" data-change-history-root data-ticker="{{ ticker }}">
   <div class="etf-head" id="{{ anchor }}">
-    <h3>📊 {{ ticker }} {{ name }}</h3>
+    <h3>📊 {{ ticker }} {{ name }}{% if stale %}<span class="stale-badge" data-stale-badge>資料日落後</span>{% endif %}</h3>
+    {% if stale %}
+    <div class="stale-notice" data-stale-notice role="status">
+      ⚠️ <strong>資料日落後</strong>（停在 <strong>{{ stale.as_of_date }}</strong>，來源可能暫時封鎖或未更新）。
+      本站其他 ETF 的參考資料日為 {{ stale.reference_date }}，本檔落後 {{ stale.lag_days }} 天；下方內容為舊資料，請勿當成最新持股。不構成投資建議。
+    </div>
+    {% endif %}
     <div class="etf-meta na">規模／申贖／淨買超：尚無資料</div>
     {% if change_history %}
     <div class="date-picker">
