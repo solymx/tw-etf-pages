@@ -1,0 +1,95 @@
+{
+  "etf_ticker": "00408A",
+  "as_of_date": "2026-12-21",
+  "prev_as_of_date": "2026-12-18",
+  "compared_at": "2026-12-21T18:49:57+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 2,
+    "increase": 2,
+    "decrease": 3,
+    "full_exit": 0
+  },
+  "first_buy": [
+    {
+      "stock_code": "2049",
+      "stock_name": "上銀科技",
+      "prev_shares": 0,
+      "curr_shares": 11000,
+      "shares_delta": 11000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.35,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6691",
+      "stock_name": "洋基工程股份有限公司",
+      "prev_shares": 0,
+      "curr_shares": 9000,
+      "shares_delta": 9000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.45,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "2308",
+      "stock_name": "台達電",
+      "prev_shares": 24000,
+      "curr_shares": 34000,
+      "shares_delta": 10000,
+      "prev_weight_pct": 2.14,
+      "curr_weight_pct": 3.17,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "2395",
+      "stock_name": "研華",
+      "prev_shares": 48000,
+      "curr_shares": 54000,
+      "shares_delta": 6000,
+      "prev_weight_pct": 3.17,
+      "curr_weight_pct": 3.87,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "4904",
+      "stock_name": "遠傳電信",
+      "prev_shares": 140000,
+      "curr_shares": 100000,
+      "shares_delta": -40000,
+      "prev_weight_pct": 1.23,
+      "curr_weight_pct": 0.87,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "1815",
+      "stock_name": "富喬工業",
+      "prev_shares": 72000,
+      "curr_shares": 36000,
+      "shares_delta": -36000,
+      "prev_weight_pct": 0.61,
+      "curr_weight_pct": 0.3,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2368",
+      "stock_name": "金像電",
+      "prev_shares": 44000,
+      "curr_shares": 22000,
+      "shares_delta": -22000,
+      "prev_weight_pct": 2.55,
+      "curr_weight_pct": 1.23,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}

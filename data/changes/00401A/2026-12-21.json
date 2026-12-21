@@ -1,0 +1,44 @@
+{
+  "etf_ticker": "00401A",
+  "as_of_date": "2026-12-21",
+  "prev_as_of_date": "2026-12-18",
+  "compared_at": "2026-12-21T18:49:56+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 1,
+    "decrease": 1,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "2883",
+      "stock_name": "凱基金控",
+      "prev_shares": 1786000,
+      "curr_shares": 2494000,
+      "shares_delta": 708000,
+      "prev_weight_pct": 0.0,
+      "curr_weight_pct": 0.0,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "2890",
+      "stock_name": "永豐金融",
+      "prev_shares": 1443000,
+      "curr_shares": 868000,
+      "shares_delta": -575000,
+      "prev_weight_pct": 0.0,
+      "curr_weight_pct": 0.0,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}

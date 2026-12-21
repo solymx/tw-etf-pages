@@ -1,0 +1,65 @@
+{
+  "etf_ticker": "00988A",
+  "as_of_date": "2026-12-18",
+  "prev_as_of_date": "2026-12-17",
+  "compared_at": "2026-12-21T18:49:42+08:00",
+  "source": "uni_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 1,
+    "increase": 1,
+    "decrease": 2,
+    "full_exit": 0
+  },
+  "first_buy": [
+    {
+      "stock_code": "SAIL US",
+      "stock_name": "SAILPOINT INC",
+      "prev_shares": 0,
+      "curr_shares": 350000,
+      "shares_delta": 350000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.85,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "6324 JP",
+      "stock_name": "HARMONIC DRIVE SYSTEMS INC.6324jp",
+      "prev_shares": 55700,
+      "curr_shares": 190700,
+      "shares_delta": 135000,
+      "prev_weight_pct": 0.19,
+      "curr_weight_pct": 0.62,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "1303",
+      "stock_name": "南亞",
+      "prev_shares": 1600000,
+      "curr_shares": 800000,
+      "shares_delta": -800000,
+      "prev_weight_pct": 0.94,
+      "curr_weight_pct": 0.42,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6223",
+      "stock_name": "旺矽",
+      "prev_shares": 55000,
+      "curr_shares": 25000,
+      "shares_delta": -30000,
+      "prev_weight_pct": 0.63,
+      "curr_weight_pct": 0.25,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}
