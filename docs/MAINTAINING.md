@@ -305,7 +305,7 @@ cat data/last_run.json     # errors 應為 []
 | `uobam` | 00918 | 官方 PCF `WebSitePcfRequest`；zdsetf 404 |
 | `kgi` | 00407A、009816 | 官方 Fund/Detail「持股比重」HTML；zdsetf 404 |
 | `sinopac` | 00410A | 官方現金申購買回清單 HTML「股票」表（真實股數＋權重） |
-| `cathay` | 00400A；被動 00881、00878 | 先試 zdsetf（主動檔有股數）；失敗或沒有則官方 cwapi `GetIndexStockWeights`（被動檔常見） |
+| `cathay` | 00400A、00881、00878 | 官方 cwapi `GetETFDetailStockList`（完整持股＋股數，curl_cffi Chrome 偽裝，FundCode=EA／CR／CN）；失敗（含 Akamai 403）才改 zdsetf（僅 00400A 有；不會覆蓋已由官網歸檔的同日資料） |
 | `capital` | 00992A、00982A；被動 00919 | 先試 zdsetf；失敗則官方 CFWeb `/api/etf/buyback`（被動 00919） |
 | `fubon`、`ctbc`、`nomura`、`allianz`、`jpm`、`taishin`、`fsitc`、`mega`、`ab` | 00405A、00406A、00980A 等 | **主來源就是 zdsetf.com 鏡像**（無穩定官方 Excel／CSV） |
 

@@ -357,11 +357,13 @@ def parse_cathay_weights(
     ticker: str,
     policy: PlaceholderPolicy,
 ) -> dict[str, Any]:
-    """Parse normalized Cathay cwapi GetIndexStockWeights JSON.
+    """Parse normalized Cathay cwapi JSON (written by fetch_cathay_holdings).
 
     Expected keys: snapshot_date, holdings[{stock_code,stock_name,shares,weight_pct}],
     optional source_url / api_url / fund_code / shares_note.
-    Official API discloses weights only; fetch synthesizes shares = weight_pct * 1e6.
+    shares come from GetETFDetailStockList.volumn and are in 股 (exact shares; the
+    official figure is rounded to 1,000 for some funds). Legacy raw files without shares
+    (old GetIndexStockWeights) still get synthetic shares = weight_pct * 1e6.
     """
     data = read_json(path)
     raw_date = data.get("snapshot_date") or data.get("as_of_date") or data.get("date")
@@ -375,6 +377,7 @@ def parse_cathay_weights(
     if not isinstance(rows, list):
         rows = []
     holdings = []
+    synthetic = False
     for h in rows:
         if not isinstance(h, dict):
             continue
@@ -393,9 +396,10 @@ def parse_cathay_weights(
         weight = parse_weight_pct(
             h.get("weight_pct", h.get("weights", h.get("weight", 0)))
         )
-        raw_shares = h.get("shares", h.get("qty"))
+        raw_shares = h.get("shares", h.get("qty", h.get("volumn")))
         if raw_shares in (None, ""):
             shares = int(round(weight * 1_000_000))
+            synthetic = True
         else:
             shares = parse_int(raw_shares)
         holdings.append(_holding(code_s, name, shares, weight, policy))
@@ -404,7 +408,8 @@ def parse_cathay_weights(
         "source_url": source_url,
         "api_url": data.get("api_url"),
         "fund_code": data.get("fund_code"),
-        "shares_note": data.get("shares_note") or "synthetic_from_weight_pct_x_1e6",
+        "shares_note": data.get("shares_note")
+        or ("synthetic_from_weight_pct_x_1e6" if synthetic else "official_cwapi_volumn_shares_unit_gu"),
     }
     return _snapshot(
         ticker=ticker,

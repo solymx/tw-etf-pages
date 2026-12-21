@@ -61,7 +61,7 @@
 - 官網產品／投組頁：主動 `00400A` → `https://www.cathaysite.com.tw/ETF/detail/EEA`；被動 `00881`（國泰台灣科技龍頭，原名 5G+）→ `https://www.cathaysite.com.tw/ETF/detail/ECR?tab=etf3`；被動 `00878`（國泰永續高股息）→ `https://www.cathaysite.com.tw/ETF/detail/ECS?tab=etf3`。
 - **無穩定公開 Excel／CSV API** 可供本站直接下載。
 - `00400A`：以 `zdsetf.com/api/etfs/00400A/snapshot` 為主（有股數）；僅最新一日，**無法一次回補**。
-- `00881`／`00878`：zdsetf **404**（不收錄此等被動 ETF）。以官網 cwapi `GetIndexStockWeights?fundCode=CR`／`CN` 歸檔持股權重；**無股數**，本站以 `shares = round(weight_pct * 1e6)` 合成供相對異動／趨勢；cwapi 需 browser-like User-Agent（專案 UA 會 403）。僅最新一日，**無法一次回補**。
+- `00881`／`00878`／`00400A`：官網 cwapi `GetETFDetailStockList?FundCode=CR／CN／EA&SearchDate=YYYY-MM-DD`（curl_cffi, impersonate=chrome）可依日期回補歷史完整持股（股數為「股」，00400A 官網四捨五入至千股）。回補：`python -m tw_etf_pages.cathay_backfill --tickers 00881 00878 00400A --start YYYY-MM-DD --end YYYY-MM-DD [--rewrite-history]`（會依序重算 changes）。2026-12-21 已將三檔 2026-09 起歷史改以官網實際股數重建。
 - 歷史天數靠每日 Actions 累積；異動資料日選單仍最多 10 日。
 
 ## 摩根（00401A／J.P. Morgan AM Taiwan／jpm）

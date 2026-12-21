@@ -15,7 +15,7 @@ from .compare import (
     save_snapshot,
 )
 from .config import AppConfig, EtfConfig, load_config
-from .fetch import FetchError, fetch_etf_holdings
+from .fetch import CATHAY_LAST_ERROR, FetchError, fetch_etf_holdings
 from .parse import parse_excel_for_issuer, parse_uni_excel, parse_fh_excel, parse_zdsetf_snapshot, parse_yuanta_ratio, parse_cathay_weights, parse_uobam_pcf, parse_capital_buyback, parse_kgi_holdings, parse_sinopac_pcf
 from .render import render_site
 from .utils import read_json, write_json
@@ -60,6 +60,17 @@ def process_etf(
 
     path, kind = fetch_etf_holdings(cfg, etf, allow_fallback=allow_fallback)
     snapshot = _parse_fetched(cfg, etf, path, kind)
+    if etf.issuer == "cathay" and kind == "zdsetf":
+        # Fallback mirror can lag the official source (e.g. stuck at an old date while
+        # cwapi is blocked). Never let it overwrite a day already archived from cwapi,
+        # and surface the original cwapi failure instead of a silent stale "success".
+        existing = cfg.snapshots_dir / etf.ticker / f"{snapshot['as_of_date']}.json"
+        if existing.is_file() and read_json(existing).get("source") == "cathay":
+            reason = CATHAY_LAST_ERROR.get(etf.ticker, "official cwapi failed")
+            raise FetchError(
+                f"{reason}; zdsetf fallback is stale "
+                f"(as_of {snapshot['as_of_date']} already archived from official cwapi)"
+            )
     if kind == "uni_excel" and snapshot.get("futures"):
         try:
             from .fetch import UNI_WARMUP, _session

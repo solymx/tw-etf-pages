@@ -78,7 +78,7 @@
 | **中信（ctbc）** `00406A`／`00995A` | 官網 PCF／投組頁無穩定公開 Excel／CSV API；zdsetf 僅最新一日 | **無法一次回補**。以 zdsetf 鏡像中信官網 PCF 頁歸檔，靠每日 Actions 累積；異動資料日選單仍最多 10 日。 |
 | **野村（nomura）** `00980A`／`00985A`／`00999A` | 官網投組頁（SPA）無穩定公開 Excel／CSV API；zdsetf 僅最新一日 | **無法一次回補**。以 zdsetf 鏡像野村官網投組頁歸檔，靠每日 Actions 累積；異動資料日選單仍最多 10 日。 |
 | **安聯（allianz）** `00984A`／`00993A` | 官網投組頁無穩定公開 Excel／CSV API；zdsetf 僅最新一日 | **無法一次回補**。以 zdsetf 鏡像安聯官網投組頁歸檔，靠每日 Actions 累積；異動資料日選單仍最多 10 日。 |
-| **國泰（cathay）** `00400A`／`00881`／`00878` | 官網投組頁無穩定公開 Excel／CSV；zdsetf **不收錄**被動 `00881`／`00878`（主動 `00400A` 可） | **無法一次回補**。`00400A` 以 zdsetf 鏡像官網；`00881`／`00878` 以官網 cwapi `GetIndexStockWeights`（fundCode=`CR`／`CN`）歸檔權重，股數為 weight×1e6 合成。靠每日 Actions 累積。 |
+| **國泰（cathay）** `00400A`／`00881`／`00878` | 官網 cwapi `GetETFDetailStockList` 回傳完整持股（股數＋權重）；須以 curl_cffi（Chrome TLS 偽裝）呼叫，一般 requests 會被 Akamai 403 | 可依 `SearchDate` 回補歷史：`python -m tw_etf_pages.cathay_backfill --start YYYY-MM-DD --end YYYY-MM-DD [--rewrite-history]`；備援 zdsetf（僅 `00400A`）。 |
 | **摩根（jpm）** `00401A` | 官網產品／PCF 無穩定公開 Excel／CSV API；zdsetf 僅最新一日；權重可能為 null | **無法一次回補**。以 zdsetf 鏡像摩根官網 PCF／投組歸檔，靠每日 Actions 累積；異動資料日選單仍最多 10 日。權重 null 正規化為 0.0（不臆造）。 |
 | **台新（taishin）** `00987A` | 官網 PCF／投組頁無穩定公開 Excel／CSV API；zdsetf 僅最新一日；權重可能為 null | **無法一次回補**。以 zdsetf 鏡像台新官網 PCF／投組歸檔，靠每日 Actions 累積；異動資料日選單仍最多 10 日。權重 null 正規化為 0.0（不臆造）。 |
 | **第一金（fsitc）** `00408A`／`00994A` | 官網投組頁無穩定公開 Excel／CSV API；zdsetf 僅最新一日 | **無法一次回補**。以 zdsetf 鏡像第一金官網投組頁歸檔，靠每日 Actions 累積；異動資料日選單仍最多 10 日。 |
@@ -153,7 +153,7 @@ etfs:
 - 中國信託投信：`issuer: ctbc`，`fund_code` 為股票代號（本專案 `00406A`／`00995A`）；無穩定公開 Excel／CSV，抓取走 zdsetf 鏡像官網 PCF／投組（`source_url` → ctbcinvestments.com）。
 - 野村投信：`issuer: nomura`，`fund_code` 為股票代號（本專案 `00980A`／`00985A`／`00999A`）；無穩定公開 Excel／CSV，抓取走 zdsetf 鏡像官網投組（`source_url` → nomurafunds.com.tw）。
 - 安聯投信：`issuer: allianz`，`fund_code` 為官網產品碼（本專案 `00984A` 為 `E0001`、`00993A` 為 `E0002`）；無穩定公開 Excel／CSV，抓取走 zdsetf 鏡像官網投組（`source_url` → etf.allianzgi.com.tw）。
-- 國泰投信：`issuer: cathay`；`fund_code` 對主動 `00400A` 為官網 URL 碼 `EEA`（zdsetf）；對被動 `00881`／`00878` 為 cwapi `fundCode`=`CR`／`CN`（頁面 slug `ECR`／`ECS`）。抓取先試 zdsetf，失敗則改官網 `GetIndexStockWeights`（權重；股數為 weight×1e6 合成）。
+- 國泰投信：`issuer: cathay`；`fund_code` 為 cwapi `FundCode`：`00400A`=`EA`、`00881`=`CR`、`00878`=`CN`（官網頁面 slug 為 `EEA`／`ECR`／`ECS`，去掉開頭 E 即為 FundCode）。抓取以 `GetETFDetailStockList?FundCode=..&SearchDate=YYYY-MM-DD`（curl_cffi, impersonate=chrome, Referer 官網）；資料日取 `GetETFAssets.preDate`；失敗（含 Akamai 403）才改用 zdsetf。
 - 摩根投信：`issuer: jpm`，`fund_code` 為股票代號（本專案 `00401A`）；無穩定公開 Excel／CSV，抓取走 zdsetf 鏡像官網 PCF／投組（`source_url` → am.jpmorgan.com）。zdsetf `weight_pct` 可能為 null，解析後正規化為 `0.0`（不臆造權重）。
 - 台新投信：`issuer: taishin`，`fund_code` 為股票代號（本專案 `00987A`）；無穩定公開 Excel／CSV，抓取走 zdsetf 鏡像官網 PCF／投組（`source_url` → tsit.com.tw）。zdsetf `weight_pct` 可能為 null，解析後正規化為 `0.0`（不臆造權重）。
 - 第一金投信：`issuer: fsitc`，`fund_code` 為官網 FundDetail ID（本專案 `00408A` 為 `183`、`00994A` 為 `182`）；無穩定公開 Excel／CSV，抓取走 zdsetf 鏡像官網投組（`source_url` → fsitc.com.tw）。
@@ -175,7 +175,7 @@ etfs:
 | 主 | 中信 `ctbc`（`00406A`／`00995A`） | **無穩定公開 Excel／CSV**；以 [zdsetf.com](https://zdsetf.com) `/api/etfs/{TICKER}/snapshot` 鏡像官網 PCF（`source_url` → ctbcinvestments.com） |
 | 主 | 野村 `nomura`（`00980A`／`00985A`／`00999A`） | **無穩定公開 Excel／CSV**；以 [zdsetf.com](https://zdsetf.com) `/api/etfs/{TICKER}/snapshot` 鏡像官網投組（`source_url` → nomurafunds.com.tw） |
 | 主 | 安聯 `allianz`（`00984A`／`00993A`） | **無穩定公開 Excel／CSV**；以 [zdsetf.com](https://zdsetf.com) `/api/etfs/{TICKER}/snapshot` 鏡像官網投組（`source_url` → etf.allianzgi.com.tw） |
-| 主 | 國泰 `cathay`（`00400A`／`00881`／`00878`） | **無穩定公開 Excel／CSV**；`00400A` 以 [zdsetf.com](https://zdsetf.com) snapshot；`00881`／`00878`（zdsetf 404）以官網 cwapi [GetIndexStockWeights](https://cwapi.cathaysite.com.tw/api/ETF/GetIndexStockWeights?fundCode=CN)（fundCode=`CR`／`CN`；需 browser UA；股數合成自權重） |
+| 主 | 國泰 `cathay`（`00400A`／`00881`／`00878`） | 官網 cwapi [GetETFDetailStockList](https://cwapi.cathaysite.com.tw/api/ETF/GetETFDetailStockList?FundCode=CN&SearchDate=2026-12-21)（完整持股、股數＋權重；需 curl_cffi Chrome 偽裝）；備援 [zdsetf.com](https://zdsetf.com) |
 | 主 | 摩根 `jpm`（`00401A`） | **無穩定公開 Excel／CSV**；以 [zdsetf.com](https://zdsetf.com) `/api/etfs/00401A/snapshot` 鏡像官網 PCF／投組（`source_url` → am.jpmorgan.com）；權重 null → 0.0 |
 | 主 | 台新 `taishin`（`00987A`） | **無穩定公開 Excel／CSV**；以 [zdsetf.com](https://zdsetf.com) `/api/etfs/00987A/snapshot` 鏡像官網 PCF／投組（`source_url` → tsit.com.tw）；權重 null → 0.0 |
 | 主 | 第一金 `fsitc`（`00408A`／`00994A`） | **無穩定公開 Excel／CSV**；以 [zdsetf.com](https://zdsetf.com) `/api/etfs/{TICKER}/snapshot` 鏡像官網投組（`source_url` → fsitc.com.tw） |

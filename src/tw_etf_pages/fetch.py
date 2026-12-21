@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import logging
 import subprocess
 import time
@@ -22,7 +23,9 @@ FH_EXCEL = "https://www.fhtrust.com.tw/api/assetsExcel/{fund_code}/{yyyymmdd}"
 ZDSETF_SNAPSHOT = "https://zdsetf.com/api/etfs/{ticker}/snapshot"
 YUANTA_RATIO = "https://www.yuantaetfs.com/product/detail/{ticker}/ratio"
 CATHAY_CWAPI = "https://cwapi.cathaysite.com.tw"
-CATHAY_WEIGHTS = CATHAY_CWAPI + "/api/ETF/GetIndexStockWeights"
+CATHAY_STOCKS = CATHAY_CWAPI + "/api/ETF/GetETFDetailStockList"
+CATHAY_ASSETS = CATHAY_CWAPI + "/api/ETF/GetETFAssets"
+CATHAY_REFERER = "https://www.cathaysite.com.tw/"
 # cwapi/Akamai blocks non-browser User-Agents (project UA → 403).
 CATHAY_BROWSER_UA = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
@@ -304,93 +307,219 @@ def fetch_yuanta_ratio(cfg: AppConfig, etf: EtfConfig, dest: Path) -> Path:
 
 
 
-def fetch_cathay_weights(cfg: AppConfig, etf: EtfConfig, dest: Path) -> Path:
-    """Download Cathay cwapi GetIndexStockWeights JSON (official 持股權重).
+class _CathayHttpResp:
+    """Minimal response wrapper (status_code / text / json) for cwapi calls."""
 
-    Used when zdsetf does not track the ticker (typical for Cathay passives
-    such as 00881). Requires fund_code = cwapi fundCode (e.g. CR for 00881;
-    page slug may be ECR). Shares are not disclosed; we synthesize
-    shares = round(weight_pct * 1e6) for relative day-to-day tracking.
+    def __init__(self, status_code: int, text: str) -> None:
+        self.status_code = status_code
+        self.text = text
+
+    def json(self) -> Any:
+        return json.loads(self.text)
+
+
+def _cathay_get(url: str, params: dict[str, str], timeout: float) -> _CathayHttpResp:
+    """GET a cwapi endpoint with browser TLS impersonation (curl_cffi).
+
+    cwapi sits behind Akamai, which 403s non-browser TLS fingerprints (python
+    requests, even with a browser User-Agent). curl_cffi impersonating Chrome passes.
     """
+    from curl_cffi import requests as cffi_requests  # lazy: only Cathay needs it
+
+    resp = cffi_requests.get(
+        url,
+        params=params,
+        impersonate="chrome",
+        headers={
+            "Referer": CATHAY_REFERER,
+            "Accept": "application/json, text/plain, */*",
+            "Accept-Language": "zh-TW,zh;q=0.9,en;q=0.8",
+        },
+        timeout=timeout,
+    )
+    return _CathayHttpResp(resp.status_code, resp.text)
+
+
+def _cathay_api_json(
+    cfg: AppConfig, url: str, params: dict[str, str], *, what: str
+) -> dict[str, Any]:
+    """Call cwapi with retries on network errors; fail fast (no retry) on HTTP 403."""
     timeout = float(cfg.fetch.get("timeout_sec", 60))
     retries = int(cfg.fetch.get("retries", 3))
     backoff = float(cfg.fetch.get("retry_backoff_sec", 2))
-    session = _session(cfg)
-    session.headers["User-Agent"] = CATHAY_BROWSER_UA
-    session.headers["Referer"] = etf.source_page or "https://www.cathaysite.com.tw/"
-    session.headers["Accept"] = "application/json, text/plain, */*"
-    fund_code = (etf.fund_code or "").strip()
-    if not fund_code:
-        raise FetchError(f"Cathay weights require fund_code for {etf.ticker}")
-    url = CATHAY_WEIGHTS
-    params = {"fundCode": fund_code}
-    logger.info("Cathay weights %s fundCode=%s", url, fund_code)
-    resp = _retry_get(
-        session, url, retries=retries, backoff=backoff, timeout=timeout, params=params
-    )
+    shown = url + "?" + "&".join(f"{k}={v}" for k, v in params.items())
+    last_exc: Exception | None = None
+    resp: _CathayHttpResp | None = None
+    for attempt in range(1, retries + 1):
+        try:
+            resp = _cathay_get(url, params, timeout)
+            break
+        except Exception as exc:  # noqa: BLE001 — curl_cffi raises its own error types
+            last_exc = exc
+            logger.warning("Cathay GET %s attempt %s/%s failed: %s", shown, attempt, retries, exc)
+            if attempt < retries:
+                time.sleep(backoff * attempt)
+    if resp is None:
+        raise FetchError(f"Cathay {what} GET failed after {retries} tries: {shown}: {last_exc}")
     if resp.status_code == 403:
-        # cwapi sits behind Akamai; a 403 "Access Denied" is a WAF block of non-browser
-        # clients, not a transient error. Fail at once (no retry, no header guessing).
-        raise FetchError(
-            f"Cathay cwapi Akamai WAF HTTP 403 block (not retried): {url}?fundCode={fund_code}"
-        )
+        # Akamai WAF block, not a transient error: fail at once (no retry).
+        raise FetchError(f"Cathay cwapi Akamai WAF HTTP 403 block (not retried): {shown}")
     if resp.status_code != 200:
-        raise FetchError(f"Cathay weights HTTP {resp.status_code}: {url}?fundCode={fund_code}")
+        raise FetchError(f"Cathay {what} HTTP {resp.status_code}: {shown}")
     try:
         payload = resp.json()
     except Exception as exc:  # noqa: BLE001
-        raise FetchError(f"Cathay weights non-JSON for {etf.ticker}") from exc
+        raise FetchError(f"Cathay {what} non-JSON response: {shown}") from exc
+    if not isinstance(payload, dict):
+        raise FetchError(f"Cathay {what} unexpected JSON shape: {shown}")
+    return payload
+
+
+def _cathay_int(value: Any) -> int:
+    return int(float(str(value).replace(",", "").strip() or 0))
+
+
+def check_cathay_share_units(
+    rows: list[dict[str, Any]], fund_nav: float | None, ticker: str
+) -> None:
+    """Guard against unit mistakes (e.g. 張 vs 股, off by 1000x).
+
+    implied price = weight% * fund NAV / shares must be a plausible TWD stock price.
+    The median over rows with weight >= 0.5% has to fall in [5, 10000].
+    """
+    if not fund_nav or fund_nav <= 0:
+        return
+    prices = sorted(
+        (r["weight_pct"] / 100.0 * fund_nav) / r["shares"]
+        for r in rows
+        if r["shares"] > 0 and r["weight_pct"] >= 0.5
+    )
+    if not prices:
+        return
+    median = prices[len(prices) // 2]
+    if not 5.0 <= median <= 10000.0:
+        raise FetchError(
+            f"Cathay share-unit sanity check failed for {ticker}: "
+            f"median implied price {median:.4g} TWD (expected 5..10000); "
+            "cwapi volumn is not in 股?"
+        )
+
+
+def _cathay_assets(
+    cfg: AppConfig, fund_code: str, search_date: date
+) -> tuple[date | None, float | None, str]:
+    payload = _cathay_api_json(
+        cfg,
+        CATHAY_ASSETS,
+        {"FundCode": fund_code, "SearchDate": search_date.isoformat()},
+        what="GetETFAssets",
+    )
+    res = payload.get("result") or {}
+    pre = str(res.get("preDate") or "").strip().replace("/", "-")
+    nav = _cathay_int(res.get("fundNav")) if res.get("fundNav") else None
+    note = f"returnCode={payload.get('returnCode')} msg={payload.get('returnMessage')!r}"
+    if not pre:
+        return None, nav, note
+    try:
+        return date.fromisoformat(pre), nav, note
+    except ValueError:
+        return None, nav, f"bad preDate {pre!r}"
+
+
+def _cathay_latest_date(cfg: AppConfig, fund_code: str) -> tuple[date, float | None]:
+    """Latest published holdings date (and fund NAV) via GetETFAssets.preDate.
+
+    Steps back from today (Taipei) over up to 10 days until cwapi reports a date;
+    cwapi answers the latest published business day <= SearchDate, and nothing on
+    non-business days.
+    """
+    today = today_taipei()
+    last_note = "no data"
+    for back in range(0, 10):
+        pre, nav, note = _cathay_assets(cfg, fund_code, today - timedelta(days=back))
+        if pre is not None:
+            return pre, nav
+        last_note = note
+    raise FetchError(f"Cathay latest holdings date not found for {fund_code}: {last_note}")
+
+
+def fetch_cathay_holdings(
+    cfg: AppConfig,
+    etf: EtfConfig,
+    dest: Path,
+    *,
+    as_of: date | None = None,
+) -> Path:
+    """Download full daily holdings (all constituents, shares in 股 + weight %) from Cathay cwapi.
+
+    GetETFDetailStockList?FundCode=..&SearchDate=YYYY-MM-DD returns every stock with
+    volumn (shares, unit 股; rounded to 1,000 for some funds) and weights (%).
+    With as_of=None the latest published date is detected via GetETFAssets.preDate.
+    """
+    fund_code = (etf.fund_code or "").strip()
+    if not fund_code:
+        raise FetchError(f"Cathay holdings require fund_code for {etf.ticker}")
+    if as_of is None:
+        as_of, fund_nav = _cathay_latest_date(cfg, fund_code)
+    else:
+        pre, fund_nav, note = _cathay_assets(cfg, fund_code, as_of)
+        if pre != as_of:
+            raise FetchError(
+                f"Cathay has no holdings dated {as_of} for {etf.ticker} (preDate={pre}; {note})"
+            )
+
+    params = {"FundCode": fund_code, "SearchDate": as_of.isoformat()}
+    logger.info("Cathay holdings %s %s", CATHAY_STOCKS, params)
+    payload = _cathay_api_json(cfg, CATHAY_STOCKS, params, what="GetETFDetailStockList")
     if str(payload.get("returnCode")) != "2000" or not payload.get("success"):
         raise FetchError(
-            f"Cathay weights API error for {etf.ticker}: "
-            f"returnCode={payload.get('returnCode')} "
-            f"msg={payload.get('returnMessage')!r}"
+            f"Cathay holdings API error for {etf.ticker}: "
+            f"returnCode={payload.get('returnCode')} msg={payload.get('returnMessage')!r}"
         )
-    result = payload.get("result") or {}
-    rows = result.get("stockWeights") or []
-    if not isinstance(rows, list) or not rows:
-        raise FetchError(f"Cathay weights empty stockWeights for {etf.ticker}")
-    raw_date = result.get("date") or ""
-    ds = str(raw_date).strip().replace("/", "-")
-    holdings = []
-    for h in rows:
+    raw_rows = payload.get("result") or []
+    if not isinstance(raw_rows, list) or not raw_rows:
+        raise FetchError(f"Cathay holdings empty stock list for {etf.ticker} {as_of}")
+    holdings: list[dict[str, Any]] = []
+    for h in raw_rows:
         if not isinstance(h, dict):
             continue
         code = h.get("stockCode") or h.get("stock_code")
         if code is None or str(code).strip() == "":
             continue
         try:
-            w = float(h.get("weights") if h.get("weights") is not None else h.get("weight_pct") or 0)
-        except (TypeError, ValueError):
-            w = 0.0
+            shares = _cathay_int(h.get("volumn"))
+            weight = float(str(h.get("weights") or 0).replace(",", "").replace("%", ""))
+        except (TypeError, ValueError) as exc:
+            raise FetchError(f"Cathay holdings bad number for {etf.ticker}: {h!r}") from exc
         holdings.append(
             {
                 "stock_code": str(code).strip(),
                 "stock_name": h.get("stockName") or h.get("stock_name") or "",
-                "shares": int(round(w * 1_000_000)),
-                "weight_pct": w,
+                "shares": shares,
+                "weight_pct": weight,
             }
         )
     if not holdings:
-        raise FetchError(f"Cathay weights parsed 0 holdings for {etf.ticker}")
+        raise FetchError(f"Cathay holdings parsed 0 holdings for {etf.ticker}")
+    check_cathay_share_units(holdings, fund_nav, etf.ticker)
     out = {
         "source_url": etf.source_page
-        or f"https://www.cathaysite.com.tw/ETF/detail/{fund_code}",
-        "api_url": f"{url}?fundCode={fund_code}",
+        or f"https://www.cathaysite.com.tw/ETF/detail/E{fund_code}",
+        "api_url": f"{CATHAY_STOCKS}?FundCode={fund_code}&SearchDate={as_of.isoformat()}",
         "ticker": etf.ticker,
         "fund_code": fund_code,
-        "snapshot_date": ds,
+        "snapshot_date": as_of.isoformat(),
         "holdings": holdings,
-        "shares_note": "synthetic_from_weight_pct_x_1e6",
+        "shares_note": "official_cwapi_volumn_shares_unit_gu",
     }
     dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text(
-        __import__("json").dumps(out, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
-    )
+    dest.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     return dest
 
 
+# Last official-cwapi error per Cathay ticker (kept so a stale-fallback rejection can
+# still report the original reason, e.g. the Akamai 403).
+CATHAY_LAST_ERROR: dict[str, str] = {}
 
 
 def fetch_uobam_pcf(cfg: AppConfig, etf: EtfConfig, dest: Path) -> Path:
@@ -878,8 +1007,8 @@ def fetch_etf_holdings(
     am.jpmorgan.com / tsit.com.tw / fsitc.com.tw / megafunds.com.tw).
     Capital (capital): try zdsetf first (actives like 00992A); on failure use
     official CFWeb /api/etf/buyback (passives like 00919; real shares).
-    Cathay (cathay): try zdsetf first; on failure use official cwapi
-    GetIndexStockWeights (passives like 00881; weights only, synthetic shares).
+    Cathay (cathay): official cwapi GetETFDetailStockList first (full holdings,
+    shares in 股 + weights, via curl_cffi); zdsetf mirror only as fallback.
     """
     stamp = today_taipei().isoformat()
     raw_dir = cfg.raw_dir / etf.ticker
@@ -910,22 +1039,29 @@ def fetch_etf_holdings(
         fetch_yuanta_ratio(cfg, etf, path)
         return path, "yuanta"
 
-    # Cathay: prefer zdsetf when available (actives like 00400A have share counts).
-    # Passives such as 00881 are not on zdsetf → official cwapi GetIndexStockWeights.
+    # Cathay: official cwapi GetETFDetailStockList (full holdings, exact shares) is primary
+    # for 00881 / 00878 / 00400A; zdsetf.com mirror is the fallback if cwapi fails.
     if etf.issuer == "cathay":
-        path_z = raw_dir / f"{etf.ticker}_{stamp}_zdsetf.json"
+        path_c = raw_dir / f"{etf.ticker}_{stamp}_cathay.json"
         try:
-            fetch_zdsetf_snapshot(cfg, etf.ticker, path_z)
-            return path_z, "zdsetf"
+            fetch_cathay_holdings(cfg, etf, path_c)
+            CATHAY_LAST_ERROR.pop(etf.ticker, None)
+            return path_c, "cathay"
         except FetchError as exc:
+            CATHAY_LAST_ERROR[etf.ticker] = str(exc)
             logger.warning(
-                "Cathay zdsetf unavailable for %s (%s); trying official weights",
+                "Cathay official cwapi failed for %s (%s); trying zdsetf fallback",
                 etf.ticker,
                 exc,
             )
-            path_c = raw_dir / f"{etf.ticker}_{stamp}_cathay.json"
-            fetch_cathay_weights(cfg, etf, path_c)
-            return path_c, "cathay"
+            if not allow_fallback:
+                raise
+            path_z = raw_dir / f"{etf.ticker}_{stamp}_zdsetf.json"
+            try:
+                fetch_zdsetf_snapshot(cfg, etf.ticker, path_z)
+            except FetchError as exc_z:
+                raise FetchError(f"{exc}; zdsetf fallback also failed: {exc_z}") from exc_z
+            return path_z, "zdsetf"
 
     # Capital: prefer zdsetf when available (actives like 00992A / 00982A).
     # Passives such as 00919 are not on zdsetf → official CFWeb buyback API

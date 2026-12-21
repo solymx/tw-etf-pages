@@ -17,7 +17,7 @@ def test_config_loads_00400A_cathay():
     etf = cfg.etf("00400A")
     assert etf.name == "主動國泰動能高息"
     assert etf.issuer == "cathay"
-    assert etf.fund_code == "EEA"
+    assert etf.fund_code == "EA"  # cwapi FundCode (page slug is EEA)
     assert "cathaysite.com.tw" in etf.source_page
     assert "EEA" in etf.source_page
 

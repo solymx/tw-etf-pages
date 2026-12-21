@@ -1,4 +1,4 @@
-"""Cathay cwapi Akamai 403 fail-fast + stale-data notice rendering."""
+"""Stale-data notice rendering (Cathay cwapi 403 handling lives in test_cathay_official.py)."""
 
 from __future__ import annotations
 
@@ -12,52 +12,8 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 
-from tw_etf_pages import fetch as fetch_mod
 from tw_etf_pages.config import load_config
 from tw_etf_pages.render import compute_stale_info, render_site
-
-
-class _FakeResp:
-    def __init__(self, status_code: int, text: str = "") -> None:
-        self.status_code = status_code
-        self.text = text
-
-    def json(self):
-        raise AssertionError("403 body must not be parsed as JSON")
-
-
-class _FakeSession:
-    def __init__(self, status_code: int) -> None:
-        self.headers: dict[str, str] = {}
-        self.calls = 0
-        self._status = status_code
-
-    def get(self, url, **kwargs):
-        self.calls += 1
-        return _FakeResp(self._status, "<HTML><TITLE>Access Denied</TITLE></HTML>")
-
-
-def test_cathay_cwapi_403_fails_immediately_with_clear_message(monkeypatch, tmp_path):
-    cfg = load_config(ROOT)
-    sess = _FakeSession(403)
-    monkeypatch.setattr(fetch_mod, "_session", lambda _cfg: sess)
-    monkeypatch.setattr(fetch_mod.time, "sleep", lambda *_: pytest.fail("must not back off/retry"))
-    etf = cfg.etf("00881")
-    with pytest.raises(fetch_mod.FetchError) as ei:
-        fetch_mod.fetch_cathay_weights(cfg, etf, tmp_path / "x.json")
-    msg = str(ei.value)
-    assert sess.calls == 1
-    assert "Akamai" in msg and "403" in msg and "not retried" in msg
-    assert "fundCode=CR" in msg
-
-
-def test_cathay_cwapi_other_http_error_keeps_generic_message(monkeypatch, tmp_path):
-    cfg = load_config(ROOT)
-    sess = _FakeSession(500)
-    monkeypatch.setattr(fetch_mod, "_session", lambda _cfg: sess)
-    with pytest.raises(fetch_mod.FetchError) as ei:
-        fetch_mod.fetch_cathay_weights(cfg, cfg.etf("00878"), tmp_path / "x.json")
-    assert "HTTP 500" in str(ei.value) and "Akamai" not in str(ei.value)
 
 
 def test_compute_stale_info_thresholds_and_outlier():
