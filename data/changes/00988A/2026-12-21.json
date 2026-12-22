@@ -1,0 +1,106 @@
+{
+  "etf_ticker": "00988A",
+  "as_of_date": "2026-12-21",
+  "prev_as_of_date": "2026-12-18",
+  "compared_at": "2026-12-22T18:43:39+08:00",
+  "source": "uni_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 1,
+    "increase": 3,
+    "decrease": 1,
+    "full_exit": 3
+  },
+  "first_buy": [
+    {
+      "stock_code": "CBRS US",
+      "stock_name": "CEREBRAS SYSTEMS INC - A",
+      "prev_shares": 0,
+      "curr_shares": 60000,
+      "shares_delta": 60000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.75,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "3697 JP",
+      "stock_name": "SHIFT INC",
+      "prev_shares": 2000000,
+      "curr_shares": 2700000,
+      "shares_delta": 700000,
+      "prev_weight_pct": 1.33,
+      "curr_weight_pct": 1.89,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "SAIL US",
+      "stock_name": "SAILPOINT INC",
+      "prev_shares": 350000,
+      "curr_shares": 750000,
+      "shares_delta": 400000,
+      "prev_weight_pct": 0.85,
+      "curr_weight_pct": 1.9,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6324 JP",
+      "stock_name": "HARMONIC DRIVE SYSTEMS INC.6324jp",
+      "prev_shares": 190700,
+      "curr_shares": 225800,
+      "shares_delta": 35100,
+      "prev_weight_pct": 0.62,
+      "curr_weight_pct": 0.81,
+      "streak_days": 2
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "3037",
+      "stock_name": "欣興",
+      "prev_shares": 1250000,
+      "curr_shares": 750000,
+      "shares_delta": -500000,
+      "prev_weight_pct": 2.11,
+      "curr_weight_pct": 1.3,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": [
+    {
+      "stock_code": "1303",
+      "stock_name": "南亞",
+      "prev_shares": 800000,
+      "curr_shares": 0,
+      "shares_delta": -800000,
+      "prev_weight_pct": 0.42,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "007660 KS",
+      "stock_name": "ISUPETASYS CO LTD",
+      "prev_shares": 90000,
+      "curr_shares": 0,
+      "shares_delta": -90000,
+      "prev_weight_pct": 0.46,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6223",
+      "stock_name": "旺矽",
+      "prev_shares": 25000,
+      "curr_shares": 0,
+      "shares_delta": -25000,
+      "prev_weight_pct": 0.25,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}
