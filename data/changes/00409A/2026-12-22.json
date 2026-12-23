@@ -1,0 +1,116 @@
+{
+  "etf_ticker": "00409A",
+  "as_of_date": "2026-12-22",
+  "prev_as_of_date": "2026-12-21",
+  "compared_at": "2026-12-23T18:41:40+08:00",
+  "source": "fh_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 2,
+    "increase": 1,
+    "decrease": 5,
+    "full_exit": 1
+  },
+  "first_buy": [
+    {
+      "stock_code": "U US",
+      "stock_name": "Unity軟體公司",
+      "prev_shares": 0,
+      "curr_shares": 30006,
+      "shares_delta": 30006,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.493,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "RBLX US",
+      "stock_name": "Roblox公司",
+      "prev_shares": 0,
+      "curr_shares": 11000,
+      "shares_delta": 11000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.265,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "SHOP US",
+      "stock_name": "Shopify公司",
+      "prev_shares": 28000,
+      "curr_shares": 34000,
+      "shares_delta": 6000,
+      "prev_weight_pct": 1.518,
+      "curr_weight_pct": 1.909,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "2345",
+      "stock_name": "智邦科技",
+      "prev_shares": 190000,
+      "curr_shares": 132000,
+      "shares_delta": -58000,
+      "prev_weight_pct": 3.302,
+      "curr_weight_pct": 2.11,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2383",
+      "stock_name": "台光電子",
+      "prev_shares": 57000,
+      "curr_shares": 40000,
+      "shares_delta": -17000,
+      "prev_weight_pct": 2.005,
+      "curr_weight_pct": 1.306,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3653",
+      "stock_name": "健策精密",
+      "prev_shares": 51000,
+      "curr_shares": 36000,
+      "shares_delta": -15000,
+      "prev_weight_pct": 2.514,
+      "curr_weight_pct": 1.714,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "COHR US",
+      "stock_name": "高意公司",
+      "prev_shares": 36200,
+      "curr_shares": 29200,
+      "shares_delta": -7000,
+      "prev_weight_pct": 3.215,
+      "curr_weight_pct": 2.316,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "LLY US",
+      "stock_name": "禮來公司",
+      "prev_shares": 2500,
+      "curr_shares": 300,
+      "shares_delta": -2200,
+      "prev_weight_pct": 1.026,
+      "curr_weight_pct": 0.127,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": [
+    {
+      "stock_code": "6223",
+      "stock_name": "旺矽科技",
+      "prev_shares": 23000,
+      "curr_shares": 0,
+      "shares_delta": -23000,
+      "prev_weight_pct": 0.753,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}

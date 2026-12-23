@@ -1,0 +1,43 @@
+{
+  "etf_ticker": "00987A",
+  "as_of_date": "2026-12-23",
+  "prev_as_of_date": "2026-12-22",
+  "compared_at": "2026-12-23T18:41:39+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 0,
+    "decrease": 0,
+    "full_exit": 2
+  },
+  "first_buy": [],
+  "increase": [],
+  "decrease": [],
+  "full_exit": [
+    {
+      "stock_code": "3008",
+      "stock_name": "大立光",
+      "prev_shares": 15000,
+      "curr_shares": 0,
+      "shares_delta": -15000,
+      "prev_weight_pct": 3.8176,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2059",
+      "stock_name": "川湖科技",
+      "prev_shares": 8000,
+      "curr_shares": 0,
+      "shares_delta": -8000,
+      "prev_weight_pct": 2.6805,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}

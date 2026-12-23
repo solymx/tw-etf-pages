@@ -1,0 +1,64 @@
+{
+  "etf_ticker": "00994A",
+  "as_of_date": "2026-12-23",
+  "prev_as_of_date": "2026-12-22",
+  "compared_at": "2026-12-23T18:41:41+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 0,
+    "decrease": 3,
+    "full_exit": 1
+  },
+  "first_buy": [],
+  "increase": [],
+  "decrease": [
+    {
+      "stock_code": "2383",
+      "stock_name": "台光電",
+      "prev_shares": 46002,
+      "curr_shares": 33002,
+      "shares_delta": -13000,
+      "prev_weight_pct": 6.2,
+      "curr_weight_pct": 4.35,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3653",
+      "stock_name": "健策",
+      "prev_shares": 34500,
+      "curr_shares": 24500,
+      "shares_delta": -10000,
+      "prev_weight_pct": 6.78,
+      "curr_weight_pct": 4.68,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3443",
+      "stock_name": "創意",
+      "prev_shares": 21550,
+      "curr_shares": 16550,
+      "shares_delta": -5000,
+      "prev_weight_pct": 5.74,
+      "curr_weight_pct": 4.26,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": [
+    {
+      "stock_code": "2368",
+      "stock_name": "金像電",
+      "prev_shares": 21000,
+      "curr_shares": 0,
+      "shares_delta": -21000,
+      "prev_weight_pct": 0.54,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}

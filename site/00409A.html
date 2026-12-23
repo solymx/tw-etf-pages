@@ -104,8 +104,8 @@
         <h1>00409A 主動復華全球50</h1>
         <p class="muted">
 <span data-date-meta>
-資料日 <strong data-as-of>2026-12-21</strong>
-<span data-prev-wrap></span>
+資料日 <strong data-as-of>2026-12-22</strong>
+<span data-prev-wrap>／對比 <strong data-prev-as-of>2026-12-21</strong></span>
 ／來源 <span data-source>fh_excel</span>
 </span>
 </p>
@@ -195,16 +195,739 @@
     
     <div class="etf-meta na">規模／申贖／淨買超：尚無資料</div>
     
+    <div class="date-picker">
+      <label for="date-select-00409A">異動資料日</label>
+      <select id="date-select-00409A" class="date-select" data-date-select aria-label="選擇異動資料日">
+        
+        <option value="2026-12-22" selected>
+          2026-12-22（對比 2026-12-21）
+        </option>
+        
+      </select>
+      <span class="muted date-count">最近 1 日（最多 10 日）</span>
+    </div>
+    
     <div class="summary-chips" data-summary-chips>
-      <span class="chip buy">新建倉 <span data-chip="first_buy">0</span></span>
-      <span class="chip inc">加碼 <span data-chip="increase">0</span></span>
-      <span class="chip dec">減碼 <span data-chip="decrease">0</span></span>
-      <span class="chip exit">全部出清 <span data-chip="full_exit">0</span></span>
+      <span class="chip buy">新建倉 <span data-chip="first_buy">2</span></span>
+      <span class="chip inc">加碼 <span data-chip="increase">1</span></span>
+      <span class="chip dec">減碼 <span data-chip="decrease">5</span></span>
+      <span class="chip exit">全部出清 <span data-chip="full_exit">1</span></span>
     </div>
   </div>
 
   
-  <div class="empty-box">尚無可對比的前後日快照。首次歸檔後，下一營業日才會出現異動表。</div>
+  <div class="toolbar" data-filter-group="00409A">
+    <button type="button" class="btn-toggle active" data-filter="changed">只看異動（<span data-changed-count>9</span>）</button>
+    <button type="button" class="btn-toggle" data-filter="all">全部持股</button>
+  </div>
+  <div class="table-wrap">
+    <table class="report" data-etf-table="00409A">
+      <thead>
+        <tr>
+          <th>代號</th>
+          <th>名稱</th>
+          <th>今天部位</th>
+          <th>權重(%)</th>
+          <th>變動狀態</th>
+        </tr>
+      </thead>
+      <tbody data-change-tbody>
+        
+        <tr class="changed">
+          <td>U US</td>
+          <td>Unity軟體公司</td>
+          <td class="num">30.006 張</td>
+          <td class="num">
+            
+              <strong>0.49</strong>
+              
+            
+          </td>
+          <td><span class="status-buy">新建倉 (+30.006張)</span></td>
+        </tr>
+        
+        <tr class="changed">
+          <td>RBLX US</td>
+          <td>Roblox公司</td>
+          <td class="num">11 張</td>
+          <td class="num">
+            
+              <strong>0.27</strong>
+              
+            
+          </td>
+          <td><span class="status-buy">新建倉 (+11張)</span></td>
+        </tr>
+        
+        <tr class="changed">
+          <td>SHOP US</td>
+          <td>Shopify公司</td>
+          <td class="num">34 張</td>
+          <td class="num">
+            
+              <strong>1.91</strong>
+              
+                <br />
+                <span class="delta-up">
+                  🔺+0.39
+                </span>
+              
+            
+          </td>
+          <td><span class="status-inc">加碼(連1天 / +6張)</span></td>
+        </tr>
+        
+        <tr class="changed">
+          <td>2345</td>
+          <td>智邦科技</td>
+          <td class="num">132 張</td>
+          <td class="num">
+            
+              <strong>2.11</strong>
+              
+                <br />
+                <span class="delta-down">
+                  🟢-1.19
+                </span>
+              
+            
+          </td>
+          <td><span class="status-dec">減碼(連1天 / -58張)</span></td>
+        </tr>
+        
+        <tr class="changed">
+          <td>2383</td>
+          <td>台光電子</td>
+          <td class="num">40 張</td>
+          <td class="num">
+            
+              <strong>1.31</strong>
+              
+                <br />
+                <span class="delta-down">
+                  🟢-0.70
+                </span>
+              
+            
+          </td>
+          <td><span class="status-dec">減碼(連1天 / -17張)</span></td>
+        </tr>
+        
+        <tr class="changed">
+          <td>3653</td>
+          <td>健策精密</td>
+          <td class="num">36 張</td>
+          <td class="num">
+            
+              <strong>1.71</strong>
+              
+                <br />
+                <span class="delta-down">
+                  🟢-0.80
+                </span>
+              
+            
+          </td>
+          <td><span class="status-dec">減碼(連1天 / -15張)</span></td>
+        </tr>
+        
+        <tr class="changed">
+          <td>COHR US</td>
+          <td>高意公司</td>
+          <td class="num">29.2 張</td>
+          <td class="num">
+            
+              <strong>2.32</strong>
+              
+                <br />
+                <span class="delta-down">
+                  🟢-0.90
+                </span>
+              
+            
+          </td>
+          <td><span class="status-dec">減碼(連1天 / -7張)</span></td>
+        </tr>
+        
+        <tr class="changed">
+          <td>LLY US</td>
+          <td>禮來公司</td>
+          <td class="num">0.3 張</td>
+          <td class="num">
+            
+              <strong>0.13</strong>
+              
+                <br />
+                <span class="delta-down">
+                  🟢-0.90
+                </span>
+              
+            
+          </td>
+          <td><span class="status-dec">減碼(連1天 / -2.200張)</span></td>
+        </tr>
+        
+        <tr class="changed">
+          <td>6223</td>
+          <td>旺矽科技</td>
+          <td class="num">0 張</td>
+          <td class="num">
+            —
+          </td>
+          <td><span class="status-exit">全部出清 (-23張)</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>SPCX US</td>
+          <td>太空探索科技公司</td>
+          <td class="num">191 張</td>
+          <td class="num">
+            
+              <strong>9.16</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>PLTR US</td>
+          <td>帕蘭提爾科技公司</td>
+          <td class="num">131.5 張</td>
+          <td class="num">
+            
+              <strong>8.63</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>ANT US</td>
+          <td>Anthropic公司</td>
+          <td class="num">139 張</td>
+          <td class="num">
+            
+              <strong>6.11</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>NET US</td>
+          <td>Cloudflare公司</td>
+          <td class="num">44.592 張</td>
+          <td class="num">
+            
+              <strong>5.53</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>PANW US</td>
+          <td>Palo Alto Networks Inc</td>
+          <td class="num">33.6 張</td>
+          <td class="num">
+            
+              <strong>5.28</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>CRWD US</td>
+          <td>Crowdstrike控股公司</td>
+          <td class="num">55 張</td>
+          <td class="num">
+            
+              <strong>4.45</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>NTSK US</td>
+          <td>Netskope Inc</td>
+          <td class="num">307.283 張</td>
+          <td class="num">
+            
+              <strong>3.81</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>ANET US</td>
+          <td>Arista網路公司</td>
+          <td class="num">48 張</td>
+          <td class="num">
+            
+              <strong>3.47</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>META US</td>
+          <td>Meta平台公司</td>
+          <td class="num">13.5 張</td>
+          <td class="num">
+            
+              <strong>3.15</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>FROG US</td>
+          <td>JFrog有限公司</td>
+          <td class="num">68.5 張</td>
+          <td class="num">
+            
+              <strong>2.53</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>LSCC US</td>
+          <td>萊迪斯半導體公司</td>
+          <td class="num">42 張</td>
+          <td class="num">
+            
+              <strong>2.51</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>BE US</td>
+          <td>布魯姆能源公司</td>
+          <td class="num">38 張</td>
+          <td class="num">
+            
+              <strong>2.51</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>CSCO US</td>
+          <td>思科</td>
+          <td class="num">49 張</td>
+          <td class="num">
+            
+              <strong>2.04</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>REGN US</td>
+          <td>Regeneron Pharmaceuticals In</td>
+          <td class="num">6.2 張</td>
+          <td class="num">
+            
+              <strong>2.04</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>AVGO US</td>
+          <td>博通公司</td>
+          <td class="num">16 張</td>
+          <td class="num">
+            
+              <strong>1.99</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>3017</td>
+          <td>奇鋐科技</td>
+          <td class="num">84 張</td>
+          <td class="num">
+            
+              <strong>1.90</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>RBRK US</td>
+          <td>Rubrik公司</td>
+          <td class="num">40 張</td>
+          <td class="num">
+            
+              <strong>1.79</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>AMZN US</td>
+          <td>亞馬遜公司</td>
+          <td class="num">20.5 張</td>
+          <td class="num">
+            
+              <strong>1.78</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>FTNT US</td>
+          <td>防特網公司</td>
+          <td class="num">28 張</td>
+          <td class="num">
+            
+              <strong>1.76</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>MRNA US</td>
+          <td>莫德納公司</td>
+          <td class="num">20 張</td>
+          <td class="num">
+            
+              <strong>1.59</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>AMD US</td>
+          <td>超微半導體公司</td>
+          <td class="num">9.5 張</td>
+          <td class="num">
+            
+              <strong>1.44</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>ZS US</td>
+          <td>Zscaler公司</td>
+          <td class="num">15 張</td>
+          <td class="num">
+            
+              <strong>1.35</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>OKTA US</td>
+          <td>Okta公司</td>
+          <td class="num">18 張</td>
+          <td class="num">
+            
+              <strong>1.30</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>CBRS US</td>
+          <td>Cerebras系統公司</td>
+          <td class="num">26 張</td>
+          <td class="num">
+            
+              <strong>1.06</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>SEI US</td>
+          <td>索拉羅斯能源基礎設施公司</td>
+          <td class="num">47 張</td>
+          <td class="num">
+            
+              <strong>1.04</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>GOOGL US</td>
+          <td>Alphabet公司</td>
+          <td class="num">10 張</td>
+          <td class="num">
+            
+              <strong>0.93</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>3661</td>
+          <td>世芯-KY</td>
+          <td class="num">19 張</td>
+          <td class="num">
+            
+              <strong>0.85</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>ESLT US</td>
+          <td>埃爾比系統公司</td>
+          <td class="num">3 張</td>
+          <td class="num">
+            
+              <strong>0.81</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>NTRA US</td>
+          <td>那提拉公司</td>
+          <td class="num">8 張</td>
+          <td class="num">
+            
+              <strong>0.81</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>6324 JP</td>
+          <td>諧波驅動系統公司</td>
+          <td class="num">63 張</td>
+          <td class="num">
+            
+              <strong>0.79</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>LYC AU</td>
+          <td>萊納斯稀土有限公司</td>
+          <td class="num">200 張</td>
+          <td class="num">
+            
+              <strong>0.64</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>APP US</td>
+          <td>AppLovin公司</td>
+          <td class="num">3 張</td>
+          <td class="num">
+            
+              <strong>0.48</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>SNOW US</td>
+          <td>Snowflake公司</td>
+          <td class="num">5 張</td>
+          <td class="num">
+            
+              <strong>0.47</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>IBM US</td>
+          <td>國際商業機器公司</td>
+          <td class="num">5 張</td>
+          <td class="num">
+            
+              <strong>0.45</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>SPOT US</td>
+          <td>聲破天科技有限責任公司</td>
+          <td class="num">1.5 張</td>
+          <td class="num">
+            
+              <strong>0.30</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>NEE US</td>
+          <td>新紀元能源公司</td>
+          <td class="num">10 張</td>
+          <td class="num">
+            
+              <strong>0.27</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>TWST US</td>
+          <td>Twist Bioscience Corp</td>
+          <td class="num">6 張</td>
+          <td class="num">
+            
+              <strong>0.24</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>TXN US</td>
+          <td>德州儀器公司</td>
+          <td class="num">2 張</td>
+          <td class="num">
+            
+              <strong>0.19</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>MSFT US</td>
+          <td>微軟公司</td>
+          <td class="num">1 張</td>
+          <td class="num">
+            
+              <strong>0.15</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>SN US</td>
+          <td>SharkNinja公司</td>
+          <td class="num">1 張</td>
+          <td class="num">
+            
+              <strong>0.07</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>AVAV US</td>
+          <td>宇航環境公司</td>
+          <td class="num">1 張</td>
+          <td class="num">
+            
+              <strong>0.04</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+        <tr class="unchanged hidden">
+          <td>LITE US</td>
+          <td>魯門特姆控股公司</td>
+          <td class="num">0.1 張</td>
+          <td class="num">
+            
+              <strong>0.02</strong>
+              
+            
+          </td>
+          <td><span class="status-flat">持平</span></td>
+        </tr>
+        
+      </tbody>
+    </table>
+  </div>
+  <div class="empty-box hidden" data-no-changes>本日無股數異動（已排除占位列）。</div>
+  <script type="application/json" data-change-history-json>[{"as_of_date": "2026-12-22", "changed_count": 9, "decrease": [{"curr_shares": 132000, "curr_weight_pct": 2.11, "prev_shares": 190000, "prev_weight_pct": 3.302, "shares_delta": -58000, "stock_code": "2345", "stock_name": "\u667a\u90a6\u79d1\u6280", "streak_days": 1}, {"curr_shares": 40000, "curr_weight_pct": 1.306, "prev_shares": 57000, "prev_weight_pct": 2.005, "shares_delta": -17000, "stock_code": "2383", "stock_name": "\u53f0\u5149\u96fb\u5b50", "streak_days": 1}, {"curr_shares": 36000, "curr_weight_pct": 1.714, "prev_shares": 51000, "prev_weight_pct": 2.514, "shares_delta": -15000, "stock_code": "3653", "stock_name": "\u5065\u7b56\u7cbe\u5bc6", "streak_days": 1}, {"curr_shares": 29200, "curr_weight_pct": 2.316, "prev_shares": 36200, "prev_weight_pct": 3.215, "shares_delta": -7000, "stock_code": "COHR US", "stock_name": "\u9ad8\u610f\u516c\u53f8", "streak_days": 1}, {"curr_shares": 300, "curr_weight_pct": 0.127, "prev_shares": 2500, "prev_weight_pct": 1.026, "shares_delta": -2200, "stock_code": "LLY US", "stock_name": "\u79ae\u4f86\u516c\u53f8", "streak_days": 1}], "first_buy": [{"curr_shares": 30006, "curr_weight_pct": 0.493, "prev_shares": 0, "prev_weight_pct": null, "shares_delta": 30006, "stock_code": "U US", "stock_name": "Unity\u8edf\u9ad4\u516c\u53f8", "streak_days": 1}, {"curr_shares": 11000, "curr_weight_pct": 0.265, "prev_shares": 0, "prev_weight_pct": null, "shares_delta": 11000, "stock_code": "RBLX US", "stock_name": "Roblox\u516c\u53f8", "streak_days": 1}], "full_exit": [{"curr_shares": 0, "curr_weight_pct": null, "prev_shares": 23000, "prev_weight_pct": 0.753, "shares_delta": -23000, "stock_code": "6223", "stock_name": "\u65fa\u77fd\u79d1\u6280", "streak_days": 1}], "increase": [{"curr_shares": 34000, "curr_weight_pct": 1.909, "prev_shares": 28000, "prev_weight_pct": 1.518, "shares_delta": 6000, "stock_code": "SHOP US", "stock_name": "Shopify\u516c\u53f8", "streak_days": 1}], "prev_as_of_date": "2026-12-21", "rows": [{"change_kind": "first_buy", "changed": true, "curr_shares": 30006, "curr_weight_pct": 0.493, "prev_shares": 0, "prev_weight_pct": null, "shares_delta": 30006, "status": {"css": "status-buy", "kind": "first_buy", "label": "\u65b0\u5efa\u5009 (+30.006\u5f35)", "short": "\u65b0\u5efa\u5009"}, "stock_code": "U US", "stock_name": "Unity\u8edf\u9ad4\u516c\u53f8", "weight_delta": null}, {"change_kind": "first_buy", "changed": true, "curr_shares": 11000, "curr_weight_pct": 0.265, "prev_shares": 0, "prev_weight_pct": null, "shares_delta": 11000, "status": {"css": "status-buy", "kind": "first_buy", "label": "\u65b0\u5efa\u5009 (+11\u5f35)", "short": "\u65b0\u5efa\u5009"}, "stock_code": "RBLX US", "stock_name": "Roblox\u516c\u53f8", "weight_delta": null}, {"change_kind": "increase", "changed": true, "curr_shares": 34000, "curr_weight_pct": 1.909, "prev_shares": 28000, "prev_weight_pct": 1.518, "shares_delta": 6000, "status": {"css": "status-inc", "kind": "increase", "label": "\u52a0\u78bc(\u90231\u5929 / +6\u5f35)", "short": "\u52a0\u78bc(\u90231\u5929)", "streak_text": "\u90231\u8cb7"}, "stock_code": "SHOP US", "stock_name": "Shopify\u516c\u53f8", "weight_delta": 0.391}, {"change_kind": "decrease", "changed": true, "curr_shares": 132000, "curr_weight_pct": 2.11, "prev_shares": 190000, "prev_weight_pct": 3.302, "shares_delta": -58000, "status": {"css": "status-dec", "kind": "decrease", "label": "\u6e1b\u78bc(\u90231\u5929 / -58\u5f35)", "short": "\u6e1b\u78bc(\u90231\u5929)", "streak_text": "\u90231\u8ce3"}, "stock_code": "2345", "stock_name": "\u667a\u90a6\u79d1\u6280", "weight_delta": -1.1920000000000002}, {"change_kind": "decrease", "changed": true, "curr_shares": 40000, "curr_weight_pct": 1.306, "prev_shares": 57000, "prev_weight_pct": 2.005, "shares_delta": -17000, "status": {"css": "status-dec", "kind": "decrease", "label": "\u6e1b\u78bc(\u90231\u5929 / -17\u5f35)", "short": "\u6e1b\u78bc(\u90231\u5929)", "streak_text": "\u90231\u8ce3"}, "stock_code": "2383", "stock_name": "\u53f0\u5149\u96fb\u5b50", "weight_delta": -0.6989999999999998}, {"change_kind": "decrease", "changed": true, "curr_shares": 36000, "curr_weight_pct": 1.714, "prev_shares": 51000, "prev_weight_pct": 2.514, "shares_delta": -15000, "status": {"css": "status-dec", "kind": "decrease", "label": "\u6e1b\u78bc(\u90231\u5929 / -15\u5f35)", "short": "\u6e1b\u78bc(\u90231\u5929)", "streak_text": "\u90231\u8ce3"}, "stock_code": "3653", "stock_name": "\u5065\u7b56\u7cbe\u5bc6", "weight_delta": -0.7999999999999998}, {"change_kind": "decrease", "changed": true, "curr_shares": 29200, "curr_weight_pct": 2.316, "prev_shares": 36200, "prev_weight_pct": 3.215, "shares_delta": -7000, "status": {"css": "status-dec", "kind": "decrease", "label": "\u6e1b\u78bc(\u90231\u5929 / -7\u5f35)", "short": "\u6e1b\u78bc(\u90231\u5929)", "streak_text": "\u90231\u8ce3"}, "stock_code": "COHR US", "stock_name": "\u9ad8\u610f\u516c\u53f8", "weight_delta": -0.899}, {"change_kind": "decrease", "changed": true, "curr_shares": 300, "curr_weight_pct": 0.127, "prev_shares": 2500, "prev_weight_pct": 1.026, "shares_delta": -2200, "status": {"css": "status-dec", "kind": "decrease", "label": "\u6e1b\u78bc(\u90231\u5929 / -2.200\u5f35)", "short": "\u6e1b\u78bc(\u90231\u5929)", "streak_text": "\u90231\u8ce3"}, "stock_code": "LLY US", "stock_name": "\u79ae\u4f86\u516c\u53f8", "weight_delta": -0.899}, {"change_kind": "full_exit", "changed": true, "curr_shares": 0, "curr_weight_pct": null, "prev_shares": 23000, "prev_weight_pct": 0.753, "shares_delta": -23000, "status": {"css": "status-exit", "kind": "full_exit", "label": "\u5168\u90e8\u51fa\u6e05 (-23\u5f35)", "short": "\u5168\u90e8\u51fa\u6e05", "streak_text": "\u5168\u90e8\u51fa\u6e05"}, "stock_code": "6223", "stock_name": "\u65fa\u77fd\u79d1\u6280", "weight_delta": null}, {"change_kind": "flat", "changed": false, "curr_shares": 191000, "curr_weight_pct": 9.162, "prev_shares": 191000, "prev_weight_pct": 9.162, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "SPCX US", "stock_name": "\u592a\u7a7a\u63a2\u7d22\u79d1\u6280\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 131500, "curr_weight_pct": 8.632, "prev_shares": 131500, "prev_weight_pct": 8.632, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "PLTR US", "stock_name": "\u5e15\u862d\u63d0\u723e\u79d1\u6280\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 139000, "curr_weight_pct": 6.113, "prev_shares": 139000, "prev_weight_pct": 6.113, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "ANT US", "stock_name": "Anthropic\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 44592, "curr_weight_pct": 5.528, "prev_shares": 44592, "prev_weight_pct": 5.528, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "NET US", "stock_name": "Cloudflare\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 33600, "curr_weight_pct": 5.284, "prev_shares": 33600, "prev_weight_pct": 5.284, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "PANW US", "stock_name": "Palo Alto Networks Inc", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 55000, "curr_weight_pct": 4.448, "prev_shares": 55000, "prev_weight_pct": 4.448, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "CRWD US", "stock_name": "Crowdstrike\u63a7\u80a1\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 307283, "curr_weight_pct": 3.813, "prev_shares": 307283, "prev_weight_pct": 3.813, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "NTSK US", "stock_name": "Netskope Inc", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 48000, "curr_weight_pct": 3.466, "prev_shares": 48000, "prev_weight_pct": 3.466, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "ANET US", "stock_name": "Arista\u7db2\u8def\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 13500, "curr_weight_pct": 3.153, "prev_shares": 13500, "prev_weight_pct": 3.153, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "META US", "stock_name": "Meta\u5e73\u53f0\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 68500, "curr_weight_pct": 2.53, "prev_shares": 68500, "prev_weight_pct": 2.53, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "FROG US", "stock_name": "JFrog\u6709\u9650\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 42000, "curr_weight_pct": 2.511, "prev_shares": 42000, "prev_weight_pct": 2.511, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "LSCC US", "stock_name": "\u840a\u8fea\u65af\u534a\u5c0e\u9ad4\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 38000, "curr_weight_pct": 2.51, "prev_shares": 38000, "prev_weight_pct": 2.51, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "BE US", "stock_name": "\u5e03\u9b6f\u59c6\u80fd\u6e90\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 49000, "curr_weight_pct": 2.042, "prev_shares": 49000, "prev_weight_pct": 2.042, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "CSCO US", "stock_name": "\u601d\u79d1", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 6200, "curr_weight_pct": 2.042, "prev_shares": 6200, "prev_weight_pct": 2.042, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "REGN US", "stock_name": "Regeneron Pharmaceuticals In", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 16000, "curr_weight_pct": 1.985, "prev_shares": 16000, "prev_weight_pct": 1.985, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "AVGO US", "stock_name": "\u535a\u901a\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 84000, "curr_weight_pct": 1.897, "prev_shares": 84000, "prev_weight_pct": 1.897, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "3017", "stock_name": "\u5947\u92d0\u79d1\u6280", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 40000, "curr_weight_pct": 1.791, "prev_shares": 40000, "prev_weight_pct": 1.791, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "RBRK US", "stock_name": "Rubrik\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 20500, "curr_weight_pct": 1.784, "prev_shares": 20500, "prev_weight_pct": 1.784, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "AMZN US", "stock_name": "\u4e9e\u99ac\u905c\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 28000, "curr_weight_pct": 1.757, "prev_shares": 28000, "prev_weight_pct": 1.757, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "FTNT US", "stock_name": "\u9632\u7279\u7db2\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 20000, "curr_weight_pct": 1.591, "prev_shares": 20000, "prev_weight_pct": 1.591, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "MRNA US", "stock_name": "\u83ab\u5fb7\u7d0d\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 9500, "curr_weight_pct": 1.442, "prev_shares": 9500, "prev_weight_pct": 1.442, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "AMD US", "stock_name": "\u8d85\u5fae\u534a\u5c0e\u9ad4\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 15000, "curr_weight_pct": 1.353, "prev_shares": 15000, "prev_weight_pct": 1.353, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "ZS US", "stock_name": "Zscaler\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 18000, "curr_weight_pct": 1.298, "prev_shares": 18000, "prev_weight_pct": 1.298, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "OKTA US", "stock_name": "Okta\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 26000, "curr_weight_pct": 1.061, "prev_shares": 26000, "prev_weight_pct": 1.061, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "CBRS US", "stock_name": "Cerebras\u7cfb\u7d71\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 47000, "curr_weight_pct": 1.037, "prev_shares": 47000, "prev_weight_pct": 1.037, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "SEI US", "stock_name": "\u7d22\u62c9\u7f85\u65af\u80fd\u6e90\u57fa\u790e\u8a2d\u65bd\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 10000, "curr_weight_pct": 0.925, "prev_shares": 10000, "prev_weight_pct": 0.925, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "GOOGL US", "stock_name": "Alphabet\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 19000, "curr_weight_pct": 0.854, "prev_shares": 19000, "prev_weight_pct": 0.854, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "3661", "stock_name": "\u4e16\u82af-KY", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 3000, "curr_weight_pct": 0.811, "prev_shares": 3000, "prev_weight_pct": 0.811, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "ESLT US", "stock_name": "\u57c3\u723e\u6bd4\u7cfb\u7d71\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 8000, "curr_weight_pct": 0.805, "prev_shares": 8000, "prev_weight_pct": 0.805, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "NTRA US", "stock_name": "\u90a3\u63d0\u62c9\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 63000, "curr_weight_pct": 0.787, "prev_shares": 63000, "prev_weight_pct": 0.787, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "6324 JP", "stock_name": "\u8ae7\u6ce2\u9a45\u52d5\u7cfb\u7d71\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 200000, "curr_weight_pct": 0.639, "prev_shares": 200000, "prev_weight_pct": 0.639, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "LYC AU", "stock_name": "\u840a\u7d0d\u65af\u7a00\u571f\u6709\u9650\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 3000, "curr_weight_pct": 0.476, "prev_shares": 3000, "prev_weight_pct": 0.476, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "APP US", "stock_name": "AppLovin\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 5000, "curr_weight_pct": 0.47, "prev_shares": 5000, "prev_weight_pct": 0.47, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "SNOW US", "stock_name": "Snowflake\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 5000, "curr_weight_pct": 0.448, "prev_shares": 5000, "prev_weight_pct": 0.448, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "IBM US", "stock_name": "\u570b\u969b\u5546\u696d\u6a5f\u5668\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 1500, "curr_weight_pct": 0.296, "prev_shares": 1500, "prev_weight_pct": 0.296, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "SPOT US", "stock_name": "\u8072\u7834\u5929\u79d1\u6280\u6709\u9650\u8cac\u4efb\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 10000, "curr_weight_pct": 0.265, "prev_shares": 10000, "prev_weight_pct": 0.265, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "NEE US", "stock_name": "\u65b0\u7d00\u5143\u80fd\u6e90\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 6000, "curr_weight_pct": 0.241, "prev_shares": 6000, "prev_weight_pct": 0.241, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "TWST US", "stock_name": "Twist Bioscience Corp", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 2000, "curr_weight_pct": 0.186, "prev_shares": 2000, "prev_weight_pct": 0.186, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "TXN US", "stock_name": "\u5fb7\u5dde\u5100\u5668\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 1000, "curr_weight_pct": 0.146, "prev_shares": 1000, "prev_weight_pct": 0.146, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "MSFT US", "stock_name": "\u5fae\u8edf\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 1000, "curr_weight_pct": 0.075, "prev_shares": 1000, "prev_weight_pct": 0.075, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "SN US", "stock_name": "SharkNinja\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 1000, "curr_weight_pct": 0.044, "prev_shares": 1000, "prev_weight_pct": 0.044, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "AVAV US", "stock_name": "\u5b87\u822a\u74b0\u5883\u516c\u53f8", "weight_delta": 0.0}, {"change_kind": "flat", "changed": false, "curr_shares": 100, "curr_weight_pct": 0.02, "prev_shares": 100, "prev_weight_pct": 0.02, "shares_delta": 0, "status": {"css": "status-flat", "kind": "flat", "label": "\u6301\u5e73", "short": "\u6301\u5e73"}, "stock_code": "LITE US", "stock_name": "\u9b6f\u9580\u7279\u59c6\u63a7\u80a1\u516c\u53f8", "weight_delta": 0.0}], "source": "fh_excel", "summary": {"decrease": 5, "first_buy": 2, "full_exit": 1, "increase": 1}}]</script>
   
 </section>
 
@@ -216,18 +939,39 @@
   <h2 class="banner sub">近20天持股趨勢</h2>
   <p class="muted">
     依已歸檔快照繪製持股股數時間序列（最多 20 個交易日）。
-    目前可用 <strong>1</strong> 日
+    目前可用 <strong>2</strong> 日
     。
     圖表單位為<strong>張</strong>（1 張 = 1,000 股）。
   </p>
 
   
-  <div class="empty-box">
-    歷史快照不足（需至少 2 個交易日）才能繪製趨勢圖。
-    
-    請等待後續交易日歸檔，或確認發行人歷史 Excel 是否可下載。
+
+  
+  <div class="empty-box trend-hint">
+    目前僅有 2 日資料：可看股數折線，但「間歇加碼」（買→持平／減→再買）需至少 3 個交易日才能標示。
     
   </div>
+  
+
+  
+
+  <div class="trend-controls">
+    <label class="trend-label" for="trend-stock-select">選擇標的（可多選）</label>
+    <select id="trend-stock-select" class="trend-select" multiple size="8" aria-label="持股趨勢標的"></select>
+    <div class="toolbar trend-quick">
+      <button type="button" class="btn-toggle" data-trend-preset="intermittent">間歇加碼前列</button>
+      <button type="button" class="btn-toggle" data-trend-preset="default">預設標的</button>
+      <button type="button" class="btn-toggle" data-trend-preset="clear">清除</button>
+    </div>
+    <p class="muted trend-selected-hint">已選：<span data-trend-selected-count>0</span> 檔（建議 ≤ 5 檔以便閱讀）</p>
+  </div>
+
+  <div class="trend-chart-wrap">
+    <canvas id="trend-chart" height="120" aria-label="持股股數趨勢圖"></canvas>
+  </div>
+  <p class="muted">提示：在上方下拉選單按住 Ctrl／⌘ 可多選；點「間歇加碼」表列亦可快速切換。</p>
+
+  <script type="application/json" id="trend-data">{"dates": ["2026-12-21", "2026-12-22"], "day_count": 2, "default_codes": ["SHOP US", "2345", "2383", "3653", "COHR US"], "enough_for_chart": true, "enough_for_intermittent": false, "etf_ticker": "00409A", "max_days": 20, "stocks": [{"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 191000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [191000, 191000], "stock_code": "SPCX US", "stock_name": "\u592a\u7a7a\u63a2\u7d22\u79d1\u6280\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 131500, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [131500, 131500], "stock_code": "PLTR US", "stock_name": "\u5e15\u862d\u63d0\u723e\u79d1\u6280\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 139000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [139000, 139000], "stock_code": "ANT US", "stock_name": "Anthropic\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 44592, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [44592, 44592], "stock_code": "NET US", "stock_name": "Cloudflare\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 33600, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [33600, 33600], "stock_code": "PANW US", "stock_name": "Palo Alto Networks Inc"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 55000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [55000, 55000], "stock_code": "CRWD US", "stock_name": "Crowdstrike\u63a7\u80a1\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 307283, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [307283, 307283], "stock_code": "NTSK US", "stock_name": "Netskope Inc"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 48000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [48000, 48000], "stock_code": "ANET US", "stock_name": "Arista\u7db2\u8def\u516c\u53f8"}, {"activity": 116000, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 132000, "net_delta": -58000, "pattern": "\u2193", "sell_days": 1, "shares": [190000, 132000], "stock_code": "2345", "stock_name": "\u667a\u90a6\u79d1\u6280"}, {"activity": 14000, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 29200, "net_delta": -7000, "pattern": "\u2193", "sell_days": 1, "shares": [36200, 29200], "stock_code": "COHR US", "stock_name": "\u9ad8\u610f\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 13500, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [13500, 13500], "stock_code": "META US", "stock_name": "Meta\u5e73\u53f0\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 68500, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [68500, 68500], "stock_code": "FROG US", "stock_name": "JFrog\u6709\u9650\u516c\u53f8"}, {"activity": 30000, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 36000, "net_delta": -15000, "pattern": "\u2193", "sell_days": 1, "shares": [51000, 36000], "stock_code": "3653", "stock_name": "\u5065\u7b56\u7cbe\u5bc6"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 38000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [38000, 38000], "stock_code": "BE US", "stock_name": "\u5e03\u9b6f\u59c6\u80fd\u6e90\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 42000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [42000, 42000], "stock_code": "LSCC US", "stock_name": "\u840a\u8fea\u65af\u534a\u5c0e\u9ad4\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 49000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [49000, 49000], "stock_code": "CSCO US", "stock_name": "\u601d\u79d1"}, {"activity": 34000, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 40000, "net_delta": -17000, "pattern": "\u2193", "sell_days": 1, "shares": [57000, 40000], "stock_code": "2383", "stock_name": "\u53f0\u5149\u96fb\u5b50"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 16000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [16000, 16000], "stock_code": "AVGO US", "stock_name": "\u535a\u901a\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 6200, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [6200, 6200], "stock_code": "REGN US", "stock_name": "Regeneron Pharmaceuticals In"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 84000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [84000, 84000], "stock_code": "3017", "stock_name": "\u5947\u92d0\u79d1\u6280"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 40000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [40000, 40000], "stock_code": "RBRK US", "stock_name": "Rubrik\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 20500, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [20500, 20500], "stock_code": "AMZN US", "stock_name": "\u4e9e\u99ac\u905c\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 28000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [28000, 28000], "stock_code": "FTNT US", "stock_name": "\u9632\u7279\u7db2\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 20000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [20000, 20000], "stock_code": "MRNA US", "stock_name": "\u83ab\u5fb7\u7d0d\u516c\u53f8"}, {"activity": 12000, "buy_days": 1, "intermittent_buy_score": 0, "intermittent_label": "\u52a0\u78bc1\u65e5", "latest_shares": 34000, "net_delta": 6000, "pattern": "\u2191", "sell_days": 0, "shares": [28000, 34000], "stock_code": "SHOP US", "stock_name": "Shopify\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 9500, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [9500, 9500], "stock_code": "AMD US", "stock_name": "\u8d85\u5fae\u534a\u5c0e\u9ad4\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 15000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [15000, 15000], "stock_code": "ZS US", "stock_name": "Zscaler\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 18000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [18000, 18000], "stock_code": "OKTA US", "stock_name": "Okta\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 26000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [26000, 26000], "stock_code": "CBRS US", "stock_name": "Cerebras\u7cfb\u7d71\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 47000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [47000, 47000], "stock_code": "SEI US", "stock_name": "\u7d22\u62c9\u7f85\u65af\u80fd\u6e90\u57fa\u790e\u8a2d\u65bd\u516c\u53f8"}, {"activity": 4400, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 300, "net_delta": -2200, "pattern": "\u2193", "sell_days": 1, "shares": [2500, 300], "stock_code": "LLY US", "stock_name": "\u79ae\u4f86\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 10000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [10000, 10000], "stock_code": "GOOGL US", "stock_name": "Alphabet\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 19000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [19000, 19000], "stock_code": "3661", "stock_name": "\u4e16\u82af-KY"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 8000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [8000, 8000], "stock_code": "NTRA US", "stock_name": "\u90a3\u63d0\u62c9\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 3000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [3000, 3000], "stock_code": "ESLT US", "stock_name": "\u57c3\u723e\u6bd4\u7cfb\u7d71\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 63000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [63000, 63000], "stock_code": "6324 JP", "stock_name": "\u8ae7\u6ce2\u9a45\u52d5\u7cfb\u7d71\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 23000, "net_delta": 0, "pattern": "?", "sell_days": 0, "shares": [23000, null], "stock_code": "6223", "stock_name": "\u65fa\u77fd\u79d1\u6280"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 200000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [200000, 200000], "stock_code": "LYC AU", "stock_name": "\u840a\u7d0d\u65af\u7a00\u571f\u6709\u9650\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 3000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [3000, 3000], "stock_code": "APP US", "stock_name": "AppLovin\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 5000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [5000, 5000], "stock_code": "SNOW US", "stock_name": "Snowflake\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 5000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [5000, 5000], "stock_code": "IBM US", "stock_name": "\u570b\u969b\u5546\u696d\u6a5f\u5668\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 1500, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [1500, 1500], "stock_code": "SPOT US", "stock_name": "\u8072\u7834\u5929\u79d1\u6280\u6709\u9650\u8cac\u4efb\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 6000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [6000, 6000], "stock_code": "TWST US", "stock_name": "Twist Bioscience Corp"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 10000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [10000, 10000], "stock_code": "NEE US", "stock_name": "\u65b0\u7d00\u5143\u80fd\u6e90\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 2000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [2000, 2000], "stock_code": "TXN US", "stock_name": "\u5fb7\u5dde\u5100\u5668\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 1000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [1000, 1000], "stock_code": "MSFT US", "stock_name": "\u5fae\u8edf\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 1000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [1000, 1000], "stock_code": "SN US", "stock_name": "SharkNinja\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 1000, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [1000, 1000], "stock_code": "AVAV US", "stock_name": "\u5b87\u822a\u74b0\u5883\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 100, "net_delta": 0, "pattern": "\u00b7", "sell_days": 0, "shares": [100, 100], "stock_code": "LITE US", "stock_name": "\u9b6f\u9580\u7279\u59c6\u63a7\u80a1\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 30006, "net_delta": 0, "pattern": "?", "sell_days": 0, "shares": [null, 30006], "stock_code": "U US", "stock_name": "Unity\u8edf\u9ad4\u516c\u53f8"}, {"activity": 0, "buy_days": 0, "intermittent_buy_score": 0, "intermittent_label": "", "latest_shares": 11000, "net_delta": 0, "pattern": "?", "sell_days": 0, "shares": [null, 11000], "stock_code": "RBLX US", "stock_name": "Roblox\u516c\u53f8"}], "top_intermittent": [], "total_archived": 2}</script>
   
 </section>
 
@@ -236,8 +980,8 @@
   
   <p class="muted">
     持股檔數 50
-    （占位 1）／
-    原始檔雜湊 01314d9898b5…
+    （占位 0）／
+    原始檔雜湊 eb0b3b2c872d…
   </p>
   
   <p class="muted">發行人頁面：<a href="https://www.fhtrust.com.tw/ETF/etf_detail/ETF26" rel="noopener">https://www.fhtrust.com.tw/ETF/etf_detail/ETF26</a></p>
@@ -248,7 +992,7 @@
 
       <footer class="site-footer">
         <p>資料來源為各投信公開揭露之持股 Excel；本站僅做歸檔與股數異動比對，不構成投資建議。</p>
-        <p>時區：Asia/Taipei。最後產生時間：2026-12-23T11:05:09+08:00。</p>
+        <p>時區：Asia/Taipei。最後產生時間：2026-12-23T18:43:49+08:00。</p>
         
 <p>占位列政策：股數 ≤ 1000 且權重 &lt; 0.01% 自異動分類排除（快照仍保留並標記）。</p>
 

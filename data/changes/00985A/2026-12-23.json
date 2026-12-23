@@ -1,0 +1,84 @@
+{
+  "etf_ticker": "00985A",
+  "as_of_date": "2026-12-23",
+  "prev_as_of_date": "2026-12-22",
+  "compared_at": "2026-12-23T18:41:34+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 4,
+    "decrease": 2,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "1402",
+      "stock_name": "遠東新",
+      "prev_shares": 18177000,
+      "curr_shares": 20602000,
+      "shares_delta": 2425000,
+      "prev_weight_pct": 1.95,
+      "curr_weight_pct": 2.34,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "3189",
+      "stock_name": "景碩科技",
+      "prev_shares": 1165000,
+      "curr_shares": 1563000,
+      "shares_delta": 398000,
+      "prev_weight_pct": 1.86,
+      "curr_weight_pct": 2.37,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2345",
+      "stock_name": "智邦科技",
+      "prev_shares": 253000,
+      "curr_shares": 367000,
+      "shares_delta": 114000,
+      "prev_weight_pct": 1.71,
+      "curr_weight_pct": 2.35,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3661",
+      "stock_name": "世芯-KY",
+      "prev_shares": 44000,
+      "curr_shares": 67000,
+      "shares_delta": 23000,
+      "prev_weight_pct": 0.83,
+      "curr_weight_pct": 1.2,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "3036",
+      "stock_name": "文曄",
+      "prev_shares": 4658000,
+      "curr_shares": 3701000,
+      "shares_delta": -957000,
+      "prev_weight_pct": 3.62,
+      "curr_weight_pct": 3.14,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "6446",
+      "stock_name": "藥華醫藥",
+      "prev_shares": 228000,
+      "curr_shares": 84000,
+      "shares_delta": -144000,
+      "prev_weight_pct": 1.23,
+      "curr_weight_pct": 0.52,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}
