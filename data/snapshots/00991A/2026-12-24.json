@@ -1,20 +1,21 @@
 {
   "etf_ticker": "00991A",
   "as_of_date": "2026-12-24",
-  "source": "zdsetf",
-  "fetched_at": "2026-12-24T21:30:13+08:00",
-  "raw_file": "00991A_2026-12-24_zdsetf.json",
-  "raw_file_hash": "61e40a9000dc93f2666b835b3d8502c032ed85775d84edb9a744208c55a9545c",
-  "holdings_count": 51,
+  "source": "fh_excel",
+  "fetched_at": "2026-12-25T00:18:46+08:00",
+  "raw_file": "00991A_2026-12-25_fh.xlsx",
+  "raw_file_hash": "cf617534b0fddf060935058d20ef273b737cf429b8c390f75821028587402055",
+  "holdings_count": 50,
   "placeholder_count": 15,
   "meta": {
-    "source_url": "https://www.fhtrust.com.tw/api/assetsExcel/ETF23/20261224",
-    "fetched_at_upstream": "2026-12-24T12:26:35"
+    "nav_total_raw": "49,068,877,666",
+    "units_raw": "4,563,916,000",
+    "nav_pu_raw": "10.75"
   },
   "holdings": [
     {
       "stock_code": "2330",
-      "stock_name": "台積電",
+      "stock_name": "台灣積體",
       "shares": 4000000,
       "weight_pct": 17.282,
       "is_placeholder": false,
@@ -22,7 +23,7 @@
     },
     {
       "stock_code": "2383",
-      "stock_name": "台光電",
+      "stock_name": "台光電子",
       "shares": 1450000,
       "weight_pct": 9.604,
       "is_placeholder": false,
@@ -46,7 +47,7 @@
     },
     {
       "stock_code": "3037",
-      "stock_name": "欣興",
+      "stock_name": "欣興電子",
       "shares": 5800000,
       "weight_pct": 6.631,
       "is_placeholder": false,
@@ -62,7 +63,7 @@
     },
     {
       "stock_code": "1303",
-      "stock_name": "南亞",
+      "stock_name": "南亞塑膠",
       "shares": 15000000,
       "weight_pct": 5.609,
       "is_placeholder": false,
@@ -70,7 +71,7 @@
     },
     {
       "stock_code": "3711",
-      "stock_name": "日月光投資控股",
+      "stock_name": "日月光投",
       "shares": 4800000,
       "weight_pct": 4.969,
       "is_placeholder": false,
@@ -78,7 +79,7 @@
     },
     {
       "stock_code": "3653",
-      "stock_name": "健策",
+      "stock_name": "健策精密",
       "shares": 480000,
       "weight_pct": 4.818,
       "is_placeholder": false,
@@ -126,7 +127,7 @@
     },
     {
       "stock_code": "8046",
-      "stock_name": "南電",
+      "stock_name": "南亞電路",
       "shares": 3000000,
       "weight_pct": 2.809,
       "is_placeholder": false,
@@ -134,7 +135,7 @@
     },
     {
       "stock_code": "2313",
-      "stock_name": "華通",
+      "stock_name": "華通電腦",
       "shares": 6000000,
       "weight_pct": 2.183,
       "is_placeholder": false,
@@ -142,7 +143,7 @@
     },
     {
       "stock_code": "2395",
-      "stock_name": "研華",
+      "stock_name": "研華股份",
       "shares": 650000,
       "weight_pct": 1.069,
       "is_placeholder": false,
@@ -166,7 +167,7 @@
     },
     {
       "stock_code": "2618",
-      "stock_name": "長榮航",
+      "stock_name": "長榮航空",
       "shares": 3000000,
       "weight_pct": 0.279,
       "is_placeholder": false,
@@ -174,7 +175,7 @@
     },
     {
       "stock_code": "2404",
-      "stock_name": "漢唐",
+      "stock_name": "漢唐集成",
       "shares": 150000,
       "weight_pct": 0.277,
       "is_placeholder": false,
@@ -198,7 +199,7 @@
     },
     {
       "stock_code": "1476",
-      "stock_name": "儒鴻",
+      "stock_name": "儒鴻企業",
       "shares": 270000,
       "weight_pct": 0.213,
       "is_placeholder": false,
@@ -206,7 +207,7 @@
     },
     {
       "stock_code": "2542",
-      "stock_name": "興富發",
+      "stock_name": "興富發建",
       "shares": 2500000,
       "weight_pct": 0.195,
       "is_placeholder": false,
@@ -214,7 +215,7 @@
     },
     {
       "stock_code": "6669",
-      "stock_name": "緯穎科技服務",
+      "stock_name": "緯穎科技",
       "shares": 1000,
       "weight_pct": 0.003,
       "is_placeholder": true,
@@ -238,7 +239,7 @@
     },
     {
       "stock_code": "2881",
-      "stock_name": "富邦金融控股",
+      "stock_name": "富邦金融",
       "shares": 9000,
       "weight_pct": 0.002,
       "is_placeholder": false,
@@ -246,7 +247,7 @@
     },
     {
       "stock_code": "2317",
-      "stock_name": "鴻海精密工業",
+      "stock_name": "鴻海精密",
       "shares": 5000,
       "weight_pct": 0.002,
       "is_placeholder": false,
@@ -254,7 +255,7 @@
     },
     {
       "stock_code": "2308",
-      "stock_name": "台達電",
+      "stock_name": "台達電子",
       "shares": 1000,
       "weight_pct": 0.002,
       "is_placeholder": true,
@@ -278,7 +279,7 @@
     },
     {
       "stock_code": "2882",
-      "stock_name": "國泰金",
+      "stock_name": "國泰金融",
       "shares": 9000,
       "weight_pct": 0.002,
       "is_placeholder": false,
@@ -286,7 +287,7 @@
     },
     {
       "stock_code": "2885",
-      "stock_name": "元大金",
+      "stock_name": "元大金融",
       "shares": 9360,
       "weight_pct": 0.001,
       "is_placeholder": false,
@@ -294,7 +295,7 @@
     },
     {
       "stock_code": "2855",
-      "stock_name": "統一證券",
+      "stock_name": "統一綜合",
       "shares": 9000,
       "weight_pct": 0.001,
       "is_placeholder": false,
@@ -302,7 +303,7 @@
     },
     {
       "stock_code": "2880",
-      "stock_name": "華南金控",
+      "stock_name": "華南金融",
       "shares": 8090,
       "weight_pct": 0.001,
       "is_placeholder": false,
@@ -310,7 +311,7 @@
     },
     {
       "stock_code": "2887",
-      "stock_name": "台新新光金",
+      "stock_name": "台新新光",
       "shares": 8000,
       "weight_pct": 0.001,
       "is_placeholder": false,
@@ -326,7 +327,7 @@
     },
     {
       "stock_code": "2912",
-      "stock_name": "統一超",
+      "stock_name": "統一超商",
       "shares": 1000,
       "weight_pct": 0.0,
       "is_placeholder": true,
@@ -334,7 +335,7 @@
     },
     {
       "stock_code": "2474",
-      "stock_name": "可成",
+      "stock_name": "可成科技",
       "shares": 1000,
       "weight_pct": 0.0,
       "is_placeholder": true,
@@ -350,7 +351,7 @@
     },
     {
       "stock_code": "2615",
-      "stock_name": "萬海",
+      "stock_name": "萬海航運",
       "shares": 1000,
       "weight_pct": 0.0,
       "is_placeholder": true,
@@ -358,7 +359,7 @@
     },
     {
       "stock_code": "3005",
-      "stock_name": "神基科技",
+      "stock_name": "神基控股",
       "shares": 1000,
       "weight_pct": 0.0,
       "is_placeholder": true,
@@ -382,7 +383,7 @@
     },
     {
       "stock_code": "2609",
-      "stock_name": "陽明",
+      "stock_name": "陽明海運",
       "shares": 1000,
       "weight_pct": 0.0,
       "is_placeholder": true,
@@ -398,7 +399,7 @@
     },
     {
       "stock_code": "2610",
-      "stock_name": "華航",
+      "stock_name": "中華航空",
       "shares": 1000,
       "weight_pct": 0.0,
       "is_placeholder": true,
@@ -411,14 +412,6 @@
       "weight_pct": 0.0,
       "is_placeholder": true,
       "market_value": 10154.0
-    },
-    {
-      "stock_code": "WTX202701",
-      "stock_name": "116/01台股期貨",
-      "shares": 150,
-      "weight_pct": 2.34,
-      "is_placeholder": false,
-      "market_value": 1148610000.0
     }
   ]
 }

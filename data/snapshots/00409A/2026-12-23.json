@@ -1,15 +1,16 @@
 {
   "etf_ticker": "00409A",
   "as_of_date": "2026-12-23",
-  "source": "zdsetf",
-  "fetched_at": "2026-12-24T21:31:10+08:00",
-  "raw_file": "00409A_2026-12-24_zdsetf.json",
-  "raw_file_hash": "eaa59f998c52b3f006e109f85801b447520be2051ac0378d8ae77291cfd2cf8e",
+  "source": "fh_excel",
+  "fetched_at": "2026-12-25T00:19:01+08:00",
+  "raw_file": "00409A_2026-12-25_fh.xlsx",
+  "raw_file_hash": "8052860ae4b176f1ca4e9d10b4021e195223627138e1cdc6e3f15e636c3c9ac9",
   "holdings_count": 50,
   "placeholder_count": 0,
   "meta": {
-    "source_url": "https://www.fhtrust.com.tw/api/assetsExcel/ETF26/20261223",
-    "fetched_at_upstream": "2026-12-24T12:51:56"
+    "nav_total_raw": "10,485,042,441",
+    "units_raw": "1,434,948,000",
+    "nav_pu_raw": "7.31"
   },
   "holdings": [
     {
@@ -62,7 +63,7 @@
     },
     {
       "stock_code": "NTSK US",
-      "stock_name": "NETSKOPE INC-CL A",
+      "stock_name": "Netskope Inc",
       "shares": 307283,
       "weight_pct": 3.787,
       "is_placeholder": false,
@@ -166,7 +167,7 @@
     },
     {
       "stock_code": "GOOGL US",
-      "stock_name": "ALPHABET INC-CL A(Alphabet公司)",
+      "stock_name": "Alphabet公司",
       "shares": 20000,
       "weight_pct": 1.828,
       "is_placeholder": false,
@@ -190,7 +191,7 @@
     },
     {
       "stock_code": "AMD US",
-      "stock_name": "ADVANCED MICRO DEVICES.amd us(超微半導體公司)",
+      "stock_name": "超微半導體公司",
       "shares": 9500,
       "weight_pct": 1.463,
       "is_placeholder": false,
@@ -198,7 +199,7 @@
     },
     {
       "stock_code": "COHR US",
-      "stock_name": "連貫公司",
+      "stock_name": "高意公司",
       "shares": 17200,
       "weight_pct": 1.422,
       "is_placeholder": false,
@@ -222,7 +223,7 @@
     },
     {
       "stock_code": "2383",
-      "stock_name": "台光電",
+      "stock_name": "台光電子",
       "shares": 40000,
       "weight_pct": 1.179,
       "is_placeholder": false,
@@ -262,7 +263,7 @@
     },
     {
       "stock_code": "3653",
-      "stock_name": "健策",
+      "stock_name": "健策精密",
       "shares": 20000,
       "weight_pct": 0.855,
       "is_placeholder": false,
@@ -374,7 +375,7 @@
     },
     {
       "stock_code": "MSFT US",
-      "stock_name": "微軟",
+      "stock_name": "微軟公司",
       "shares": 1000,
       "weight_pct": 0.145,
       "is_placeholder": false,
