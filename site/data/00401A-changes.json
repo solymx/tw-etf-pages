@@ -18,13 +18,107 @@
       "prev_as_of_date": "2026-12-23",
       "source": "zdsetf",
       "summary": {
-        "first_buy": 0,
-        "increase": 0,
-        "decrease": 0,
+        "first_buy": 1,
+        "increase": 1,
+        "decrease": 3,
         "full_exit": 0
       },
-      "changed_count": 0,
+      "changed_count": 5,
       "rows": [
+        {
+          "stock_code": "1560",
+          "stock_name": "中砂",
+          "curr_shares": 34000,
+          "prev_shares": 0,
+          "shares_delta": 34000,
+          "curr_weight_pct": 0.0,
+          "prev_weight_pct": null,
+          "weight_delta": null,
+          "changed": true,
+          "change_kind": "first_buy",
+          "status": {
+            "kind": "first_buy",
+            "css": "status-buy",
+            "label": "新建倉 (+34張)",
+            "short": "新建倉"
+          }
+        },
+        {
+          "stock_code": "2548",
+          "stock_name": "華固建設",
+          "curr_shares": 288000,
+          "prev_shares": 187000,
+          "shares_delta": 101000,
+          "curr_weight_pct": 0.0,
+          "prev_weight_pct": 0.0,
+          "weight_delta": 0.0,
+          "changed": true,
+          "change_kind": "increase",
+          "status": {
+            "kind": "increase",
+            "css": "status-inc",
+            "label": "加碼(連1天 / +101張)",
+            "short": "加碼(連1天)",
+            "streak_text": "連1買"
+          }
+        },
+        {
+          "stock_code": "2886",
+          "stock_name": "兆豐金",
+          "curr_shares": 2062000,
+          "prev_shares": 2334000,
+          "shares_delta": -272000,
+          "curr_weight_pct": 0.0,
+          "prev_weight_pct": 0.0,
+          "weight_delta": 0.0,
+          "changed": true,
+          "change_kind": "decrease",
+          "status": {
+            "kind": "decrease",
+            "css": "status-dec",
+            "label": "減碼(連1天 / -272張)",
+            "short": "減碼(連1天)",
+            "streak_text": "連1賣"
+          }
+        },
+        {
+          "stock_code": "4958",
+          "stock_name": "臻鼎-KY",
+          "curr_shares": 60000,
+          "prev_shares": 105000,
+          "shares_delta": -45000,
+          "curr_weight_pct": 0.0,
+          "prev_weight_pct": 0.0,
+          "weight_delta": 0.0,
+          "changed": true,
+          "change_kind": "decrease",
+          "status": {
+            "kind": "decrease",
+            "css": "status-dec",
+            "label": "減碼(連1天 / -45張)",
+            "short": "減碼(連1天)",
+            "streak_text": "連1賣"
+          }
+        },
+        {
+          "stock_code": "1477",
+          "stock_name": "聚陽實業",
+          "curr_shares": 410600,
+          "prev_shares": 450600,
+          "shares_delta": -40000,
+          "curr_weight_pct": 0.0,
+          "prev_weight_pct": 0.0,
+          "weight_delta": 0.0,
+          "changed": true,
+          "change_kind": "decrease",
+          "status": {
+            "kind": "decrease",
+            "css": "status-dec",
+            "label": "減碼(連1天 / -40張)",
+            "short": "減碼(連1天)",
+            "streak_text": "連1賣"
+          }
+        },
         {
           "stock_code": "2345",
           "stock_name": "智邦科技",
@@ -422,24 +516,6 @@
           }
         },
         {
-          "stock_code": "2548",
-          "stock_name": "華固建設",
-          "curr_shares": 187000,
-          "prev_shares": 187000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.0,
-          "prev_weight_pct": 0.0,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
           "stock_code": "7828",
           "stock_name": "創新服務",
           "curr_shares": 39070,
@@ -530,46 +606,10 @@
           }
         },
         {
-          "stock_code": "1477",
-          "stock_name": "聚陽實業",
-          "curr_shares": 450600,
-          "prev_shares": 450600,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.0,
-          "prev_weight_pct": 0.0,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
           "stock_code": "2454",
           "stock_name": "聯發科技",
           "curr_shares": 61700,
           "prev_shares": 61700,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.0,
-          "prev_weight_pct": 0.0,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2886",
-          "stock_name": "兆豐金",
-          "curr_shares": 2334000,
-          "prev_shares": 2334000,
           "shares_delta": 0,
           "curr_weight_pct": 0.0,
           "prev_weight_pct": 0.0,
@@ -978,29 +1018,64 @@
             "label": "持平",
             "short": "持平"
           }
+        }
+      ],
+      "first_buy": [
+        {
+          "stock_code": "1560",
+          "stock_name": "中砂",
+          "prev_shares": 0,
+          "curr_shares": 34000,
+          "shares_delta": 34000,
+          "prev_weight_pct": null,
+          "curr_weight_pct": 0.0,
+          "streak_days": 1
+        }
+      ],
+      "increase": [
+        {
+          "stock_code": "2548",
+          "stock_name": "華固建設",
+          "prev_shares": 187000,
+          "curr_shares": 288000,
+          "shares_delta": 101000,
+          "prev_weight_pct": 0.0,
+          "curr_weight_pct": 0.0,
+          "streak_days": 1
+        }
+      ],
+      "decrease": [
+        {
+          "stock_code": "2886",
+          "stock_name": "兆豐金",
+          "prev_shares": 2334000,
+          "curr_shares": 2062000,
+          "shares_delta": -272000,
+          "prev_weight_pct": 0.0,
+          "curr_weight_pct": 0.0,
+          "streak_days": 1
         },
         {
           "stock_code": "4958",
           "stock_name": "臻鼎-KY",
-          "curr_shares": 105000,
           "prev_shares": 105000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.0,
+          "curr_shares": 60000,
+          "shares_delta": -45000,
           "prev_weight_pct": 0.0,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
+          "curr_weight_pct": 0.0,
+          "streak_days": 1
+        },
+        {
+          "stock_code": "1477",
+          "stock_name": "聚陽實業",
+          "prev_shares": 450600,
+          "curr_shares": 410600,
+          "shares_delta": -40000,
+          "prev_weight_pct": 0.0,
+          "curr_weight_pct": 0.0,
+          "streak_days": 1
         }
       ],
-      "first_buy": [],
-      "increase": [],
-      "decrease": [],
       "full_exit": []
     },
     {

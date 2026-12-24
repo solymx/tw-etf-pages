@@ -2,7 +2,7 @@
   "etf_ticker": "00401A",
   "as_of_date": "2026-12-25",
   "prev_as_of_date": "2026-12-23",
-  "compared_at": "2026-12-24T18:48:39+08:00",
+  "compared_at": "2026-12-24T21:30:47+08:00",
   "source": "zdsetf",
   "placeholder_policy": {
     "max_shares": 1000,
@@ -10,13 +10,66 @@
     "exclude_from_changes": true
   },
   "summary": {
-    "first_buy": 0,
-    "increase": 0,
-    "decrease": 0,
+    "first_buy": 1,
+    "increase": 1,
+    "decrease": 3,
     "full_exit": 0
   },
-  "first_buy": [],
-  "increase": [],
-  "decrease": [],
+  "first_buy": [
+    {
+      "stock_code": "1560",
+      "stock_name": "中砂",
+      "prev_shares": 0,
+      "curr_shares": 34000,
+      "shares_delta": 34000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.0,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "2548",
+      "stock_name": "華固建設",
+      "prev_shares": 187000,
+      "curr_shares": 288000,
+      "shares_delta": 101000,
+      "prev_weight_pct": 0.0,
+      "curr_weight_pct": 0.0,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "2886",
+      "stock_name": "兆豐金",
+      "prev_shares": 2334000,
+      "curr_shares": 2062000,
+      "shares_delta": -272000,
+      "prev_weight_pct": 0.0,
+      "curr_weight_pct": 0.0,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "4958",
+      "stock_name": "臻鼎-KY",
+      "prev_shares": 105000,
+      "curr_shares": 60000,
+      "shares_delta": -45000,
+      "prev_weight_pct": 0.0,
+      "curr_weight_pct": 0.0,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "1477",
+      "stock_name": "聚陽實業",
+      "prev_shares": 450600,
+      "curr_shares": 410600,
+      "shares_delta": -40000,
+      "prev_weight_pct": 0.0,
+      "curr_weight_pct": 0.0,
+      "streak_days": 1
+    }
+  ],
   "full_exit": []
 }

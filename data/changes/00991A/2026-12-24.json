@@ -2,24 +2,35 @@
   "etf_ticker": "00991A",
   "as_of_date": "2026-12-24",
   "prev_as_of_date": "2026-12-23",
-  "compared_at": "2026-12-24T18:48:25+08:00",
-  "source": "fh_excel",
+  "compared_at": "2026-12-24T21:30:13+08:00",
+  "source": "zdsetf",
   "placeholder_policy": {
     "max_shares": 1000,
     "max_weight_pct": 0.01,
     "exclude_from_changes": true
   },
   "summary": {
-    "first_buy": 0,
+    "first_buy": 1,
     "increase": 2,
     "decrease": 0,
     "full_exit": 0
   },
-  "first_buy": [],
+  "first_buy": [
+    {
+      "stock_code": "WTX202701",
+      "stock_name": "116/01台股期貨",
+      "prev_shares": 0,
+      "curr_shares": 150,
+      "shares_delta": 150,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 2.34,
+      "streak_days": 1
+    }
+  ],
   "increase": [
     {
       "stock_code": "2313",
-      "stock_name": "華通電腦",
+      "stock_name": "華通",
       "prev_shares": 5500000,
       "curr_shares": 6000000,
       "shares_delta": 500000,
