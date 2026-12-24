@@ -1,6 +1,7 @@
 {
   "etf_ticker": "00982A",
   "dates": [
+    "2026-12-24",
     "2026-12-23",
     "2026-12-22",
     "2026-12-21",
@@ -9,10 +10,981 @@
     "2026-12-16",
     "2026-12-15",
     "2026-12-14",
-    "2026-12-11",
-    "2026-12-10"
+    "2026-12-11"
   ],
   "history": [
+    {
+      "as_of_date": "2026-12-24",
+      "prev_as_of_date": "2026-12-23",
+      "source": "zdsetf",
+      "summary": {
+        "first_buy": 0,
+        "increase": 1,
+        "decrease": 1,
+        "full_exit": 1
+      },
+      "changed_count": 3,
+      "rows": [
+        {
+          "stock_code": "2316",
+          "stock_name": "楠梓電",
+          "curr_shares": 8649000,
+          "prev_shares": 8170000,
+          "shares_delta": 479000,
+          "curr_weight_pct": 3.5817,
+          "prev_weight_pct": 3.1596,
+          "weight_delta": 0.4220999999999999,
+          "changed": true,
+          "change_kind": "increase",
+          "status": {
+            "kind": "increase",
+            "css": "status-inc",
+            "label": "加碼(連4天 / +479張)",
+            "short": "加碼(連4天)",
+            "streak_text": "連4買"
+          }
+        },
+        {
+          "stock_code": "6510",
+          "stock_name": "精測",
+          "curr_shares": 77000,
+          "prev_shares": 127000,
+          "shares_delta": -50000,
+          "curr_weight_pct": 0.3402,
+          "prev_weight_pct": 0.589,
+          "weight_delta": -0.24879999999999997,
+          "changed": true,
+          "change_kind": "decrease",
+          "status": {
+            "kind": "decrease",
+            "css": "status-dec",
+            "label": "減碼(連2天 / -50張)",
+            "short": "減碼(連2天)",
+            "streak_text": "連2賣"
+          }
+        },
+        {
+          "stock_code": "3529",
+          "stock_name": "力旺電子",
+          "curr_shares": 0,
+          "prev_shares": 1000,
+          "shares_delta": -1000,
+          "curr_weight_pct": null,
+          "prev_weight_pct": 0.0102,
+          "weight_delta": null,
+          "changed": true,
+          "change_kind": "full_exit",
+          "status": {
+            "kind": "full_exit",
+            "css": "status-exit",
+            "label": "全部出清 (-1張)",
+            "short": "全部出清",
+            "streak_text": "全部出清"
+          }
+        },
+        {
+          "stock_code": "3105",
+          "stock_name": "穩懋",
+          "curr_shares": 7059000,
+          "prev_shares": 7059000,
+          "shares_delta": 0,
+          "curr_weight_pct": 9.9987,
+          "prev_weight_pct": 9.9987,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "2330",
+          "stock_name": "台積電",
+          "curr_shares": 1609000,
+          "prev_shares": 1609000,
+          "shares_delta": 0,
+          "curr_weight_pct": 8.9975,
+          "prev_weight_pct": 8.9975,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "2454",
+          "stock_name": "聯發科技",
+          "curr_shares": 957000,
+          "prev_shares": 957000,
+          "shares_delta": 0,
+          "curr_weight_pct": 8.8729,
+          "prev_weight_pct": 8.8729,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "6139",
+          "stock_name": "亞翔",
+          "curr_shares": 4018000,
+          "prev_shares": 4018000,
+          "shares_delta": 0,
+          "curr_weight_pct": 6.2742,
+          "prev_weight_pct": 6.2742,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "3491",
+          "stock_name": "昇達科",
+          "curr_shares": 1330000,
+          "prev_shares": 1330000,
+          "shares_delta": 0,
+          "curr_weight_pct": 5.4376,
+          "prev_weight_pct": 5.4376,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "2383",
+          "stock_name": "台光電",
+          "curr_shares": 369000,
+          "prev_shares": 369000,
+          "shares_delta": 0,
+          "curr_weight_pct": 3.1632,
+          "prev_weight_pct": 3.1632,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "5536",
+          "stock_name": "聖暉*",
+          "curr_shares": 1574000,
+          "prev_shares": 1574000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.9436,
+          "prev_weight_pct": 2.9436,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "3017",
+          "stock_name": "奇鋐科技",
+          "curr_shares": 470000,
+          "prev_shares": 470000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.8823,
+          "prev_weight_pct": 2.8823,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "3008",
+          "stock_name": "大立光",
+          "curr_shares": 270000,
+          "prev_shares": 270000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.7561,
+          "prev_weight_pct": 2.7561,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "3711",
+          "stock_name": "日月光投資控股",
+          "curr_shares": 1888000,
+          "prev_shares": 1888000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.5298,
+          "prev_weight_pct": 2.5298,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "6223",
+          "stock_name": "旺矽科技",
+          "curr_shares": 301000,
+          "prev_shares": 301000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.3461,
+          "prev_weight_pct": 2.3461,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "2059",
+          "stock_name": "川湖科技",
+          "curr_shares": 151000,
+          "prev_shares": 151000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.2005,
+          "prev_weight_pct": 2.2005,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "3044",
+          "stock_name": "健鼎科技",
+          "curr_shares": 1673000,
+          "prev_shares": 1673000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.127,
+          "prev_weight_pct": 2.127,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "6239",
+          "stock_name": "力成科技",
+          "curr_shares": 4120000,
+          "prev_shares": 4120000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.0539,
+          "prev_weight_pct": 2.0539,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "6672",
+          "stock_name": "騰輝電子-KY",
+          "curr_shares": 2484000,
+          "prev_shares": 2484000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.0475,
+          "prev_weight_pct": 2.0475,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "3231",
+          "stock_name": "緯創資通",
+          "curr_shares": 5096000,
+          "prev_shares": 5096000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.9759,
+          "prev_weight_pct": 1.9759,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "2395",
+          "stock_name": "研華",
+          "curr_shares": 919000,
+          "prev_shares": 919000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.9562,
+          "prev_weight_pct": 1.9562,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "6285",
+          "stock_name": "啟碁科技",
+          "curr_shares": 2589000,
+          "prev_shares": 2589000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.9018,
+          "prev_weight_pct": 1.9018,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "2368",
+          "stock_name": "金像電",
+          "curr_shares": 972000,
+          "prev_shares": 972000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.569,
+          "prev_weight_pct": 1.569,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "6213",
+          "stock_name": "聯茂",
+          "curr_shares": 1453000,
+          "prev_shares": 1453000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.5617,
+          "prev_weight_pct": 1.5617,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "6691",
+          "stock_name": "洋基工程股份有限公司",
+          "curr_shares": 1001000,
+          "prev_shares": 1001000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.5182,
+          "prev_weight_pct": 1.5182,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "3702",
+          "stock_name": "大聯大",
+          "curr_shares": 6034000,
+          "prev_shares": 6034000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.5072,
+          "prev_weight_pct": 1.5072,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "7788",
+          "stock_name": "松川精密",
+          "curr_shares": 2810000,
+          "prev_shares": 2810000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.3415,
+          "prev_weight_pct": 1.3415,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "8016",
+          "stock_name": "矽創",
+          "curr_shares": 1972000,
+          "prev_shares": 1972000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.3342,
+          "prev_weight_pct": 1.3342,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "7828",
+          "stock_name": "創新服務",
+          "curr_shares": 418000,
+          "prev_shares": 418000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.2955,
+          "prev_weight_pct": 1.2955,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "2467",
+          "stock_name": "志聖",
+          "curr_shares": 1987000,
+          "prev_shares": 1987000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.284,
+          "prev_weight_pct": 1.284,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "6274",
+          "stock_name": "台燿",
+          "curr_shares": 911000,
+          "prev_shares": 911000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.2495,
+          "prev_weight_pct": 1.2495,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "8996",
+          "stock_name": "高力熱處理工業",
+          "curr_shares": 382000,
+          "prev_shares": 382000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.2242,
+          "prev_weight_pct": 1.2242,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "2455",
+          "stock_name": "全新",
+          "curr_shares": 1734000,
+          "prev_shares": 1734000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.2234,
+          "prev_weight_pct": 1.2234,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "2376",
+          "stock_name": "技嘉",
+          "curr_shares": 1914000,
+          "prev_shares": 1914000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.2167,
+          "prev_weight_pct": 1.2167,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "2451",
+          "stock_name": "創見",
+          "curr_shares": 1385000,
+          "prev_shares": 1385000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.0868,
+          "prev_weight_pct": 1.0868,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "6472",
+          "stock_name": "保瑞",
+          "curr_shares": 1046000,
+          "prev_shares": 1046000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.0498,
+          "prev_weight_pct": 1.0498,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "2441",
+          "stock_name": "超豐",
+          "curr_shares": 3391000,
+          "prev_shares": 3391000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.7978,
+          "prev_weight_pct": 0.7978,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "2377",
+          "stock_name": "微星",
+          "curr_shares": 2284000,
+          "prev_shares": 2284000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.7711,
+          "prev_weight_pct": 0.7711,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "3028",
+          "stock_name": "增你強",
+          "curr_shares": 4982000,
+          "prev_shares": 4982000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.6925,
+          "prev_weight_pct": 0.6925,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "4749",
+          "stock_name": "新應材",
+          "curr_shares": 343000,
+          "prev_shares": 343000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.5754,
+          "prev_weight_pct": 0.5754,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "1785",
+          "stock_name": "光洋科",
+          "curr_shares": 2429000,
+          "prev_shares": 2429000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.5074,
+          "prev_weight_pct": 0.5074,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "4958",
+          "stock_name": "臻鼎-KY",
+          "curr_shares": 534000,
+          "prev_shares": 534000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.3697,
+          "prev_weight_pct": 0.3697,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "3661",
+          "stock_name": "世芯-KY",
+          "curr_shares": 33000,
+          "prev_shares": 33000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.359,
+          "prev_weight_pct": 0.359,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "2478",
+          "stock_name": "大毅",
+          "curr_shares": 1588000,
+          "prev_shares": 1588000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.3216,
+          "prev_weight_pct": 0.3216,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "2327",
+          "stock_name": "國巨*",
+          "curr_shares": 366000,
+          "prev_shares": 366000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.3118,
+          "prev_weight_pct": 0.3118,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "2351",
+          "stock_name": "順德",
+          "curr_shares": 1112000,
+          "prev_shares": 1112000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.3094,
+          "prev_weight_pct": 0.3094,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "6446",
+          "stock_name": "藥華醫藥",
+          "curr_shares": 42000,
+          "prev_shares": 42000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.1595,
+          "prev_weight_pct": 0.1595,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "7722",
+          "stock_name": "LINEPAY",
+          "curr_shares": 106000,
+          "prev_shares": 106000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.0564,
+          "prev_weight_pct": 0.0564,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "2885",
+          "stock_name": "元大金",
+          "curr_shares": 200556,
+          "prev_shares": 200556,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.0307,
+          "prev_weight_pct": 0.0307,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "6177",
+          "stock_name": "達麗",
+          "curr_shares": 191350,
+          "prev_shares": 191350,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.0207,
+          "prev_weight_pct": 0.0207,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "3443",
+          "stock_name": "創意",
+          "curr_shares": 1000,
+          "prev_shares": 1000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.017,
+          "prev_weight_pct": 0.017,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "4441",
+          "stock_name": "振大環球",
+          "curr_shares": 2000,
+          "prev_shares": 2000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.0009,
+          "prev_weight_pct": 0.0009,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        }
+      ],
+      "first_buy": [],
+      "increase": [
+        {
+          "stock_code": "2316",
+          "stock_name": "楠梓電",
+          "prev_shares": 8170000,
+          "curr_shares": 8649000,
+          "shares_delta": 479000,
+          "prev_weight_pct": 3.1596,
+          "curr_weight_pct": 3.5817,
+          "streak_days": 4
+        }
+      ],
+      "decrease": [
+        {
+          "stock_code": "6510",
+          "stock_name": "精測",
+          "prev_shares": 127000,
+          "curr_shares": 77000,
+          "shares_delta": -50000,
+          "prev_weight_pct": 0.589,
+          "curr_weight_pct": 0.3402,
+          "streak_days": 2
+        }
+      ],
+      "full_exit": [
+        {
+          "stock_code": "3529",
+          "stock_name": "力旺電子",
+          "prev_shares": 1000,
+          "curr_shares": 0,
+          "shares_delta": -1000,
+          "prev_weight_pct": 0.0102,
+          "curr_weight_pct": null,
+          "streak_days": 1
+        }
+      ]
+    },
     {
       "as_of_date": "2026-12-23",
       "prev_as_of_date": "2026-12-22",
@@ -8612,988 +9584,6 @@
           "prev_weight_pct": 4.0056,
           "curr_weight_pct": 3.5154,
           "streak_days": 3
-        }
-      ],
-      "full_exit": []
-    },
-    {
-      "as_of_date": "2026-12-10",
-      "prev_as_of_date": "2026-12-09",
-      "source": "zdsetf",
-      "summary": {
-        "first_buy": 0,
-        "increase": 3,
-        "decrease": 1,
-        "full_exit": 0
-      },
-      "changed_count": 4,
-      "rows": [
-        {
-          "stock_code": "2467",
-          "stock_name": "志聖",
-          "curr_shares": 1091000,
-          "prev_shares": 791000,
-          "shares_delta": 300000,
-          "curr_weight_pct": 0.7907,
-          "prev_weight_pct": 0.5452,
-          "weight_delta": 0.24549999999999994,
-          "changed": true,
-          "change_kind": "increase",
-          "status": {
-            "kind": "increase",
-            "css": "status-inc",
-            "label": "加碼(連1天 / +300張)",
-            "short": "加碼(連1天)",
-            "streak_text": "連1買"
-          }
-        },
-        {
-          "stock_code": "5536",
-          "stock_name": "聖暉*",
-          "curr_shares": 820000,
-          "prev_shares": 630000,
-          "shares_delta": 190000,
-          "curr_weight_pct": 1.4914,
-          "prev_weight_pct": 1.0585,
-          "weight_delta": 0.43290000000000006,
-          "changed": true,
-          "change_kind": "increase",
-          "status": {
-            "kind": "increase",
-            "css": "status-inc",
-            "label": "加碼(連2天 / +190張)",
-            "short": "加碼(連2天)",
-            "streak_text": "連2買"
-          }
-        },
-        {
-          "stock_code": "2316",
-          "stock_name": "楠梓電",
-          "curr_shares": 2207000,
-          "prev_shares": 2206000,
-          "shares_delta": 1000,
-          "curr_weight_pct": 0.7433,
-          "prev_weight_pct": 0.6876,
-          "weight_delta": 0.05569999999999997,
-          "changed": true,
-          "change_kind": "increase",
-          "status": {
-            "kind": "increase",
-            "css": "status-inc",
-            "label": "加碼(連2天 / +1張)",
-            "short": "加碼(連2天)",
-            "streak_text": "連2買"
-          }
-        },
-        {
-          "stock_code": "6531",
-          "stock_name": "愛普科技",
-          "curr_shares": 3300000,
-          "prev_shares": 4144000,
-          "shares_delta": -844000,
-          "curr_weight_pct": 4.0056,
-          "prev_weight_pct": 5.0988,
-          "weight_delta": -1.0931999999999995,
-          "changed": true,
-          "change_kind": "decrease",
-          "status": {
-            "kind": "decrease",
-            "css": "status-dec",
-            "label": "減碼(連2天 / -844張)",
-            "short": "減碼(連2天)",
-            "streak_text": "連2賣"
-          }
-        },
-        {
-          "stock_code": "3105",
-          "stock_name": "穩懋",
-          "curr_shares": 7059000,
-          "prev_shares": 7059000,
-          "shares_delta": 0,
-          "curr_weight_pct": 9.9509,
-          "prev_weight_pct": 9.9509,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2454",
-          "stock_name": "聯發科技",
-          "curr_shares": 957000,
-          "prev_shares": 957000,
-          "shares_delta": 0,
-          "curr_weight_pct": 9.0614,
-          "prev_weight_pct": 9.0614,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2330",
-          "stock_name": "台積電",
-          "curr_shares": 1609000,
-          "prev_shares": 1609000,
-          "shares_delta": 0,
-          "curr_weight_pct": 8.4705,
-          "prev_weight_pct": 8.4705,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "6139",
-          "stock_name": "亞翔",
-          "curr_shares": 4018000,
-          "prev_shares": 4018000,
-          "shares_delta": 0,
-          "curr_weight_pct": 5.9247,
-          "prev_weight_pct": 5.9247,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "3491",
-          "stock_name": "昇達科",
-          "curr_shares": 1330000,
-          "prev_shares": 1330000,
-          "shares_delta": 0,
-          "curr_weight_pct": 5.16,
-          "prev_weight_pct": 5.16,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2383",
-          "stock_name": "台光電",
-          "curr_shares": 369000,
-          "prev_shares": 369000,
-          "shares_delta": 0,
-          "curr_weight_pct": 3.655,
-          "prev_weight_pct": 3.655,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "6223",
-          "stock_name": "旺矽科技",
-          "curr_shares": 301000,
-          "prev_shares": 301000,
-          "shares_delta": 0,
-          "curr_weight_pct": 3.3194,
-          "prev_weight_pct": 3.3194,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "3017",
-          "stock_name": "奇鋐科技",
-          "curr_shares": 470000,
-          "prev_shares": 470000,
-          "shares_delta": 0,
-          "curr_weight_pct": 2.9726,
-          "prev_weight_pct": 2.9726,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "3008",
-          "stock_name": "大立光",
-          "curr_shares": 270000,
-          "prev_shares": 270000,
-          "shares_delta": 0,
-          "curr_weight_pct": 2.8798,
-          "prev_weight_pct": 2.8798,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "3711",
-          "stock_name": "日月光投資控股",
-          "curr_shares": 1888000,
-          "prev_shares": 1888000,
-          "shares_delta": 0,
-          "curr_weight_pct": 2.5248,
-          "prev_weight_pct": 2.5248,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2059",
-          "stock_name": "川湖科技",
-          "curr_shares": 151000,
-          "prev_shares": 151000,
-          "shares_delta": 0,
-          "curr_weight_pct": 2.4582,
-          "prev_weight_pct": 2.4582,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "6672",
-          "stock_name": "騰輝電子-KY",
-          "curr_shares": 2484000,
-          "prev_shares": 2484000,
-          "shares_delta": 0,
-          "curr_weight_pct": 2.3334,
-          "prev_weight_pct": 2.3334,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "3044",
-          "stock_name": "健鼎科技",
-          "curr_shares": 1673000,
-          "prev_shares": 1673000,
-          "shares_delta": 0,
-          "curr_weight_pct": 2.1622,
-          "prev_weight_pct": 2.1622,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "6239",
-          "stock_name": "力成科技",
-          "curr_shares": 4120000,
-          "prev_shares": 4120000,
-          "shares_delta": 0,
-          "curr_weight_pct": 2.1072,
-          "prev_weight_pct": 2.1072,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "3231",
-          "stock_name": "緯創資通",
-          "curr_shares": 5096000,
-          "prev_shares": 5096000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.9898,
-          "prev_weight_pct": 1.9898,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "6213",
-          "stock_name": "聯茂",
-          "curr_shares": 1453000,
-          "prev_shares": 1453000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.8633,
-          "prev_weight_pct": 1.8633,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2368",
-          "stock_name": "金像電",
-          "curr_shares": 972000,
-          "prev_shares": 972000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.7436,
-          "prev_weight_pct": 1.7436,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2395",
-          "stock_name": "研華",
-          "curr_shares": 919000,
-          "prev_shares": 919000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.5454,
-          "prev_weight_pct": 1.5454,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "6274",
-          "stock_name": "台燿",
-          "curr_shares": 911000,
-          "prev_shares": 911000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.5069,
-          "prev_weight_pct": 1.5069,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2455",
-          "stock_name": "全新",
-          "curr_shares": 1734000,
-          "prev_shares": 1734000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.4363,
-          "prev_weight_pct": 1.4363,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "6691",
-          "stock_name": "洋基工程股份有限公司",
-          "curr_shares": 1001000,
-          "prev_shares": 1001000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.4185,
-          "prev_weight_pct": 1.4185,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "7828",
-          "stock_name": "創新服務",
-          "curr_shares": 418000,
-          "prev_shares": 418000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.3922,
-          "prev_weight_pct": 1.3922,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "7788",
-          "stock_name": "松川精密",
-          "curr_shares": 2810000,
-          "prev_shares": 2810000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.3706,
-          "prev_weight_pct": 1.3706,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "6285",
-          "stock_name": "啟碁科技",
-          "curr_shares": 2589000,
-          "prev_shares": 2589000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.3629,
-          "prev_weight_pct": 1.3629,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "8996",
-          "stock_name": "高力熱處理工業",
-          "curr_shares": 382000,
-          "prev_shares": 382000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.2294,
-          "prev_weight_pct": 1.2294,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "8016",
-          "stock_name": "矽創",
-          "curr_shares": 1972000,
-          "prev_shares": 1972000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.2251,
-          "prev_weight_pct": 1.2251,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "3702",
-          "stock_name": "大聯大",
-          "curr_shares": 6034000,
-          "prev_shares": 6034000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.2224,
-          "prev_weight_pct": 1.2224,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2376",
-          "stock_name": "技嘉",
-          "curr_shares": 1794000,
-          "prev_shares": 1794000,
-          "shares_delta": 0,
-          "curr_weight_pct": 1.0474,
-          "prev_weight_pct": 1.0474,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "6510",
-          "stock_name": "精測",
-          "curr_shares": 150000,
-          "prev_shares": 150000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.8851,
-          "prev_weight_pct": 0.8851,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "6472",
-          "stock_name": "保瑞",
-          "curr_shares": 1046000,
-          "prev_shares": 1046000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.8273,
-          "prev_weight_pct": 0.8273,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2441",
-          "stock_name": "超豐",
-          "curr_shares": 3391000,
-          "prev_shares": 3391000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.8164,
-          "prev_weight_pct": 0.8164,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2377",
-          "stock_name": "微星",
-          "curr_shares": 2284000,
-          "prev_shares": 2284000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.7094,
-          "prev_weight_pct": 0.7094,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "3028",
-          "stock_name": "增你強",
-          "curr_shares": 4982000,
-          "prev_shares": 4982000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.6563,
-          "prev_weight_pct": 0.6563,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "4749",
-          "stock_name": "新應材",
-          "curr_shares": 343000,
-          "prev_shares": 343000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.5391,
-          "prev_weight_pct": 0.5391,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "1785",
-          "stock_name": "光洋科",
-          "curr_shares": 2429000,
-          "prev_shares": 2429000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.4999,
-          "prev_weight_pct": 0.4999,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "4958",
-          "stock_name": "臻鼎-KY",
-          "curr_shares": 534000,
-          "prev_shares": 534000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.4583,
-          "prev_weight_pct": 0.4583,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2478",
-          "stock_name": "大毅",
-          "curr_shares": 1588000,
-          "prev_shares": 1588000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.3466,
-          "prev_weight_pct": 0.3466,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "3661",
-          "stock_name": "世芯-KY",
-          "curr_shares": 33000,
-          "prev_shares": 33000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.3425,
-          "prev_weight_pct": 0.3425,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2451",
-          "stock_name": "創見",
-          "curr_shares": 584000,
-          "prev_shares": 584000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.3373,
-          "prev_weight_pct": 0.3373,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2327",
-          "stock_name": "國巨*",
-          "curr_shares": 366000,
-          "prev_shares": 366000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.3355,
-          "prev_weight_pct": 0.3355,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2351",
-          "stock_name": "順德",
-          "curr_shares": 1112000,
-          "prev_shares": 1112000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.3301,
-          "prev_weight_pct": 0.3301,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "6446",
-          "stock_name": "藥華醫藥",
-          "curr_shares": 42000,
-          "prev_shares": 42000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.1388,
-          "prev_weight_pct": 0.1388,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "7722",
-          "stock_name": "LINEPAY",
-          "curr_shares": 106000,
-          "prev_shares": 106000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.0577,
-          "prev_weight_pct": 0.0577,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "2885",
-          "stock_name": "元大金",
-          "curr_shares": 200556,
-          "prev_shares": 200556,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.0311,
-          "prev_weight_pct": 0.0311,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "6177",
-          "stock_name": "達麗",
-          "curr_shares": 191350,
-          "prev_shares": 191350,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.0209,
-          "prev_weight_pct": 0.0209,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "3443",
-          "stock_name": "創意",
-          "curr_shares": 1000,
-          "prev_shares": 1000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.0163,
-          "prev_weight_pct": 0.0163,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        },
-        {
-          "stock_code": "4441",
-          "stock_name": "振大環球",
-          "curr_shares": 2000,
-          "prev_shares": 2000,
-          "shares_delta": 0,
-          "curr_weight_pct": 0.0008,
-          "prev_weight_pct": 0.0008,
-          "weight_delta": 0.0,
-          "changed": false,
-          "change_kind": "flat",
-          "status": {
-            "kind": "flat",
-            "css": "status-flat",
-            "label": "持平",
-            "short": "持平"
-          }
-        }
-      ],
-      "first_buy": [],
-      "increase": [
-        {
-          "stock_code": "2467",
-          "stock_name": "志聖",
-          "prev_shares": 791000,
-          "curr_shares": 1091000,
-          "shares_delta": 300000,
-          "prev_weight_pct": 0.5452,
-          "curr_weight_pct": 0.7907,
-          "streak_days": 1
-        },
-        {
-          "stock_code": "5536",
-          "stock_name": "聖暉*",
-          "prev_shares": 630000,
-          "curr_shares": 820000,
-          "shares_delta": 190000,
-          "prev_weight_pct": 1.0585,
-          "curr_weight_pct": 1.4914,
-          "streak_days": 2
-        },
-        {
-          "stock_code": "2316",
-          "stock_name": "楠梓電",
-          "prev_shares": 2206000,
-          "curr_shares": 2207000,
-          "shares_delta": 1000,
-          "prev_weight_pct": 0.6876,
-          "curr_weight_pct": 0.7433,
-          "streak_days": 2
-        }
-      ],
-      "decrease": [
-        {
-          "stock_code": "6531",
-          "stock_name": "愛普科技",
-          "prev_shares": 4144000,
-          "curr_shares": 3300000,
-          "shares_delta": -844000,
-          "prev_weight_pct": 5.0988,
-          "curr_weight_pct": 4.0056,
-          "streak_days": 2
         }
       ],
       "full_exit": []

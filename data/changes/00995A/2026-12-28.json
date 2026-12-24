@@ -1,0 +1,126 @@
+{
+  "etf_ticker": "00995A",
+  "as_of_date": "2026-12-28",
+  "prev_as_of_date": "2026-12-24",
+  "compared_at": "2026-12-24T18:48:43+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 2,
+    "increase": 4,
+    "decrease": 3,
+    "full_exit": 1
+  },
+  "first_buy": [
+    {
+      "stock_code": "1216",
+      "stock_name": "統一企業",
+      "prev_shares": 0,
+      "curr_shares": 410000,
+      "shares_delta": 410000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.96,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2059",
+      "stock_name": "川湖科技",
+      "prev_shares": 0,
+      "curr_shares": 4000,
+      "shares_delta": 4000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.67,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "2382",
+      "stock_name": "廣達電腦",
+      "prev_shares": 1000,
+      "curr_shares": 112000,
+      "shares_delta": 111000,
+      "prev_weight_pct": 0.01,
+      "curr_weight_pct": 1.01,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6285",
+      "stock_name": "啟碁科技",
+      "prev_shares": 209000,
+      "curr_shares": 255000,
+      "shares_delta": 46000,
+      "prev_weight_pct": 1.84,
+      "curr_weight_pct": 2.16,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2308",
+      "stock_name": "台達電",
+      "prev_shares": 73000,
+      "curr_shares": 97000,
+      "shares_delta": 24000,
+      "prev_weight_pct": 2.25,
+      "curr_weight_pct": 3.06,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2357",
+      "stock_name": "華碩",
+      "prev_shares": 45000,
+      "curr_shares": 66000,
+      "shares_delta": 21000,
+      "prev_weight_pct": 1.1,
+      "curr_weight_pct": 1.58,
+      "streak_days": 2
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "8046",
+      "stock_name": "南電",
+      "prev_shares": 67000,
+      "curr_shares": 7000,
+      "shares_delta": -60000,
+      "prev_weight_pct": 0.93,
+      "curr_weight_pct": 0.1,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6223",
+      "stock_name": "旺矽科技",
+      "prev_shares": 27000,
+      "curr_shares": 23000,
+      "shares_delta": -4000,
+      "prev_weight_pct": 2.5,
+      "curr_weight_pct": 2.07,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "2330",
+      "stock_name": "台積電",
+      "prev_shares": 148000,
+      "curr_shares": 145000,
+      "shares_delta": -3000,
+      "prev_weight_pct": 9.54,
+      "curr_weight_pct": 9.35,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": [
+    {
+      "stock_code": "6510",
+      "stock_name": "精測",
+      "prev_shares": 54000,
+      "curr_shares": 0,
+      "shares_delta": -54000,
+      "prev_weight_pct": 2.89,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}

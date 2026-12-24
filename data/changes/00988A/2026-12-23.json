@@ -1,0 +1,84 @@
+{
+  "etf_ticker": "00988A",
+  "as_of_date": "2026-12-23",
+  "prev_as_of_date": "2026-12-22",
+  "compared_at": "2026-12-24T18:48:24+08:00",
+  "source": "uni_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 2,
+    "decrease": 4,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "3697 JP",
+      "stock_name": "SHIFT INC",
+      "prev_shares": 3000000,
+      "curr_shares": 3500000,
+      "shares_delta": 500000,
+      "prev_weight_pct": 2.13,
+      "curr_weight_pct": 2.45,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "APP US",
+      "stock_name": "APPLOVIN CORP-CLASS A",
+      "prev_shares": 68000,
+      "curr_shares": 78000,
+      "shares_delta": 10000,
+      "prev_weight_pct": 3.07,
+      "curr_weight_pct": 3.5,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "3017",
+      "stock_name": "奇鋐",
+      "prev_shares": 400000,
+      "curr_shares": 310000,
+      "shares_delta": -90000,
+      "prev_weight_pct": 2.57,
+      "curr_weight_pct": 1.79,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "2383",
+      "stock_name": "台光電",
+      "prev_shares": 140000,
+      "curr_shares": 70000,
+      "shares_delta": -70000,
+      "prev_weight_pct": 1.3,
+      "curr_weight_pct": 0.59,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "COHR US",
+      "stock_name": "COHERENT INC",
+      "prev_shares": 130569,
+      "curr_shares": 64569,
+      "shares_delta": -66000,
+      "prev_weight_pct": 2.95,
+      "curr_weight_pct": 1.53,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "009150 KS",
+      "stock_name": "Samsung Electro-Mechanics co(009150 ks)",
+      "prev_shares": 36000,
+      "curr_shares": 18000,
+      "shares_delta": -18000,
+      "prev_weight_pct": 2.3,
+      "curr_weight_pct": 1.13,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}
