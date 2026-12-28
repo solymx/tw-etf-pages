@@ -1,0 +1,54 @@
+{
+  "etf_ticker": "00403A",
+  "as_of_date": "2026-12-28",
+  "prev_as_of_date": "2026-12-24",
+  "compared_at": "2026-12-28T18:42:54+08:00",
+  "source": "uni_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 1,
+    "decrease": 2,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "2379",
+      "stock_name": "瑞昱",
+      "prev_shares": 500000,
+      "curr_shares": 650000,
+      "shares_delta": 150000,
+      "prev_weight_pct": 0.39,
+      "curr_weight_pct": 0.55,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "6285",
+      "stock_name": "啟碁",
+      "prev_shares": 350000,
+      "curr_shares": 190000,
+      "shares_delta": -160000,
+      "prev_weight_pct": 0.09,
+      "curr_weight_pct": 0.05,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6805",
+      "stock_name": "富世達",
+      "prev_shares": 410000,
+      "curr_shares": 320000,
+      "shares_delta": -90000,
+      "prev_weight_pct": 0.46,
+      "curr_weight_pct": 0.37,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}

@@ -1,0 +1,85 @@
+{
+  "etf_ticker": "00401A",
+  "as_of_date": "2026-12-28",
+  "prev_as_of_date": "2026-12-25",
+  "compared_at": "2026-12-28T18:43:03+08:00",
+  "source": "zdsetf",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 3,
+    "decrease": 2,
+    "full_exit": 1
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "2883",
+      "stock_name": "凱基金控",
+      "prev_shares": 2776000,
+      "curr_shares": 3188000,
+      "shares_delta": 412000,
+      "prev_weight_pct": 0.0,
+      "curr_weight_pct": 0.0,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2548",
+      "stock_name": "華固建設",
+      "prev_shares": 288000,
+      "curr_shares": 355000,
+      "shares_delta": 67000,
+      "prev_weight_pct": 0.0,
+      "curr_weight_pct": 0.0,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "1560",
+      "stock_name": "中砂",
+      "prev_shares": 34000,
+      "curr_shares": 55000,
+      "shares_delta": 21000,
+      "prev_weight_pct": 0.0,
+      "curr_weight_pct": 0.0,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "2886",
+      "stock_name": "兆豐金",
+      "prev_shares": 2062000,
+      "curr_shares": 1786000,
+      "shares_delta": -276000,
+      "prev_weight_pct": 0.0,
+      "curr_weight_pct": 0.0,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "3711",
+      "stock_name": "日月光投資控股",
+      "prev_shares": 263000,
+      "curr_shares": 248000,
+      "shares_delta": -15000,
+      "prev_weight_pct": 0.0,
+      "curr_weight_pct": 0.0,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": [
+    {
+      "stock_code": "1303",
+      "stock_name": "南亞",
+      "prev_shares": 53000,
+      "curr_shares": 0,
+      "shares_delta": -53000,
+      "prev_weight_pct": 0.0,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}
