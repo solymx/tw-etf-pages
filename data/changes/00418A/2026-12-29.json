@@ -1,0 +1,44 @@
+{
+  "etf_ticker": "00418A",
+  "as_of_date": "2026-12-29",
+  "prev_as_of_date": "2026-12-28",
+  "compared_at": "2026-12-29T21:26:21+08:00",
+  "source": "fh_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 1,
+    "increase": 1,
+    "decrease": 0,
+    "full_exit": 0
+  },
+  "first_buy": [
+    {
+      "stock_code": "2379",
+      "stock_name": "瑞昱半導",
+      "prev_shares": 0,
+      "curr_shares": 35000,
+      "shares_delta": 35000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.418,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "3653",
+      "stock_name": "健策精密",
+      "prev_shares": 74000,
+      "curr_shares": 77000,
+      "shares_delta": 3000,
+      "prev_weight_pct": 5.385,
+      "curr_weight_pct": 5.578,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [],
+  "full_exit": []
+}

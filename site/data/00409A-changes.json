@@ -1,11 +1,1056 @@
 {
   "etf_ticker": "00409A",
   "dates": [
+    "2026-12-28",
     "2026-12-24",
     "2026-12-23",
     "2026-12-22"
   ],
   "history": [
+    {
+      "as_of_date": "2026-12-28",
+      "prev_as_of_date": "2026-12-24",
+      "source": "fh_excel",
+      "summary": {
+        "first_buy": 2,
+        "increase": 2,
+        "decrease": 2,
+        "full_exit": 2
+      },
+      "changed_count": 8,
+      "rows": [
+        {
+          "stock_code": "LNG US",
+          "stock_name": "切尼爾能源公司",
+          "curr_shares": 4000,
+          "prev_shares": 0,
+          "shares_delta": 4000,
+          "curr_weight_pct": 0.397,
+          "prev_weight_pct": null,
+          "weight_delta": null,
+          "changed": true,
+          "change_kind": "first_buy",
+          "status": {
+            "kind": "first_buy",
+            "css": "status-buy",
+            "label": "新建倉 (+4張)",
+            "short": "新建倉"
+          }
+        },
+        {
+          "stock_code": "TLN US",
+          "stock_name": "塔倫能源公司",
+          "curr_shares": 2000,
+          "prev_shares": 0,
+          "shares_delta": 2000,
+          "curr_weight_pct": 0.281,
+          "prev_weight_pct": null,
+          "weight_delta": null,
+          "changed": true,
+          "change_kind": "first_buy",
+          "status": {
+            "kind": "first_buy",
+            "css": "status-buy",
+            "label": "新建倉 (+2張)",
+            "short": "新建倉"
+          }
+        },
+        {
+          "stock_code": "U US",
+          "stock_name": "Unity軟體公司",
+          "curr_shares": 55006,
+          "prev_shares": 30006,
+          "shares_delta": 25000,
+          "curr_weight_pct": 0.934,
+          "prev_weight_pct": 0.502,
+          "weight_delta": 0.43200000000000005,
+          "changed": true,
+          "change_kind": "increase",
+          "status": {
+            "kind": "increase",
+            "css": "status-inc",
+            "label": "加碼(連1天 / +25張)",
+            "short": "加碼(連1天)",
+            "streak_text": "連1買"
+          }
+        },
+        {
+          "stock_code": "ESLT US",
+          "stock_name": "埃爾比系統公司",
+          "curr_shares": 5000,
+          "prev_shares": 3000,
+          "shares_delta": 2000,
+          "curr_weight_pct": 1.319,
+          "prev_weight_pct": 0.783,
+          "weight_delta": 0.5359999999999999,
+          "changed": true,
+          "change_kind": "increase",
+          "status": {
+            "kind": "increase",
+            "css": "status-inc",
+            "label": "加碼(連1天 / +2張)",
+            "short": "加碼(連1天)",
+            "streak_text": "連1買"
+          }
+        },
+        {
+          "stock_code": "CBRS US",
+          "stock_name": "Cerebras系統公司",
+          "curr_shares": 1000,
+          "prev_shares": 26000,
+          "shares_delta": -25000,
+          "curr_weight_pct": 0.039,
+          "prev_weight_pct": 1.069,
+          "weight_delta": -1.03,
+          "changed": true,
+          "change_kind": "decrease",
+          "status": {
+            "kind": "decrease",
+            "css": "status-dec",
+            "label": "減碼(連1天 / -25張)",
+            "short": "減碼(連1天)",
+            "streak_text": "連1賣"
+          }
+        },
+        {
+          "stock_code": "COHR US",
+          "stock_name": "高意公司",
+          "curr_shares": 2000,
+          "prev_shares": 17200,
+          "shares_delta": -15200,
+          "curr_weight_pct": 0.159,
+          "prev_weight_pct": 1.386,
+          "weight_delta": -1.2269999999999999,
+          "changed": true,
+          "change_kind": "decrease",
+          "status": {
+            "kind": "decrease",
+            "css": "status-dec",
+            "label": "減碼(連1天 / -15.200張)",
+            "short": "減碼(連1天)",
+            "streak_text": "連1賣"
+          }
+        },
+        {
+          "stock_code": "2383",
+          "stock_name": "台光電",
+          "curr_shares": 0,
+          "prev_shares": 40000,
+          "shares_delta": -40000,
+          "curr_weight_pct": null,
+          "prev_weight_pct": 1.231,
+          "weight_delta": null,
+          "changed": true,
+          "change_kind": "full_exit",
+          "status": {
+            "kind": "full_exit",
+            "css": "status-exit",
+            "label": "全部出清 (-40張)",
+            "short": "全部出清",
+            "streak_text": "全部出清"
+          }
+        },
+        {
+          "stock_code": "LITE US",
+          "stock_name": "魯門特姆控股公司",
+          "curr_shares": 0,
+          "prev_shares": 100,
+          "shares_delta": -100,
+          "curr_weight_pct": null,
+          "prev_weight_pct": 0.02,
+          "weight_delta": null,
+          "changed": true,
+          "change_kind": "full_exit",
+          "status": {
+            "kind": "full_exit",
+            "css": "status-exit",
+            "label": "全部出清 (-0.100張)",
+            "short": "全部出清",
+            "streak_text": "全部出清"
+          }
+        },
+        {
+          "stock_code": "SPCX US",
+          "stock_name": "太空探索科技公司",
+          "curr_shares": 191000,
+          "prev_shares": 191000,
+          "shares_delta": 0,
+          "curr_weight_pct": 9.316,
+          "prev_weight_pct": 9.316,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "PLTR US",
+          "stock_name": "帕蘭提爾科技公司",
+          "curr_shares": 131500,
+          "prev_shares": 131500,
+          "shares_delta": 0,
+          "curr_weight_pct": 8.587,
+          "prev_weight_pct": 8.587,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "ANT US",
+          "stock_name": "Anthropic公司",
+          "curr_shares": 150000,
+          "prev_shares": 150000,
+          "shares_delta": 0,
+          "curr_weight_pct": 7.301,
+          "prev_weight_pct": 7.301,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "NET US",
+          "stock_name": "Cloudflare公司",
+          "curr_shares": 44592,
+          "prev_shares": 44592,
+          "shares_delta": 0,
+          "curr_weight_pct": 5.545,
+          "prev_weight_pct": 5.545,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "PANW US",
+          "stock_name": "Palo Alto Networks Inc",
+          "curr_shares": 33600,
+          "prev_shares": 33600,
+          "shares_delta": 0,
+          "curr_weight_pct": 5.306,
+          "prev_weight_pct": 5.306,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "CRWD US",
+          "stock_name": "Crowdstrike控股公司",
+          "curr_shares": 55000,
+          "prev_shares": 55000,
+          "shares_delta": 0,
+          "curr_weight_pct": 4.503,
+          "prev_weight_pct": 4.503,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "ANET US",
+          "stock_name": "Arista網路公司",
+          "curr_shares": 53880,
+          "prev_shares": 53880,
+          "shares_delta": 0,
+          "curr_weight_pct": 3.993,
+          "prev_weight_pct": 3.993,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "NTSK US",
+          "stock_name": "Netskope Inc",
+          "curr_shares": 307283,
+          "prev_shares": 307283,
+          "shares_delta": 0,
+          "curr_weight_pct": 3.918,
+          "prev_weight_pct": 3.918,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "META US",
+          "stock_name": "Meta平台公司",
+          "curr_shares": 15300,
+          "prev_shares": 15300,
+          "shares_delta": 0,
+          "curr_weight_pct": 3.522,
+          "prev_weight_pct": 3.522,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "BE US",
+          "stock_name": "布魯姆能源公司",
+          "curr_shares": 44300,
+          "prev_shares": 44300,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.995,
+          "prev_weight_pct": 2.995,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "AMZN US",
+          "stock_name": "亞馬遜公司",
+          "curr_shares": 30500,
+          "prev_shares": 30500,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.639,
+          "prev_weight_pct": 2.639,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "FROG US",
+          "stock_name": "JFrog有限公司",
+          "curr_shares": 68500,
+          "prev_shares": 68500,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.515,
+          "prev_weight_pct": 2.515,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "LSCC US",
+          "stock_name": "萊迪斯半導體公司",
+          "curr_shares": 42000,
+          "prev_shares": 42000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.388,
+          "prev_weight_pct": 2.388,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "CSCO US",
+          "stock_name": "思科",
+          "curr_shares": 56000,
+          "prev_shares": 56000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.337,
+          "prev_weight_pct": 2.337,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "SHOP US",
+          "stock_name": "Shopify公司",
+          "curr_shares": 42000,
+          "prev_shares": 42000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.322,
+          "prev_weight_pct": 2.322,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "FTNT US",
+          "stock_name": "防特網公司",
+          "curr_shares": 33500,
+          "prev_shares": 33500,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.145,
+          "prev_weight_pct": 2.145,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "RBRK US",
+          "stock_name": "Rubrik公司",
+          "curr_shares": 46000,
+          "prev_shares": 46000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.088,
+          "prev_weight_pct": 2.088,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "AVGO US",
+          "stock_name": "博通公司",
+          "curr_shares": 16000,
+          "prev_shares": 16000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.042,
+          "prev_weight_pct": 2.042,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "REGN US",
+          "stock_name": "Regeneron Pharmaceuticals In",
+          "curr_shares": 6200,
+          "prev_shares": 6200,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.036,
+          "prev_weight_pct": 2.036,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "MRNA US",
+          "stock_name": "莫德納公司",
+          "curr_shares": 27000,
+          "prev_shares": 27000,
+          "shares_delta": 0,
+          "curr_weight_pct": 2.002,
+          "prev_weight_pct": 2.002,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "GOOGL US",
+          "stock_name": "Alphabet公司",
+          "curr_shares": 20000,
+          "prev_shares": 20000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.832,
+          "prev_weight_pct": 1.832,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "LYC AU",
+          "stock_name": "萊納斯稀土有限公司",
+          "curr_shares": 530000,
+          "prev_shares": 530000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.748,
+          "prev_weight_pct": 1.748,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "AMD US",
+          "stock_name": "超微半導體公司",
+          "curr_shares": 9500,
+          "prev_shares": 9500,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.452,
+          "prev_weight_pct": 1.452,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "ZS US",
+          "stock_name": "Zscaler公司",
+          "curr_shares": 15000,
+          "prev_shares": 15000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.373,
+          "prev_weight_pct": 1.373,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "OKTA US",
+          "stock_name": "Okta公司",
+          "curr_shares": 18000,
+          "prev_shares": 18000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.313,
+          "prev_weight_pct": 1.313,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "3017",
+          "stock_name": "奇鋐科技",
+          "curr_shares": 54000,
+          "prev_shares": 54000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.256,
+          "prev_weight_pct": 1.256,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "SEI US",
+          "stock_name": "索拉羅斯能源基礎設施公司",
+          "curr_shares": 47000,
+          "prev_shares": 47000,
+          "shares_delta": 0,
+          "curr_weight_pct": 1.063,
+          "prev_weight_pct": 1.063,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "3653",
+          "stock_name": "健策精密",
+          "curr_shares": 20000,
+          "prev_shares": 20000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.978,
+          "prev_weight_pct": 0.978,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "APP US",
+          "stock_name": "AppLovin公司",
+          "curr_shares": 6000,
+          "prev_shares": 6000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.945,
+          "prev_weight_pct": 0.945,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "6324 JP",
+          "stock_name": "諧波驅動系統公司",
+          "curr_shares": 63000,
+          "prev_shares": 63000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.825,
+          "prev_weight_pct": 0.825,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "NTRA US",
+          "stock_name": "那提拉公司",
+          "curr_shares": 8000,
+          "prev_shares": 8000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.778,
+          "prev_weight_pct": 0.778,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "SNOW US",
+          "stock_name": "Snowflake公司",
+          "curr_shares": 5000,
+          "prev_shares": 5000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.477,
+          "prev_weight_pct": 0.477,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "IBM US",
+          "stock_name": "國際商業機器公司",
+          "curr_shares": 5000,
+          "prev_shares": 5000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.445,
+          "prev_weight_pct": 0.445,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "SPOT US",
+          "stock_name": "聲破天科技有限責任公司",
+          "curr_shares": 1500,
+          "prev_shares": 1500,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.293,
+          "prev_weight_pct": 0.293,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "RBLX US",
+          "stock_name": "Roblox公司",
+          "curr_shares": 11000,
+          "prev_shares": 11000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.273,
+          "prev_weight_pct": 0.273,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "NEE US",
+          "stock_name": "新紀元能源公司",
+          "curr_shares": 10000,
+          "prev_shares": 10000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.266,
+          "prev_weight_pct": 0.266,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "MANE US",
+          "stock_name": "VeraDermics公司",
+          "curr_shares": 5000,
+          "prev_shares": 5000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.235,
+          "prev_weight_pct": 0.235,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "TWST US",
+          "stock_name": "Twist Bioscience Corp",
+          "curr_shares": 6000,
+          "prev_shares": 6000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.23,
+          "prev_weight_pct": 0.23,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "TXN US",
+          "stock_name": "德州儀器公司",
+          "curr_shares": 2000,
+          "prev_shares": 2000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.186,
+          "prev_weight_pct": 0.186,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "MSFT US",
+          "stock_name": "微軟公司",
+          "curr_shares": 1000,
+          "prev_shares": 1000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.146,
+          "prev_weight_pct": 0.146,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "P US",
+          "stock_name": "愛惠浦公司",
+          "curr_shares": 3000,
+          "prev_shares": 3000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.13,
+          "prev_weight_pct": 0.13,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "LLY US",
+          "stock_name": "禮來公司",
+          "curr_shares": 300,
+          "prev_shares": 300,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.128,
+          "prev_weight_pct": 0.128,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "SN US",
+          "stock_name": "SharkNinja公司",
+          "curr_shares": 1000,
+          "prev_shares": 1000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.078,
+          "prev_weight_pct": 0.078,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        },
+        {
+          "stock_code": "AVAV US",
+          "stock_name": "宇航環境公司",
+          "curr_shares": 1000,
+          "prev_shares": 1000,
+          "shares_delta": 0,
+          "curr_weight_pct": 0.041,
+          "prev_weight_pct": 0.041,
+          "weight_delta": 0.0,
+          "changed": false,
+          "change_kind": "flat",
+          "status": {
+            "kind": "flat",
+            "css": "status-flat",
+            "label": "持平",
+            "short": "持平"
+          }
+        }
+      ],
+      "first_buy": [
+        {
+          "stock_code": "LNG US",
+          "stock_name": "切尼爾能源公司",
+          "prev_shares": 0,
+          "curr_shares": 4000,
+          "shares_delta": 4000,
+          "prev_weight_pct": null,
+          "curr_weight_pct": 0.397,
+          "streak_days": 1
+        },
+        {
+          "stock_code": "TLN US",
+          "stock_name": "塔倫能源公司",
+          "prev_shares": 0,
+          "curr_shares": 2000,
+          "shares_delta": 2000,
+          "prev_weight_pct": null,
+          "curr_weight_pct": 0.281,
+          "streak_days": 1
+        }
+      ],
+      "increase": [
+        {
+          "stock_code": "U US",
+          "stock_name": "Unity軟體公司",
+          "prev_shares": 30006,
+          "curr_shares": 55006,
+          "shares_delta": 25000,
+          "prev_weight_pct": 0.502,
+          "curr_weight_pct": 0.934,
+          "streak_days": 1
+        },
+        {
+          "stock_code": "ESLT US",
+          "stock_name": "埃爾比系統公司",
+          "prev_shares": 3000,
+          "curr_shares": 5000,
+          "shares_delta": 2000,
+          "prev_weight_pct": 0.783,
+          "curr_weight_pct": 1.319,
+          "streak_days": 1
+        }
+      ],
+      "decrease": [
+        {
+          "stock_code": "CBRS US",
+          "stock_name": "Cerebras系統公司",
+          "prev_shares": 26000,
+          "curr_shares": 1000,
+          "shares_delta": -25000,
+          "prev_weight_pct": 1.069,
+          "curr_weight_pct": 0.039,
+          "streak_days": 1
+        },
+        {
+          "stock_code": "COHR US",
+          "stock_name": "高意公司",
+          "prev_shares": 17200,
+          "curr_shares": 2000,
+          "shares_delta": -15200,
+          "prev_weight_pct": 1.386,
+          "curr_weight_pct": 0.159,
+          "streak_days": 1
+        }
+      ],
+      "full_exit": [
+        {
+          "stock_code": "2383",
+          "stock_name": "台光電",
+          "prev_shares": 40000,
+          "curr_shares": 0,
+          "shares_delta": -40000,
+          "prev_weight_pct": 1.231,
+          "curr_weight_pct": null,
+          "streak_days": 1
+        },
+        {
+          "stock_code": "LITE US",
+          "stock_name": "魯門特姆控股公司",
+          "prev_shares": 100,
+          "curr_shares": 0,
+          "shares_delta": -100,
+          "prev_weight_pct": 0.02,
+          "curr_weight_pct": null,
+          "streak_days": 1
+        }
+      ]
+    },
     {
       "as_of_date": "2026-12-24",
       "prev_as_of_date": "2026-12-23",
