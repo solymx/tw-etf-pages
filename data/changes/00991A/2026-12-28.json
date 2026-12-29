@@ -2,20 +2,31 @@
   "etf_ticker": "00991A",
   "as_of_date": "2026-12-28",
   "prev_as_of_date": "2026-12-24",
-  "compared_at": "2026-12-29T03:56:26+08:00",
-  "source": "fh_excel",
+  "compared_at": "2026-12-29T18:40:53+08:00",
+  "source": "zdsetf",
   "placeholder_policy": {
     "max_shares": 1000,
     "max_weight_pct": 0.01,
     "exclude_from_changes": true
   },
   "summary": {
-    "first_buy": 0,
+    "first_buy": 1,
     "increase": 1,
     "decrease": 1,
     "full_exit": 0
   },
-  "first_buy": [],
+  "first_buy": [
+    {
+      "stock_code": "WTX202701",
+      "stock_name": "116/01台股期貨",
+      "prev_shares": 0,
+      "curr_shares": 150,
+      "shares_delta": 150,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 2.31,
+      "streak_days": 1
+    }
+  ],
   "increase": [
     {
       "stock_code": "3529",
@@ -31,7 +42,7 @@
   "decrease": [
     {
       "stock_code": "8046",
-      "stock_name": "南亞電路",
+      "stock_name": "南電",
       "prev_shares": 3000000,
       "curr_shares": 2900000,
       "shares_delta": -100000,

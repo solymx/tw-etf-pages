@@ -1,21 +1,20 @@
 {
   "etf_ticker": "00418A",
   "as_of_date": "2026-12-28",
-  "source": "fh_excel",
-  "fetched_at": "2026-12-29T03:56:28+08:00",
-  "raw_file": "00418A_2026-12-29_fh.xlsx",
-  "raw_file_hash": "addf20a82676557ed5afca9e578fcca48997e8be9807655519dd1b387017ec38",
+  "source": "zdsetf",
+  "fetched_at": "2026-12-29T18:41:01+08:00",
+  "raw_file": "00418A_2026-12-29_zdsetf.json",
+  "raw_file_hash": "07e9ba8333e568f23a47164e186c8954db90b189ff44b73063142c077954b0c3",
   "holdings_count": 35,
   "placeholder_count": 0,
   "meta": {
-    "nav_total_raw": "7,035,217,190",
-    "units_raw": "946,618,000",
-    "nav_pu_raw": "7.43"
+    "source_url": "https://www.fhtrust.com.tw/api/assetsExcel/ETF27/20261228",
+    "fetched_at_upstream": "2026-12-28T12:55:58"
   },
   "holdings": [
     {
       "stock_code": "2330",
-      "stock_name": "台灣積體",
+      "stock_name": "台積電",
       "shares": 402000,
       "weight_pct": 12.114,
       "is_placeholder": false,
@@ -31,7 +30,7 @@
     },
     {
       "stock_code": "2383",
-      "stock_name": "台光電子",
+      "stock_name": "台光電",
       "shares": 120000,
       "weight_pct": 5.433,
       "is_placeholder": false,
@@ -39,7 +38,7 @@
     },
     {
       "stock_code": "3653",
-      "stock_name": "健策精密",
+      "stock_name": "健策",
       "shares": 74000,
       "weight_pct": 5.385,
       "is_placeholder": false,
@@ -47,7 +46,7 @@
     },
     {
       "stock_code": "2308",
-      "stock_name": "台達電子",
+      "stock_name": "台達電",
       "shares": 339000,
       "weight_pct": 5.035,
       "is_placeholder": false,
@@ -63,7 +62,7 @@
     },
     {
       "stock_code": "3037",
-      "stock_name": "欣興電子",
+      "stock_name": "欣興",
       "shares": 540000,
       "weight_pct": 4.245,
       "is_placeholder": false,
@@ -87,7 +86,7 @@
     },
     {
       "stock_code": "1303",
-      "stock_name": "南亞塑膠",
+      "stock_name": "南亞",
       "shares": 1321000,
       "weight_pct": 3.389,
       "is_placeholder": false,
@@ -95,7 +94,7 @@
     },
     {
       "stock_code": "6805",
-      "stock_name": "富世達股",
+      "stock_name": "富世達",
       "shares": 163000,
       "weight_pct": 2.815,
       "is_placeholder": false,
@@ -127,7 +126,7 @@
     },
     {
       "stock_code": "2455",
-      "stock_name": "全新光電",
+      "stock_name": "全新",
       "shares": 606000,
       "weight_pct": 2.227,
       "is_placeholder": false,
@@ -135,7 +134,7 @@
     },
     {
       "stock_code": "3008",
-      "stock_name": "大立光電",
+      "stock_name": "大立光",
       "shares": 38000,
       "weight_pct": 2.193,
       "is_placeholder": false,
@@ -143,7 +142,7 @@
     },
     {
       "stock_code": "3105",
-      "stock_name": "穩懋半導",
+      "stock_name": "穩懋",
       "shares": 293000,
       "weight_pct": 2.186,
       "is_placeholder": false,
@@ -151,7 +150,7 @@
     },
     {
       "stock_code": "2395",
-      "stock_name": "研華股份",
+      "stock_name": "研華",
       "shares": 180000,
       "weight_pct": 2.062,
       "is_placeholder": false,
@@ -159,7 +158,7 @@
     },
     {
       "stock_code": "6669",
-      "stock_name": "緯穎科技",
+      "stock_name": "緯穎科技服務",
       "shares": 91000,
       "weight_pct": 2.05,
       "is_placeholder": false,
@@ -183,7 +182,7 @@
     },
     {
       "stock_code": "3443",
-      "stock_name": "創意電子",
+      "stock_name": "創意",
       "shares": 20000,
       "weight_pct": 1.713,
       "is_placeholder": false,
@@ -191,7 +190,7 @@
     },
     {
       "stock_code": "3081",
-      "stock_name": "聯亞光電",
+      "stock_name": "聯亞",
       "shares": 91000,
       "weight_pct": 1.707,
       "is_placeholder": false,
@@ -199,7 +198,7 @@
     },
     {
       "stock_code": "3167",
-      "stock_name": "大量科技",
+      "stock_name": "大量",
       "shares": 250000,
       "weight_pct": 1.66,
       "is_placeholder": false,
@@ -215,7 +214,7 @@
     },
     {
       "stock_code": "8996",
-      "stock_name": "高力熱處",
+      "stock_name": "高力熱處理工業",
       "shares": 98000,
       "weight_pct": 1.581,
       "is_placeholder": false,
@@ -223,7 +222,7 @@
     },
     {
       "stock_code": "2368",
-      "stock_name": "金像電子",
+      "stock_name": "金像電",
       "shares": 168000,
       "weight_pct": 1.44,
       "is_placeholder": false,
@@ -231,7 +230,7 @@
     },
     {
       "stock_code": "1560",
-      "stock_name": "中國砂輪",
+      "stock_name": "中砂",
       "shares": 177000,
       "weight_pct": 1.434,
       "is_placeholder": false,
@@ -239,7 +238,7 @@
     },
     {
       "stock_code": "7750",
-      "stock_name": "新代科技",
+      "stock_name": "新  代",
       "shares": 64000,
       "weight_pct": 1.396,
       "is_placeholder": false,
@@ -247,7 +246,7 @@
     },
     {
       "stock_code": "3711",
-      "stock_name": "日月光投",
+      "stock_name": "日月光投資控股",
       "shares": 117000,
       "weight_pct": 0.828,
       "is_placeholder": false,
@@ -255,7 +254,7 @@
     },
     {
       "stock_code": "6187",
-      "stock_name": "萬潤科技",
+      "stock_name": "萬潤",
       "shares": 87000,
       "weight_pct": 0.74,
       "is_placeholder": false,
@@ -279,7 +278,7 @@
     },
     {
       "stock_code": "3533",
-      "stock_name": "嘉澤端子",
+      "stock_name": "嘉澤端子工業",
       "shares": 19000,
       "weight_pct": 0.466,
       "is_placeholder": false,

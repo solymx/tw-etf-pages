@@ -1,0 +1,106 @@
+{
+  "etf_ticker": "00403A",
+  "as_of_date": "2026-12-29",
+  "prev_as_of_date": "2026-12-28",
+  "compared_at": "2026-12-29T18:41:03+08:00",
+  "source": "uni_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 3,
+    "increase": 3,
+    "decrease": 1,
+    "full_exit": 1
+  },
+  "first_buy": [
+    {
+      "stock_code": "2308",
+      "stock_name": "台達電",
+      "prev_shares": 0,
+      "curr_shares": 50000,
+      "shares_delta": 50000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.05,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2059",
+      "stock_name": "川湖",
+      "prev_shares": 0,
+      "curr_shares": 17000,
+      "shares_delta": 17000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.1,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "8299",
+      "stock_name": "群聯",
+      "prev_shares": 0,
+      "curr_shares": 10000,
+      "shares_delta": 10000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.02,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "2891",
+      "stock_name": "中信金",
+      "prev_shares": 10000000,
+      "curr_shares": 11500000,
+      "shares_delta": 1500000,
+      "prev_weight_pct": 0.53,
+      "curr_weight_pct": 0.6,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2313",
+      "stock_name": "華通",
+      "prev_shares": 5700000,
+      "curr_shares": 6200000,
+      "shares_delta": 500000,
+      "prev_weight_pct": 0.95,
+      "curr_weight_pct": 1.08,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2345",
+      "stock_name": "智邦",
+      "prev_shares": 1620000,
+      "curr_shares": 1730000,
+      "shares_delta": 110000,
+      "prev_weight_pct": 2.51,
+      "curr_weight_pct": 2.7,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "6805",
+      "stock_name": "富世達",
+      "prev_shares": 320000,
+      "curr_shares": 160000,
+      "shares_delta": -160000,
+      "prev_weight_pct": 0.37,
+      "curr_weight_pct": 0.19,
+      "streak_days": 2
+    }
+  ],
+  "full_exit": [
+    {
+      "stock_code": "6285",
+      "stock_name": "啟碁",
+      "prev_shares": 190000,
+      "curr_shares": 0,
+      "shares_delta": -190000,
+      "prev_weight_pct": 0.05,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}
