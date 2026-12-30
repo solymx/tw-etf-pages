@@ -1,0 +1,105 @@
+{
+  "etf_ticker": "00409A",
+  "as_of_date": "2026-12-29",
+  "prev_as_of_date": "2026-12-28",
+  "compared_at": "2026-12-30T18:42:22+08:00",
+  "source": "fh_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 2,
+    "increase": 4,
+    "decrease": 0,
+    "full_exit": 2
+  },
+  "first_buy": [
+    {
+      "stock_code": "7011 JP",
+      "stock_name": "三菱重工業",
+      "prev_shares": 0,
+      "curr_shares": 60000,
+      "shares_delta": 60000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.412,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6701 JP",
+      "stock_name": "日本電氣公司",
+      "prev_shares": 0,
+      "curr_shares": 25000,
+      "shares_delta": 25000,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.29,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "LYC AU",
+      "stock_name": "萊納斯稀土有限公司",
+      "prev_shares": 530000,
+      "curr_shares": 605000,
+      "shares_delta": 75000,
+      "prev_weight_pct": 1.748,
+      "curr_weight_pct": 2.06,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6324 JP",
+      "stock_name": "諧波驅動系統公司",
+      "prev_shares": 63000,
+      "curr_shares": 98000,
+      "shares_delta": 35000,
+      "prev_weight_pct": 0.825,
+      "curr_weight_pct": 1.34,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "NTSK US",
+      "stock_name": "Netskope Inc",
+      "prev_shares": 307283,
+      "curr_shares": 340283,
+      "shares_delta": 33000,
+      "prev_weight_pct": 3.918,
+      "curr_weight_pct": 4.423,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "TLN US",
+      "stock_name": "塔倫能源公司",
+      "prev_shares": 2000,
+      "curr_shares": 4000,
+      "shares_delta": 2000,
+      "prev_weight_pct": 0.281,
+      "curr_weight_pct": 0.558,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [],
+  "full_exit": [
+    {
+      "stock_code": "COHR US",
+      "stock_name": "高意公司",
+      "prev_shares": 2000,
+      "curr_shares": 0,
+      "shares_delta": -2000,
+      "prev_weight_pct": 0.159,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "CBRS US",
+      "stock_name": "Cerebras系統公司",
+      "prev_shares": 1000,
+      "curr_shares": 0,
+      "shares_delta": -1000,
+      "prev_weight_pct": 0.039,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}
