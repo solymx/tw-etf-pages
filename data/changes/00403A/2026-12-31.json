@@ -1,0 +1,83 @@
+{
+  "etf_ticker": "00403A",
+  "as_of_date": "2026-12-31",
+  "prev_as_of_date": "2026-12-30",
+  "compared_at": "2026-12-31T18:47:44+08:00",
+  "source": "uni_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 6,
+    "decrease": 0,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "6505",
+      "stock_name": "台塑化",
+      "prev_shares": 900000,
+      "curr_shares": 1900000,
+      "shares_delta": 1000000,
+      "prev_weight_pct": 0.07,
+      "curr_weight_pct": 0.14,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "2049",
+      "stock_name": "上銀",
+      "prev_shares": 1000000,
+      "curr_shares": 1200000,
+      "shares_delta": 200000,
+      "prev_weight_pct": 0.35,
+      "curr_weight_pct": 0.44,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2379",
+      "stock_name": "瑞昱",
+      "prev_shares": 750000,
+      "curr_shares": 850000,
+      "shares_delta": 100000,
+      "prev_weight_pct": 0.63,
+      "curr_weight_pct": 0.75,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "5289",
+      "stock_name": "宜鼎",
+      "prev_shares": 50000,
+      "curr_shares": 110000,
+      "shares_delta": 60000,
+      "prev_weight_pct": 0.04,
+      "curr_weight_pct": 0.08,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2345",
+      "stock_name": "智邦",
+      "prev_shares": 1800000,
+      "curr_shares": 1825000,
+      "shares_delta": 25000,
+      "prev_weight_pct": 2.8,
+      "curr_weight_pct": 3.14,
+      "streak_days": 3
+    },
+    {
+      "stock_code": "8299",
+      "stock_name": "群聯",
+      "prev_shares": 10000,
+      "curr_shares": 30000,
+      "shares_delta": 20000,
+      "prev_weight_pct": 0.02,
+      "curr_weight_pct": 0.05,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [],
+  "full_exit": []
+}

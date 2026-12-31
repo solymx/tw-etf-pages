@@ -1,0 +1,74 @@
+{
+  "etf_ticker": "00418A",
+  "as_of_date": "2026-12-31",
+  "prev_as_of_date": "2026-12-30",
+  "compared_at": "2026-12-31T18:47:42+08:00",
+  "source": "fh_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 2,
+    "decrease": 3,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "2379",
+      "stock_name": "瑞昱半導",
+      "prev_shares": 35000,
+      "curr_shares": 70000,
+      "shares_delta": 35000,
+      "prev_weight_pct": 0.423,
+      "curr_weight_pct": 0.888,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3529",
+      "stock_name": "力旺電子",
+      "prev_shares": 10000,
+      "curr_shares": 20000,
+      "shares_delta": 10000,
+      "prev_weight_pct": 0.524,
+      "curr_weight_pct": 1.067,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "4958",
+      "stock_name": "臻鼎-KY",
+      "prev_shares": 499000,
+      "curr_shares": 420000,
+      "shares_delta": -79000,
+      "prev_weight_pct": 1.771,
+      "curr_weight_pct": 1.491,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2368",
+      "stock_name": "金像電子",
+      "prev_shares": 168000,
+      "curr_shares": 120000,
+      "shares_delta": -48000,
+      "prev_weight_pct": 1.376,
+      "curr_weight_pct": 0.982,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "7795",
+      "stock_name": "長廣精機",
+      "prev_shares": 77000,
+      "curr_shares": 40000,
+      "shares_delta": -37000,
+      "prev_weight_pct": 0.219,
+      "curr_weight_pct": 0.113,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}

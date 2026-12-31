@@ -1,0 +1,94 @@
+{
+  "etf_ticker": "00991A",
+  "as_of_date": "2026-12-31",
+  "prev_as_of_date": "2026-12-30",
+  "compared_at": "2026-12-31T18:47:41+08:00",
+  "source": "fh_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 5,
+    "decrease": 2,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "2313",
+      "stock_name": "華通電腦",
+      "prev_shares": 6000000,
+      "curr_shares": 6500000,
+      "shares_delta": 500000,
+      "prev_weight_pct": 2.138,
+      "curr_weight_pct": 2.297,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2603",
+      "stock_name": "長榮海運",
+      "prev_shares": 700000,
+      "curr_shares": 720000,
+      "shares_delta": 20000,
+      "prev_weight_pct": 0.361,
+      "curr_weight_pct": 0.377,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "3529",
+      "stock_name": "力旺電子",
+      "prev_shares": 410000,
+      "curr_shares": 430000,
+      "shares_delta": 20000,
+      "prev_weight_pct": 3.127,
+      "curr_weight_pct": 3.35,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2404",
+      "stock_name": "漢唐集成",
+      "prev_shares": 190000,
+      "curr_shares": 200000,
+      "shares_delta": 10000,
+      "prev_weight_pct": 0.344,
+      "curr_weight_pct": 0.365,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "3293",
+      "stock_name": "鈊象電子",
+      "prev_shares": 220000,
+      "curr_shares": 230000,
+      "shares_delta": 10000,
+      "prev_weight_pct": 0.342,
+      "curr_weight_pct": 0.359,
+      "streak_days": 2
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "2542",
+      "stock_name": "興富發建",
+      "prev_shares": 2500000,
+      "curr_shares": 400000,
+      "shares_delta": -2100000,
+      "prev_weight_pct": 0.18,
+      "curr_weight_pct": 0.028,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "8046",
+      "stock_name": "南亞電路",
+      "prev_shares": 2900000,
+      "curr_shares": 2500000,
+      "shares_delta": -400000,
+      "prev_weight_pct": 2.728,
+      "curr_weight_pct": 2.339,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": []
+}

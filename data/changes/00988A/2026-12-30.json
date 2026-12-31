@@ -1,0 +1,65 @@
+{
+  "etf_ticker": "00988A",
+  "as_of_date": "2026-12-30",
+  "prev_as_of_date": "2026-12-29",
+  "compared_at": "2026-12-31T18:47:40+08:00",
+  "source": "uni_excel",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 1,
+    "increase": 2,
+    "decrease": 0,
+    "full_exit": 1
+  },
+  "first_buy": [
+    {
+      "stock_code": "RBRK US",
+      "stock_name": "RUBRIK INC-A",
+      "prev_shares": 0,
+      "curr_shares": 1090,
+      "shares_delta": 1090,
+      "prev_weight_pct": null,
+      "curr_weight_pct": 0.02,
+      "streak_days": 1
+    }
+  ],
+  "increase": [
+    {
+      "stock_code": "3697 JP",
+      "stock_name": "SHIFT INC",
+      "prev_shares": 4000000,
+      "curr_shares": 4600000,
+      "shares_delta": 600000,
+      "prev_weight_pct": 2.89,
+      "curr_weight_pct": 3.45,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "OKTA US",
+      "stock_name": "OKTA INC",
+      "prev_shares": 190000,
+      "curr_shares": 210000,
+      "shares_delta": 20000,
+      "prev_weight_pct": 4.09,
+      "curr_weight_pct": 4.67,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [],
+  "full_exit": [
+    {
+      "stock_code": "009150 KS",
+      "stock_name": "Samsung Electro-Mechanics co(009150 ks)",
+      "prev_shares": 9000,
+      "curr_shares": 0,
+      "shares_delta": -9000,
+      "prev_weight_pct": 0.55,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}
