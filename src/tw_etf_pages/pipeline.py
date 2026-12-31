@@ -44,6 +44,10 @@ def _parse_fetched(
         return parse_kgi_holdings(path, etf.ticker, cfg.placeholder)
     if kind == "sinopac":
         return parse_sinopac_pcf(path, etf.ticker, cfg.placeholder)
+    if kind == "ctbc":
+        from .ctbc_holdings import parse_ctbc_pcf
+
+        return parse_ctbc_pcf(path, etf.ticker, cfg.placeholder)
     raise ValueError(kind)
 
 
@@ -57,6 +61,11 @@ def process_etf(
     """Fetch (unless offline sample already archived), compare, return status."""
     if offline:
         raise RuntimeError("process_etf offline path should use dry_run helpers")
+
+    if etf.issuer == "ctbc":
+        from .ctbc_holdings import process_ctbc
+
+        return process_ctbc(cfg, etf, allow_fallback=allow_fallback)
 
     path, kind = fetch_etf_holdings(cfg, etf, allow_fallback=allow_fallback)
     snapshot = _parse_fetched(cfg, etf, path, kind)
@@ -265,6 +274,15 @@ def run_live(cfg: AppConfig | None = None, *, allow_fallback: bool = True) -> Pa
         except Exception as exc:  # noqa: BLE001 — collect per-etf failures
             logger.exception("Failed processing %s", etf.ticker)
             errors.append(f"{etf.ticker}: {exc}")
+    try:
+        from .ctbc_holdings import stale_ctbc_errors
+
+        for msg in stale_ctbc_errors(cfg):
+            ticker = msg.split(":", 1)[0]
+            if not any(e.startswith(f"{ticker}:") for e in errors):
+                errors.append(msg)
+    except Exception:  # noqa: BLE001 — monitoring must never fail the run
+        logger.exception("CTBC stale-data check failed")
     try:
         from .taiex_kd import update_kd
 

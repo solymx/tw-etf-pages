@@ -38,9 +38,9 @@
 ## 中信（00406A／00995A／CTBC）
 
 - 官網 PCF／投組頁：`00406A` → `https://www.ctbcinvestments.com/etfprod/00406A/pcf`；`00995A` → `https://www.ctbcinvestments.com/etfprod/00995A/pcf`（產品頁亦可見 `https://www.ctbcinvestments.com/Etf/00653201`）。
-- **無穩定公開 Excel／CSV API** 可供本站直接下載。
-- 本站以 `zdsetf.com/api/etfs/{TICKER}/snapshot` 作為主來源（JSON 內 `source_url` 指向 ctbcinvestments.com）；僅最新一日，**無法一次回補**。
-- 歷史天數靠每日 Actions 累積；異動資料日選單仍最多 10 日。
+- 官網公開 PCF：https://www.ctbcinvestments.com.tw/API/etf/Buyback （FID、StartDate），可依日期取得完整持股（股數與權重）。資料日為「公告日」，與 zdsetf 原有日期一致；ETFHoldingWeight 的日期是淨值日期，兩者差一個交易日。
+- 本站以官網 PCF 為主來源，官網失敗時才改用 zdsetf。每次更新會自動補齊最後一筆快照之後的缺漏，不覆寫既有快照。
+- 完整持股與異動依官方公告日歸檔；異動資料日選單仍最多 10 日。
 
 ## 野村（00980A／00985A／00999A／Nomura）
 

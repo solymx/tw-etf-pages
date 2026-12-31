@@ -257,7 +257,7 @@
     {% elif issuer == "fubon" %}
     富邦投信無穩定公開 Excel／CSV 下載可供自動化；本站以 zdsetf 鏡像富邦官網投組歸檔，歷史天數會隨每日 Actions 累積（異動資料日選單仍最多 10 日）。
     {% elif issuer == "ctbc" %}
-    中國信託投信無穩定公開 Excel／CSV 下載可供自動化；本站以 zdsetf 鏡像中信官網 PCF／投組頁歸檔，歷史天數會隨每日 Actions 累積（異動資料日選單仍最多 10 日）。
+    中國信託投信公開的申購買回清單（PCF，etf/Buyback）為主來源，取得完整持股、股數與權重，資料日採官方公告日；官網失敗時才改用 zdsetf 鏡像，備援資料停更會記錄錯誤。每日自動補齊缺漏；2026-12-29（含）以前的歷史快照保留原狀。（異動資料日選單仍最多 10 日。）
     {% elif issuer == "nomura" %}
     野村投信無穩定公開 Excel／CSV 下載可供自動化；本站以 zdsetf 鏡像野村官網投組頁歸檔，歷史天數會隨每日 Actions 累積（異動資料日選單仍最多 10 日）。
     {% elif issuer == "allianz" %}
@@ -283,7 +283,7 @@
   {% if not trend.enough_for_intermittent %}
   <div class="empty-box trend-hint">
     目前僅有 {{ trend.day_count }} 日資料：可看股數折線，但「間歇加碼」（買→持平／減→再買）需至少 3 個交易日才能標示。
-    {% if issuer == "uni" %}統一投信無歷史 API，回補不可行；資料會隨每日歸檔成長。{% elif issuer == "capital" %}群益（capital）經 zdsetf 或官網 buyback，無一次回補；資料會隨每日歸檔成長。{% elif issuer == "fubon" %}富邦（fubon）經 zdsetf→官網鏡像，無一次回補；資料會隨每日歸檔成長。{% elif issuer == "ctbc" %}中信（ctbc）經 zdsetf→官網鏡像，無一次回補；資料會隨每日歸檔成長。{% elif issuer == "nomura" %}野村（nomura）經 zdsetf→官網鏡像，無一次回補；資料會隨每日歸檔成長。{% elif issuer == "allianz" %}安聯（allianz）經 zdsetf→官網鏡像，無一次回補；資料會隨每日歸檔成長。{% elif issuer == "cathay" %}國泰（cathay）以官網 cwapi 完整持股（含股數）為主、zdsetf 為備援，歷史可依日期回補。{% elif issuer == "jpm" %}摩根（jpm）經 zdsetf→官網鏡像，無一次回補；資料會隨每日歸檔成長。{% elif issuer == "taishin" %}台新（taishin）經 zdsetf→官網鏡像，無一次回補；資料會隨每日歸檔成長。{% elif issuer == "fsitc" %}第一金（fsitc）經 zdsetf→官網鏡像，無一次回補；資料會隨每日歸檔成長。{% elif issuer == "mega" %}兆豐（mega）經 zdsetf→官網鏡像，無一次回補；資料會隨每日歸檔成長。{% elif issuer == "kgi" %}凱基（kgi）經官網基金頁持股比重，無一次回補；資料會隨每日歸檔成長。{% endif %}
+    {% if issuer == "uni" %}統一投信無歷史 API，回補不可行；資料會隨每日歸檔成長。{% elif issuer == "capital" %}群益（capital）經 zdsetf 或官網 buyback，無一次回補；資料會隨每日歸檔成長。{% elif issuer == "fubon" %}富邦（fubon）經 zdsetf→官網鏡像，無一次回補；資料會隨每日歸檔成長。{% elif issuer == "ctbc" %}中信（ctbc）以官網 PCF 完整持股（含股數）為主、zdsetf 為備援，歷史可依日期回補。{% elif issuer == "nomura" %}野村（nomura）經 zdsetf→官網鏡像，無一次回補；資料會隨每日歸檔成長。{% elif issuer == "allianz" %}安聯（allianz）經 zdsetf→官網鏡像，無一次回補；資料會隨每日歸檔成長。{% elif issuer == "cathay" %}國泰（cathay）以官網 cwapi 完整持股（含股數）為主、zdsetf 為備援，歷史可依日期回補。{% elif issuer == "jpm" %}摩根（jpm）經 zdsetf→官網鏡像，無一次回補；資料會隨每日歸檔成長。{% elif issuer == "taishin" %}台新（taishin）經 zdsetf→官網鏡像，無一次回補；資料會隨每日歸檔成長。{% elif issuer == "fsitc" %}第一金（fsitc）經 zdsetf→官網鏡像，無一次回補；資料會隨每日歸檔成長。{% elif issuer == "mega" %}兆豐（mega）經 zdsetf→官網鏡像，無一次回補；資料會隨每日歸檔成長。{% elif issuer == "kgi" %}凱基（kgi）經官網基金頁持股比重，無一次回補；資料會隨每日歸檔成長。{% endif %}
   </div>
   {% endif %}
 
@@ -364,7 +364,7 @@
   {% elif issuer == "fubon" %}
   <p class="muted">資料說明：富邦投信（Fubon）無穩定公開 Excel／CSV 下載；本站以 <a href="https://zdsetf.com" rel="noopener">zdsetf.com</a> 鏡像富邦官網投組頁歸檔（source_url 指向 websys.fsit.com.tw）。歷史稀疏至 Actions 累積為止；異動資料日選單最多 10 日。目前趨勢可用 {{ trend.day_count }} 日。</p>
   {% elif issuer == "ctbc" %}
-  <p class="muted">資料說明：中國信託投信（CTBC）無穩定公開 Excel／CSV 下載；本站以 <a href="https://zdsetf.com" rel="noopener">zdsetf.com</a> 鏡像中信官網 PCF／投組頁歸檔（source_url 指向 ctbcinvestments.com）。歷史稀疏至 Actions 累積為止；異動資料日選單最多 10 日。目前趨勢可用 {{ trend.day_count }} 日。</p>
+  <p class="muted">資料說明：中國信託投信公開的申購買回清單（PCF，etf/Buyback）為主來源，取得完整持股、股數與權重，資料日採官方公告日；官網失敗時才改用 zdsetf 鏡像，備援資料停更會記錄錯誤。每日自動補齊缺漏；2026-12-29（含）以前的歷史快照保留原狀。</p>
   {% elif issuer == "nomura" %}
   <p class="muted">資料說明：野村投信（Nomura）無穩定公開 Excel／CSV 下載；本站以 <a href="https://zdsetf.com" rel="noopener">zdsetf.com</a> 鏡像野村官網投組頁歸檔（source_url 指向 nomurafunds.com.tw）。歷史稀疏至 Actions 累積為止；異動資料日選單最多 10 日。目前趨勢可用 {{ trend.day_count }} 日。</p>
   {% elif issuer == "allianz" %}

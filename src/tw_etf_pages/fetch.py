@@ -1081,8 +1081,31 @@ def fetch_etf_holdings(
             fetch_capital_buyback(cfg, etf, path_c)
             return path_c, "capital"
 
-    # Primary path for fubon / ctbc / nomura / allianz / jpm / taishin / fsitc / mega / ab: zdsetf mirror (no Excel API).
-    if etf.issuer in ("fubon", "ctbc", "nomura", "allianz", "jpm", "taishin", "fsitc", "mega", "ab"):
+    # CTBC: official public PCF first; zdsetf only as fallback.
+    if etf.issuer == "ctbc":
+        from .ctbc_holdings import PcfReader, _safe_error, parse_ctbc_pcf
+        from .utils import write_json
+
+        path_c = raw_dir / f"{etf.ticker}_{stamp}_ctbc.json"
+        try:
+            payload = PcfReader(cfg, etf).latest(today_taipei())
+            write_json(path_c, payload)
+            parse_ctbc_pcf(path_c, etf.ticker, cfg.placeholder)
+            return path_c, "ctbc"
+        except Exception as exc:  # noqa: BLE001
+            reason = _safe_error(exc)
+            if not allow_fallback:
+                raise FetchError(reason) from None
+            logger.warning("CTBC official PCF failed for %s (%s); trying zdsetf fallback", etf.ticker, reason)
+            path_z = raw_dir / f"{etf.ticker}_{stamp}_zdsetf.json"
+            try:
+                fetch_zdsetf_snapshot(cfg, etf.ticker, path_z)
+            except FetchError as exc_z:
+                raise FetchError(f"{reason}; zdsetf fallback also failed: {exc_z}") from exc_z
+            return path_z, "zdsetf"
+
+    # Primary path for fubon / nomura / allianz / jpm / taishin / fsitc / mega / ab: zdsetf mirror (no Excel API).
+    if etf.issuer in ("fubon", "nomura", "allianz", "jpm", "taishin", "fsitc", "mega", "ab"):
         path = raw_dir / f"{etf.ticker}_{stamp}_zdsetf.json"
         fetch_zdsetf_snapshot(cfg, etf.ticker, path)
         return path, "zdsetf"

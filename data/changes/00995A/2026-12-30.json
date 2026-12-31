@@ -1,0 +1,115 @@
+{
+  "etf_ticker": "00995A",
+  "as_of_date": "2026-12-30",
+  "prev_as_of_date": "2026-12-29",
+  "compared_at": "2026-12-31T21:44:13+08:00",
+  "source": "ctbc",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 5,
+    "decrease": 3,
+    "full_exit": 1
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "1519",
+      "stock_name": "華城電機",
+      "prev_shares": 85000,
+      "curr_shares": 105000,
+      "shares_delta": 20000,
+      "prev_weight_pct": 1.6,
+      "curr_weight_pct": 2.08,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3105",
+      "stock_name": "穩懋",
+      "prev_shares": 103000,
+      "curr_shares": 110000,
+      "shares_delta": 7000,
+      "prev_weight_pct": 1.67,
+      "curr_weight_pct": 1.87,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2059",
+      "stock_name": "川湖科技",
+      "prev_shares": 4000,
+      "curr_shares": 7000,
+      "shares_delta": 3000,
+      "prev_weight_pct": 0.73,
+      "curr_weight_pct": 1.33,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3008",
+      "stock_name": "大立光",
+      "prev_shares": 24000,
+      "curr_shares": 25000,
+      "shares_delta": 1000,
+      "prev_weight_pct": 3.01,
+      "curr_weight_pct": 3.14,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6805",
+      "stock_name": "富世達",
+      "prev_shares": 1000,
+      "curr_shares": 2000,
+      "shares_delta": 1000,
+      "prev_weight_pct": 0.04,
+      "curr_weight_pct": 0.08,
+      "streak_days": 1
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "4770",
+      "stock_name": "上品綜合工業股份有限公司",
+      "prev_shares": 35000,
+      "curr_shares": 1000,
+      "shares_delta": -34000,
+      "prev_weight_pct": 0.26,
+      "curr_weight_pct": 0.01,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6691",
+      "stock_name": "洋基工程股份有限公司",
+      "prev_shares": 89000,
+      "curr_shares": 60000,
+      "shares_delta": -29000,
+      "prev_weight_pct": 1.54,
+      "curr_weight_pct": 1.01,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3044",
+      "stock_name": "健鼎科技",
+      "prev_shares": 10000,
+      "curr_shares": 1000,
+      "shares_delta": -9000,
+      "prev_weight_pct": 0.15,
+      "curr_weight_pct": 0.01,
+      "streak_days": 1
+    }
+  ],
+  "full_exit": [
+    {
+      "stock_code": "2303",
+      "stock_name": "聯電",
+      "prev_shares": 164000,
+      "curr_shares": 0,
+      "shares_delta": -164000,
+      "prev_weight_pct": 0.41,
+      "curr_weight_pct": null,
+      "streak_days": 1
+    }
+  ]
+}

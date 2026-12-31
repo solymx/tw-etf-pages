@@ -1,0 +1,104 @@
+{
+  "etf_ticker": "00406A",
+  "as_of_date": "2026-12-31",
+  "prev_as_of_date": "2026-12-30",
+  "compared_at": "2026-12-31T21:44:00+08:00",
+  "source": "ctbc",
+  "placeholder_policy": {
+    "max_shares": 1000,
+    "max_weight_pct": 0.01,
+    "exclude_from_changes": true
+  },
+  "summary": {
+    "first_buy": 0,
+    "increase": 6,
+    "decrease": 2,
+    "full_exit": 0
+  },
+  "first_buy": [],
+  "increase": [
+    {
+      "stock_code": "3037",
+      "stock_name": "欣興",
+      "prev_shares": 5078000,
+      "curr_shares": 7078000,
+      "shares_delta": 2000000,
+      "prev_weight_pct": 1.53,
+      "curr_weight_pct": 2.21,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2308",
+      "stock_name": "台達電",
+      "prev_shares": 4703000,
+      "curr_shares": 4873000,
+      "shares_delta": 170000,
+      "prev_weight_pct": 2.56,
+      "curr_weight_pct": 2.63,
+      "streak_days": 2
+    },
+    {
+      "stock_code": "3661",
+      "stock_name": "世芯-KY",
+      "prev_shares": 320000,
+      "curr_shares": 480000,
+      "shares_delta": 160000,
+      "prev_weight_pct": 0.61,
+      "curr_weight_pct": 0.93,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6669",
+      "stock_name": "緯穎科技服務",
+      "prev_shares": 1371711,
+      "curr_shares": 1524711,
+      "shares_delta": 153000,
+      "prev_weight_pct": 1.11,
+      "curr_weight_pct": 1.24,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "3533",
+      "stock_name": "嘉澤端子工業",
+      "prev_shares": 275000,
+      "curr_shares": 412000,
+      "shares_delta": 137000,
+      "prev_weight_pct": 0.24,
+      "curr_weight_pct": 0.36,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "2383",
+      "stock_name": "台光電",
+      "prev_shares": 3550000,
+      "curr_shares": 3650000,
+      "shares_delta": 100000,
+      "prev_weight_pct": 6.1,
+      "curr_weight_pct": 6.16,
+      "streak_days": 2
+    }
+  ],
+  "decrease": [
+    {
+      "stock_code": "3231",
+      "stock_name": "緯創資通",
+      "prev_shares": 2800000,
+      "curr_shares": 1300000,
+      "shares_delta": -1500000,
+      "prev_weight_pct": 0.21,
+      "curr_weight_pct": 0.1,
+      "streak_days": 1
+    },
+    {
+      "stock_code": "6715",
+      "stock_name": "嘉  基",
+      "prev_shares": 953000,
+      "curr_shares": 573000,
+      "shares_delta": -380000,
+      "prev_weight_pct": 0.09,
+      "curr_weight_pct": 0.05,
+      "streak_days": 12
+    }
+  ],
+  "full_exit": []
+}

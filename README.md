@@ -75,7 +75,7 @@
 | **復華（fh）** `00991A`／`00929` | URL 帶 `YYYYMMDD`，可下載歷史；zdsetf **不收錄**被動 `00929` | 可選擇性回補。主動 `00991A`（`ETF23`）本 repo 已歸檔約 20 個交易日；被動 `00929`（`ETF21`）同官網 `api/assetsExcel`，靠每日 Actions 累積（可依日期回補）。 |
 | **群益（capital）** `00992A`／`00982A`／`00919` | 無公開 Excel／依日期 API；zdsetf 收錄主動檔、**不收錄**被動 `00919` | **無法一次回補**。主動檔以 zdsetf 鏡像官網；被動 `00919` 以官網 CFWeb `/api/etf/buyback`（fundId=`195`；真實股數＋權重）歸檔。靠每日 Actions 累積；異動資料日選單仍最多 10 日。 |
 | **富邦（fubon）** `00405A` | 官網投組頁有 ASP.NET 下載鈕，無穩定公開 Excel／CSV URL；zdsetf 僅最新一日 | **無法一次回補**。以 zdsetf 鏡像富邦官網投組歸檔，靠每日 Actions 累積；異動資料日選單仍最多 10 日。 |
-| **中信（ctbc）** `00406A`／`00995A` | 官網 PCF／投組頁無穩定公開 Excel／CSV API；zdsetf 僅最新一日 | **無法一次回補**。以 zdsetf 鏡像中信官網 PCF 頁歸檔，靠每日 Actions 累積；異動資料日選單仍最多 10 日。 |
+| **中信（ctbc）** 00406A／00995A | 官網公開 PCF，可依日期查詢 | 中國信託投信公開的申購買回清單（PCF，etf/Buyback）為主來源，取得完整持股、股數與權重，資料日採官方公告日；官網失敗時才改用 zdsetf 鏡像，備援資料停更會記錄錯誤。每日自動補齊缺漏；2026-12-29（含）以前的歷史快照保留原狀。 |
 | **野村（nomura）** `00980A`／`00985A`／`00999A` | 官網投組頁（SPA）無穩定公開 Excel／CSV API；zdsetf 僅最新一日 | **無法一次回補**。以 zdsetf 鏡像野村官網投組頁歸檔，靠每日 Actions 累積；異動資料日選單仍最多 10 日。 |
 | **安聯（allianz）** `00984A`／`00993A` | 官網投組頁無穩定公開 Excel／CSV API；zdsetf 僅最新一日 | **無法一次回補**。以 zdsetf 鏡像安聯官網投組頁歸檔，靠每日 Actions 累積；異動資料日選單仍最多 10 日。 |
 | **國泰（cathay）** `00400A`／`00881`／`00878` | 官網 cwapi `GetETFDetailStockList` 回傳完整持股（股數＋權重）；須以 curl_cffi（Chrome TLS 偽裝）呼叫，一般 requests 會被 Akamai 403 | 可依 `SearchDate` 回補歷史：`python -m tw_etf_pages.cathay_backfill --start YYYY-MM-DD --end YYYY-MM-DD [--rewrite-history]`；備援 zdsetf（僅 `00400A`）。 |
@@ -150,7 +150,7 @@ etfs:
 - 復華投信：`issuer: fh`，`fund_code` 為路徑中的產品碼（本專案主動 `00991A` 為 `ETF23`、被動 `00929` 為 `ETF21`）；官網 `api/assetsExcel/{fund_code}/{YYYYMMDD}`；zdsetf 不收錄被動 `00929`。
 - 群益投信：`issuer: capital`，`fund_code` 為官網產品 id（本專案 `00992A` 為 `500`、`00982A` 為 `399`、被動 `00919` 為 `195`）；無公開 Excel API。抓取先試 zdsetf，失敗則改官網 CFWeb `POST /api/etf/buyback`（真實股數＋權重；`source_page` → capitalfund.com.tw `/etf/product/detail/{id}/portfolio`）。
 - 富邦投信：`issuer: fubon`，`fund_code` 為股票代號（本專案 `00405A`）；無穩定公開 Excel／CSV，抓取走 zdsetf 鏡像官網投組（`source_url` → websys.fsit.com.tw）。
-- 中國信託投信：`issuer: ctbc`，`fund_code` 為股票代號（本專案 `00406A`／`00995A`）；無穩定公開 Excel／CSV，抓取走 zdsetf 鏡像官網 PCF／投組（`source_url` → ctbcinvestments.com）。
+- 中國信託投信：issuer ctbc，fund_code 為股票代號（本專案 00406A／00995A）；中國信託投信公開的申購買回清單（PCF，etf/Buyback）為主來源，取得完整持股、股數與權重，資料日採官方公告日；官網失敗時才改用 zdsetf 鏡像，備援資料停更會記錄錯誤。每日自動補齊缺漏；2026-12-29（含）以前的歷史快照保留原狀。
 - 野村投信：`issuer: nomura`，`fund_code` 為股票代號（本專案 `00980A`／`00985A`／`00999A`）；無穩定公開 Excel／CSV，抓取走 zdsetf 鏡像官網投組（`source_url` → nomurafunds.com.tw）。
 - 安聯投信：`issuer: allianz`，`fund_code` 為官網產品碼（本專案 `00984A` 為 `E0001`、`00993A` 為 `E0002`）；無穩定公開 Excel／CSV，抓取走 zdsetf 鏡像官網投組（`source_url` → etf.allianzgi.com.tw）。
 - 國泰投信：`issuer: cathay`；`fund_code` 為 cwapi `FundCode`：`00400A`=`EA`、`00881`=`CR`、`00878`=`CN`（官網頁面 slug 為 `EEA`／`ECR`／`ECS`，去掉開頭 E 即為 FundCode）。抓取以 `GetETFDetailStockList?FundCode=..&SearchDate=YYYY-MM-DD`（curl_cffi, impersonate=chrome, Referer 官網）；資料日取 `GetETFAssets.preDate`；失敗（含 Akamai 403）才改用 zdsetf。
@@ -172,7 +172,7 @@ etfs:
 | 主 | 復華 `api/assetsExcel/{ETF23|ETF21}/{YYYYMMDD}`（`00991A`／`00929`） | 無需登入；可依日期取歷史；無資料時回 JSON；被動檔 Excel 末段期貨略過；zdsetf 不收錄被動 `00929` |
 | 主 | 群益 `capital`（`00992A`／`00982A`／`00919`） | **無公開 Excel API**；主動檔以 [zdsetf.com](https://zdsetf.com) snapshot；被動 `00919`（zdsetf 404）以官網 CFWeb [buyback](https://www.capitalfund.com.tw/CFWeb/api/etf/buyback)（fundId=`195`；真實 share＋weight） |
 | 主 | 富邦 `fubon`（`00405A`） | **無穩定公開 Excel／CSV**；以 [zdsetf.com](https://zdsetf.com) `/api/etfs/00405A/snapshot` 鏡像官網投組（`source_url` → websys.fsit.com.tw） |
-| 主 | 中信 `ctbc`（`00406A`／`00995A`） | **無穩定公開 Excel／CSV**；以 [zdsetf.com](https://zdsetf.com) `/api/etfs/{TICKER}/snapshot` 鏡像官網 PCF（`source_url` → ctbcinvestments.com） |
+| 主 | 中信 ctbc（00406A／00995A） | 中國信託投信公開的申購買回清單（PCF，etf/Buyback）為主來源，取得完整持股、股數與權重，資料日採官方公告日；官網失敗時才改用 zdsetf 鏡像，備援資料停更會記錄錯誤。每日自動補齊缺漏；2026-12-29（含）以前的歷史快照保留原狀。 |
 | 主 | 野村 `nomura`（`00980A`／`00985A`／`00999A`） | **無穩定公開 Excel／CSV**；以 [zdsetf.com](https://zdsetf.com) `/api/etfs/{TICKER}/snapshot` 鏡像官網投組（`source_url` → nomurafunds.com.tw） |
 | 主 | 安聯 `allianz`（`00984A`／`00993A`） | **無穩定公開 Excel／CSV**；以 [zdsetf.com](https://zdsetf.com) `/api/etfs/{TICKER}/snapshot` 鏡像官網投組（`source_url` → etf.allianzgi.com.tw） |
 | 主 | 國泰 `cathay`（`00400A`／`00881`／`00878`） | 官網 cwapi [GetETFDetailStockList](https://cwapi.cathaysite.com.tw/api/ETF/GetETFDetailStockList?FundCode=CN&SearchDate=2026-12-21)（完整持股、股數＋權重；需 curl_cffi Chrome 偽裝）；備援 [zdsetf.com](https://zdsetf.com) |

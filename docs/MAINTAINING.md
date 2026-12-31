@@ -307,7 +307,8 @@ cat data/last_run.json     # errors 應為 []
 | `sinopac` | 00410A | 官方現金申購買回清單 HTML「股票」表（真實股數＋權重） |
 | `cathay` | 00400A、00881、00878 | 官方 cwapi `GetETFDetailStockList`（完整持股＋股數，curl_cffi Chrome 偽裝，FundCode=EA／CR／CN）；失敗（含 Akamai 403）才改 zdsetf（僅 00400A 有；不會覆蓋已由官網歸檔的同日資料） |
 | `capital` | 00992A、00982A；被動 00919 | 先試 zdsetf；失敗則官方 CFWeb `/api/etf/buyback`（被動 00919） |
-| `fubon`、`ctbc`、`nomura`、`allianz`、`jpm`、`taishin`、`fsitc`、`mega`、`ab` | 00405A、00406A、00980A 等 | **主來源就是 zdsetf.com 鏡像**（無穩定官方 Excel／CSV） |
+| `ctbc` | 00406A、00995A | 官方公開申購買回清單 PCF etf/Buyback（完整持股＋股數＋權重，資料日＝公告日）；失敗才 fallback zdsetf；每日自動補齊缺漏，保留既有快照；停更記入 last_run.json errors |
+| `fubon`、`nomura`、`allianz`、`jpm`、`taishin`、`fsitc`、`mega`、`ab` | 00405A、00980A 等 | **主來源就是 zdsetf.com 鏡像**（無穩定官方 Excel／CSV） |
 
 新增市場指標或資料欄位時：不要污染股票異動管線；失敗不能弄壞整站；新資料目錄要寫進 `update.yml` 的 `git add`。
 
